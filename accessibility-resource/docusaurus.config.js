@@ -1,6 +1,8 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
 import remarkStripHeadingEmojis from './plugins/remark-strip-heading-emojis.js';
+import docStatusPlugin, { isUnfinished } from './plugins/doc-status.js';
+import { audiences } from './src/data/audiences.js';
 
 // Code highlighting themes adjusted to meet WCAG 1.4.3 (4.5:1 contrast).
 // No built-in prism light theme passes; vsLight is closest, with two colors darkened.
@@ -19,6 +21,38 @@ const darkCodeTheme = {
     { types: ['comment', 'prolog', 'doctype', 'cdata'], style: { color: '#a3acd6' } },
   ],
 };
+
+// Sidebar text for pages that are not finished, by frontmatter status.
+const sidebarStatusText = { draft: 'draft', wip: 'in progress', planned: 'planned', 'review-needed': 'draft' };
+
+/**
+ * Adds "(draft)" and similar to the sidebar label of unfinished pages, so the
+ * state of a page is known before it is opened. The text is part of the label,
+ * not a CSS decoration, so screen readers and search both get it.
+ */
+function labelUnfinishedSidebarItems(items, docsById) {
+  return items.map((item) => {
+    if (item.type === 'category') {
+      const linked = item.link?.type === 'doc' ? docsById.get(item.link.id) : undefined;
+      return {
+        ...item,
+        ...(linked && isUnfinished(linked.frontMatter.status)
+          ? { label: `${item.label ?? linked.title} (${sidebarStatusText[linked.frontMatter.status]})` }
+          : {}),
+        items: labelUnfinishedSidebarItems(item.items, docsById),
+      };
+    }
+    if (item.type === 'doc') {
+      const doc = docsById.get(item.id);
+      const status = doc?.frontMatter.status;
+      if (doc && isUnfinished(status)) {
+        const name = item.label ?? doc.frontMatter.sidebar_label ?? doc.title;
+        return { ...item, label: `${name} (${sidebarStatusText[status]})` };
+      }
+    }
+    return item;
+  });
+}
 
 // Spanish is being prepared and stays off in production until it is ready.
 // To build or preview it locally, set A11YHUB_ENABLE_ES=true.
@@ -65,6 +99,9 @@ const config = {
   // Makes wide tables keyboard-scrollable (WCAG 2.1.1)
   clientModules: ['./src/clientModules/scrollableTables.js'],
 
+  // Exposes each doc's frontmatter status to the homepage, audience pages and Hot Topics.
+  plugins: [docStatusPlugin],
+
   themes: [
     '@docusaurus/theme-mermaid',
     [
@@ -89,6 +126,11 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          async sidebarItemsGenerator({ defaultSidebarItemsGenerator, ...args }) {
+            const items = await defaultSidebarItemsGenerator(args);
+            const docsById = new Map(args.docs.map((doc) => [doc.id, doc]));
+            return labelUnfinishedSidebarItems(items, docsById);
+          },
           // ✅ Fixed: points to your actual repo (was pointing to facebook/docusaurus)
           editUrl:
             'https://github.com/alexarguello/accessibility-hub/edit/main/accessibility-resource/',
@@ -125,23 +167,12 @@ const config = {
           href: '/',
         },
         items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+          // Primary navigation routes visitors by audience (see src/data/audiences.js).
+          ...audiences.map((audience) => ({
+            to: audience.to,
             position: 'left',
-            label: 'About',
-          },
-          // ✅ Added: primary sections now reachable from the top nav
-          {
-            to: '/docs/for-users',
-            position: 'left',
-            label: 'For Users',
-          },
-          {
-            to: '/docs/for-developers',
-            position: 'left',
-            label: 'For Developers',
-          },
+            label: audience.navLabel,
+          })),
           {
             to: '/hot-topics',
             position: 'left',
@@ -167,7 +198,7 @@ const config = {
             title: 'Explore',
             items: [
               { label: 'Home', to: '/' },
-              { label: 'Welcome', to: '/docs' },
+              ...audiences.map((audience) => ({ label: audience.title, to: audience.to })),
               { label: 'Hot Topics', to: '/hot-topics' },
               { label: 'Use Cases', to: '/docs/use-cases' },
               { label: 'Resources', to: '/docs/resources' },
@@ -177,6 +208,7 @@ const config = {
           {
             title: 'Contribute',
             items: [
+              { label: 'Ways to Contribute', to: '/contributors' },
               { label: 'How to Contribute', to: '/docs/community-contributions/contributing' },
               { label: 'Open Issues', href: 'https://github.com/alexarguello/accessibility-hub/issues' },
               { label: 'Propose a Resource', href: 'https://github.com/alexarguello/accessibility-hub/issues/new' },
@@ -201,6 +233,7 @@ const config = {
           {
             title: 'About',
             items: [
+              { label: 'About the Hub', to: '/docs/about/overview' },
               { label: 'Project Overview', to: '/docs' },
               { label: 'License', href: 'https://github.com/alexarguello/accessibility-hub/blob/main/LICENSE' },
               { label: 'GitHub', href: 'https://github.com/alexarguello/accessibility-hub' },
