@@ -82,4 +82,4 @@ When a form arrives:
 5. Open a pull request that mentions the form's issue number, and post the preview link on the issue.
 6. Merge after the contributor agrees, or after two weeks without a reply.
 
-If you already know Git and Markdown, see [Contributing to the Accessibility Hub](./contributing.md).
+If you already know Git and Markdown, see [Contributing to A11YHub](./contributing.md).

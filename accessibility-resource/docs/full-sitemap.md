@@ -66,16 +66,14 @@ sidebar_position: 2
   <li><a href="../use-cases/home/">Home and Daily Life Scenarios</a></li>
   <li><a href="../use-cases/future/">Hypothetical/Future Scenarios</a></li>
   <li><a href="../community-contributions/">Community Contributions</a></li>
-  <li><a href="../community-contributions/contributing/">Contributing to the Accessibility Hub</a></li>
-  <li><a href="../community-contributions/interview-template/">Testimony Interview Template</a></li>
+  <li><a href="../community-contributions/contributing/">Contributing to A11YHub</a></li>
   <li><a href="../community-contributions/share-your-knowledge/">Share Your Knowledge, No Technical Skills Needed</a></li>
-  <li><a href="../community-contributions/whats-missing/">What’s Missing?</a></li>
-  <li><a href="../community-contributions/getting-started/">Getting Started</a></li>
-  <li><a href="../community-contributions/to-do-list/">To-Do List</a></li>
+  <li><a href="../community-contributions/getting-started/">Getting Started: Your First Contribution</a></li>
+  <li><a href="../community-contributions/interview-template/">Testimony Interview Template</a></li>
   <li><a href="../community-contributions/FRONTMATTER_GUIDE/">Frontmatter Guide</a></li>
   <li><a href="../community-contributions/TOPICS_GUIDE/">Topics Guide</a></li>
   <li><a href="../unmet-needs/">Unmet Needs</a></li>
-  <li><a href="../unmet-needs/unmet-needs/">Unmet Needs & Future Possibilities</a></li>
+  <li><a href="../unmet-needs/unmet-needs/">Unmet Needs and Future Possibilities</a></li>
   <li><a href="../hot-topics/">Hot Topics</a></li>
   <li><a href="../hot-topics/accessibility-audit/">Accessibility Audit</a></li>
   <li><a href="../hot-topics/accessibility-testing/">Accessibility Testing</a></li>
@@ -215,25 +213,21 @@ use_cases_future_md[["Hypothetical/Future Scenarios"]]
 use_cases --> use_cases_future_md
 community_contributions["Community Contributions"]
 root --> community_contributions
-community_contributions_contributing_md[["Contributing to the Accessibility Hub"]]
+community_contributions_contributing_md["Contributing to A11YHub"]
 community_contributions --> community_contributions_contributing_md
-community_contributions_interview_template_md[["Testimony Interview Template"]]
-community_contributions --> community_contributions_interview_template_md
 community_contributions_share_your_knowledge_md["Share Your Knowledge, No Technical Skills Needed"]
 community_contributions --> community_contributions_share_your_knowledge_md
-community_contributions_whats_missing_md[["What’s Missing?"]]
-community_contributions --> community_contributions_whats_missing_md
-community_contributions_getting_started_md[["Getting Started"]]
+community_contributions_getting_started_md["Getting Started: Your First Contribution"]
 community_contributions --> community_contributions_getting_started_md
-community_contributions_to_do_list_md[["To-Do List"]]
-community_contributions --> community_contributions_to_do_list_md
+community_contributions_interview_template_md["Testimony Interview Template"]
+community_contributions --> community_contributions_interview_template_md
 community_contributions_FRONTMATTER_GUIDE_md["Frontmatter Guide"]
 community_contributions --> community_contributions_FRONTMATTER_GUIDE_md
 community_contributions_TOPICS_GUIDE_md["Topics Guide"]
 community_contributions --> community_contributions_TOPICS_GUIDE_md
 unmet_needs["Unmet Needs"]
 root --> unmet_needs
-unmet_needs_unmet_needs_md[["Unmet Needs & Future Possibilities"]]
+unmet_needs_unmet_needs_md["Unmet Needs and Future Possibilities"]
 unmet_needs --> unmet_needs_unmet_needs_md
 hot_topics["Hot Topics"]
 root --> hot_topics
@@ -329,11 +323,9 @@ click use_cases_home_md "../use-cases/home/"
 click use_cases_future_md "../use-cases/future/"
 click community_contributions "../community-contributions/"
 click community_contributions_contributing_md "../community-contributions/contributing/"
-click community_contributions_interview_template_md "../community-contributions/interview-template/"
 click community_contributions_share_your_knowledge_md "../community-contributions/share-your-knowledge/"
-click community_contributions_whats_missing_md "../community-contributions/whats-missing/"
 click community_contributions_getting_started_md "../community-contributions/getting-started/"
-click community_contributions_to_do_list_md "../community-contributions/to-do-list/"
+click community_contributions_interview_template_md "../community-contributions/interview-template/"
 click community_contributions_FRONTMATTER_GUIDE_md "../community-contributions/FRONTMATTER_GUIDE/"
 click community_contributions_TOPICS_GUIDE_md "../community-contributions/TOPICS_GUIDE/"
 click unmet_needs "../unmet-needs/"
@@ -483,62 +475,58 @@ classDef custom56 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharra
 class use_cases_future_md custom56;
 classDef custom57 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
 class community_contributions custom57;
-classDef custom58 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+classDef custom58 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
 class community_contributions_contributing_md custom58;
-classDef custom59 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_interview_template_md custom59;
+classDef custom59 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_share_your_knowledge_md custom59;
 classDef custom60 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_share_your_knowledge_md custom60;
-classDef custom61 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_whats_missing_md custom61;
-classDef custom62 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_getting_started_md custom62;
-classDef custom63 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_to_do_list_md custom63;
-classDef custom64 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_FRONTMATTER_GUIDE_md custom64;
-classDef custom65 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_TOPICS_GUIDE_md custom65;
+class community_contributions_getting_started_md custom60;
+classDef custom61 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_interview_template_md custom61;
+classDef custom62 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_FRONTMATTER_GUIDE_md custom62;
+classDef custom63 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_TOPICS_GUIDE_md custom63;
+classDef custom64 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class unmet_needs custom64;
+classDef custom65 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class unmet_needs_unmet_needs_md custom65;
 classDef custom66 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class unmet_needs custom66;
-classDef custom67 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class unmet_needs_unmet_needs_md custom67;
-classDef custom68 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class hot_topics custom68;
+class hot_topics custom66;
+classDef custom67 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
+class hot_topics_accessibility_audit_md custom67;
+classDef custom68 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class hot_topics_accessibility_testing_md custom68;
 classDef custom69 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
-class hot_topics_accessibility_audit_md custom69;
+class hot_topics_alt_text_ai_md custom69;
 classDef custom70 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class hot_topics_accessibility_testing_md custom70;
-classDef custom71 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
-class hot_topics_alt_text_ai_md custom71;
-classDef custom72 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class hot_topics_aria_roles_md custom72;
+class hot_topics_aria_roles_md custom70;
+classDef custom71 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_bug_bounty_md custom71;
+classDef custom72 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_color_contrast_md custom72;
 classDef custom73 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_bug_bounty_md custom73;
+class hot_topics_dyslexia_support_md custom73;
 classDef custom74 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_color_contrast_md custom74;
+class hot_topics_github_access_tools_md custom74;
 classDef custom75 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_dyslexia_support_md custom75;
-classDef custom76 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_github_access_tools_md custom76;
-classDef custom77 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_inclusive_design_md custom77;
-classDef custom78 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class hot_topics_langchain4j_tools_md custom78;
-classDef custom79 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class hot_topics_nlp_assist_md custom79;
+class hot_topics_inclusive_design_md custom75;
+classDef custom76 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class hot_topics_langchain4j_tools_md custom76;
+classDef custom77 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class hot_topics_nlp_assist_md custom77;
+classDef custom78 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_otter_ai_md custom78;
+classDef custom79 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_real_time_captions_md custom79;
 classDef custom80 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_otter_ai_md custom80;
+class hot_topics_seeing_ai_md custom80;
 classDef custom81 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_real_time_captions_md custom81;
-classDef custom82 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_seeing_ai_md custom82;
-classDef custom83 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_smart_homes_md custom83;
-classDef custom84 fill:#f1f5f9,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#1e293b;
-class hot_topics_springai_assistive_md custom84;
-classDef custom85 fill:#f1f5f9,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#1e293b;
-class hot_topics_voice_navigation_md custom85;
+class hot_topics_smart_homes_md custom81;
+classDef custom82 fill:#f1f5f9,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#1e293b;
+class hot_topics_springai_assistive_md custom82;
+classDef custom83 fill:#f1f5f9,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#1e293b;
+class hot_topics_voice_navigation_md custom83;
 linkStyle default interpolate basis
 ```
 

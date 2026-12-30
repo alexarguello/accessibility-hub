@@ -213,12 +213,12 @@ export const audiences = [
         to: '/docs/community-contributions/share-your-knowledge',
       },
       {
-        label: 'Frontmatter guide',
-        to: '/docs/community-contributions/FRONTMATTER_GUIDE',
+        label: 'Getting started: your first contribution',
+        to: '/docs/community-contributions/getting-started',
       },
       {
-        label: 'See where help is needed',
-        to: '/docs/contribute',
+        label: 'Contributing guide',
+        to: '/docs/community-contributions/contributing',
       },
     ],
     groups: [
@@ -230,12 +230,22 @@ export const audiences = [
             label: 'Share your knowledge, no technical skills needed',
             to: '/docs/community-contributions/share-your-knowledge',
           },
+          {
+            label: 'Testimony interview template',
+            to: '/docs/community-contributions/interview-template',
+            description: 'Questions and consent steps for sharing someone else\'s experience.',
+          },
           { label: 'Suggest a resource or report a problem', to: `${GITHUB}/issues/new/choose` },
         ],
       },
       {
         title: 'Write or edit a page',
         links: [
+          {
+            label: 'Getting started: your first contribution',
+            to: '/docs/community-contributions/getting-started',
+            description: 'A step-by-step tutorial, in your browser or on your computer.',
+          },
           { label: 'Contributing guide', to: '/docs/community-contributions/contributing' },
           { label: 'Frontmatter guide', to: '/docs/community-contributions/FRONTMATTER_GUIDE' },
           { label: 'Topics guide', to: '/docs/community-contributions/TOPICS_GUIDE' },
@@ -246,9 +256,9 @@ export const audiences = [
         title: 'Find something to work on',
         description: 'Many pages are still drafts. Each one is labelled, and each one is an invitation.',
         links: [
+          { label: 'Open issues on GitHub', to: `${GITHUB}/issues` },
           { label: 'Contributor dashboard', to: '/docs/contribute' },
           { label: 'Unmet needs and future possibilities', to: '/docs/unmet-needs/unmet-needs' },
-          { label: 'Open issues on GitHub', to: `${GITHUB}/issues` },
           { label: 'Discussions on GitHub', to: `${GITHUB}/discussions` },
         ],
       },
