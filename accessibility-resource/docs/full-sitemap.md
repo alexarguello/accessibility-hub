@@ -67,6 +67,7 @@ sidebar_position: 2
   <li><a href="../unmet-needs/unmet-needs/">Unmet Needs and Future Possibilities</a></li>
   <li><a href="../hot-topics/">Hot Topics</a></li>
   <li><a href="../hot-topics/accessibility-testing/">Accessibility Testing</a></li>
+  <li><a href="../hot-topics/accessible-presentations/">Accessible Presentations</a></li>
   <li><a href="../hot-topics/aria-roles/">ARIA Roles</a></li>
 </ul>
 </details>
@@ -191,6 +192,8 @@ hot_topics["Hot Topics"]
 root --> hot_topics
 hot_topics_accessibility_testing_md["Accessibility Testing"]
 hot_topics --> hot_topics_accessibility_testing_md
+hot_topics_accessible_presentations_md["Accessible Presentations"]
+hot_topics --> hot_topics_accessible_presentations_md
 hot_topics_aria_roles_md["ARIA Roles"]
 hot_topics --> hot_topics_aria_roles_md
 click full_sitemap_md "./"
@@ -251,6 +254,7 @@ click unmet_needs "../unmet-needs/"
 click unmet_needs_unmet_needs_md "../unmet-needs/unmet-needs/"
 click hot_topics "../hot-topics/"
 click hot_topics_accessibility_testing_md "../hot-topics/accessibility-testing/"
+click hot_topics_accessible_presentations_md "../hot-topics/accessible-presentations/"
 click hot_topics_aria_roles_md "../hot-topics/aria-roles/"
 classDef col0 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:1.5px,color:#205d3b;
 classDef col1 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,color:#1e40af;
@@ -382,7 +386,9 @@ class hot_topics custom57;
 classDef custom58 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class hot_topics_accessibility_testing_md custom58;
 classDef custom59 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class hot_topics_aria_roles_md custom59;
+class hot_topics_accessible_presentations_md custom59;
+classDef custom60 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class hot_topics_aria_roles_md custom60;
 linkStyle default interpolate basis
 ```
 
