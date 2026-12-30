@@ -236,9 +236,10 @@ Without that, a red check is still only a warning.
 
 ### Blocking and non-blocking jobs
 
-On this site the end-to-end tests block. The scanner job (pa11y over the sitemap) reports
-without blocking, because it started with a backlog of existing findings. That split is a
-reasonable way to begin:
+On this site the end-to-end tests block, and so does the scanner: axe-core runs on a short
+list of key pages in the light and dark themes. The scanner began as a report that did not
+block, because it started with a backlog of existing findings. That split is a reasonable way
+to begin:
 
 - Make **behavior tests** blocking from day one. They only cover what you wrote them for, so they
   start green.

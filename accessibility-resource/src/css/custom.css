@@ -34,145 +34,6 @@
   margin-top: -0.5rem;
 }
 
-/* === HOMEPAGE CARD GRID === */
-
-.homepage {
-  --home-bg: #f9fafb;
-  --home-muted: #555;
-  --card-title: #1c1c1c;
-  --card-headline: #444;
-  --card-desc: #595959;
-  background-color: var(--home-bg);
-  padding: 3rem 1rem;
-}
-
-/* Dark mode: the homepage used to keep its light background while the theme
-   turned the heading light, leaving it at 1.2:1. Each color now has a dark value. */
-[data-theme='dark'] .homepage {
-  --home-bg: var(--ifm-background-color);
-  --home-muted: #c9ccd1;
-  --card-title: #f5f6f7;
-  --card-headline: #dadde1;
-  --card-desc: #c9ccd1;
-}
-
-.homepage__container {
-  max-width: 960px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.homepage__title {
-  font-size: 2.8rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-}
-
-.homepage__subtitle {
-  font-size: 1.2rem;
-  color: var(--home-muted);
-  margin-bottom: 3rem;
-}
-
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 2rem;
-}
-
-.card-link {
-  background-color: #fff;
-  border-radius: 16px;
-  padding: 1.8rem;
-  text-align: left;
-  text-decoration: none;
-  color: var(--card-title);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
-  transition: transform 0.2s ease, box-shadow 0.2s;
-}
-
-.card-bg-green {
-  background-color: #e6f4ea;
-  border: 4px solid #b4dfc5;
-}
-
-.card-bg-blue {
-  background-color: #e7f0fd;
-  border: 4px solid #b6c8f3;
-}
-
-.card-bg-purple {
-  background-color: #f3e8fd;
-  border: 4px solid #dabef3;
-}
-
-.card-bg-yellow {
-  background-color: #fff9db;
-  border: 4px solid #f4e99c;
-}
-
-.card-bg-orange {
-  background-color: #fff0e6;
-  border: 4px solid #f6c8a5;
-  }
-
-.card-bg-red {
-  background-color: #fde8e8;
-  border: 4px solid #f3b6b6;
-}
-
-.card-bg-teal {
-  background-color: #e6fffa; border: 4px solid #99f6e4; }
-
-.card-bg-indigo {
-  background-color: #eef2ff; border: 4px solid #c7d2fe; }
-
-.card-bg-pink {
-  background-color: #fdf2f8; border: 4px solid #fbcfe8; }
-
-.card-bg-slate {
-  background-color: #f1f5f9; border: 4px solid #cbd5e1; }
-
-/* Dark-mode card colors: same hues as the light set, dark fill with a lighter border. */
-[data-theme='dark'] .card-bg-green  { background-color: #12301f; border-color: #3f8a5f; }
-[data-theme='dark'] .card-bg-blue   { background-color: #15233f; border-color: #4f6fb5; }
-[data-theme='dark'] .card-bg-purple { background-color: #2a1b3d; border-color: #8257b0; }
-[data-theme='dark'] .card-bg-yellow { background-color: #332b0a; border-color: #9a8420; }
-[data-theme='dark'] .card-bg-orange { background-color: #3a2110; border-color: #a8683a; }
-[data-theme='dark'] .card-bg-red    { background-color: #3a1717; border-color: #a85050; }
-[data-theme='dark'] .card-bg-teal   { background-color: #0d2f2c; border-color: #2f8f83; }
-[data-theme='dark'] .card-bg-indigo { background-color: #1c2145; border-color: #5a66b8; }
-[data-theme='dark'] .card-bg-pink   { background-color: #3a1630; border-color: #a8537f; }
-[data-theme='dark'] .card-bg-slate  { background-color: #1e293b; border-color: #64748b; }
-
-.card-link:hover {
-  text-decoration: none;
-  color: var(--card-title);
-}
-
-.card-title {
-  font-size: 1.4rem;
-  font-weight: 600;
-  margin-bottom: 0.25rem;
-  color: var(--card-title);
-  text-align: center;
-  line-height: 1.4;
-}
-
-.card-headline {
-  font-size: 1rem;
-  font-weight: 500;
-  color: var(--card-headline);
-  text-align: center;
-  margin-bottom: 0.5rem;
-}
-
-.card-desc {
-  font-size: 0.95rem;
-  color: var(--card-desc);
-  line-height: 1.5;
-}
-
 /* Ensures that .pagebreak elements create page breaks when printing */
 @media print {
   .pagebreak {
@@ -348,4 +209,37 @@ main header a[href$='/docs/tags/'] {
   padding: 0.75rem 1rem;
   border-left: 4px solid currentColor;
   background: var(--ifm-color-emphasis-100);
+}
+
+/* ─── Notice above a page that is not finished (frontmatter status) ─────── */
+.doc-status-notice {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--ifm-color-emphasis-600);
+  border-left: 4px solid var(--ifm-color-emphasis-600);
+  border-radius: 4px;
+  background: var(--ifm-color-emphasis-100);
+}
+.doc-status-notice a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* Navbar: keep each link on one line between the mobile breakpoint and wide screens. */
+.navbar__item.navbar__link {
+  white-space: nowrap;
+}
+@media (min-width: 997px) and (max-width: 1180px) {
+  .navbar__item.navbar__link {
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+    font-size: 0.9rem;
+  }
+  /* The search box gives up its keyboard hint and some width to make room. */
+  .navbar__search-input {
+    width: 8.5rem;
+  }
+  [class*='searchHintContainer'] {
+    display: none;
+  }
 }

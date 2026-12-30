@@ -17,7 +17,7 @@ const BASE = '/accessibility-hub';
 const SITE_NAME = 'A11YHub';
 
 const pages = [
-  { path: '/', heading: 'Accessibility Hub' },
+  { path: '/', heading: 'A11YHub' },
   { path: '/hot-topics/', heading: 'Hot Topics in Accessibility & AI' },
   { path: '/docs/', heading: 'Site Overview' },
   { path: '/docs/about/', heading: 'About' },
@@ -57,10 +57,4 @@ for (const { path, heading } of pages) {
 test('navbar brand shows the site name once', async ({ page }) => {
   await page.goto(BASE + '/');
   await expect(page.locator('.navbar__brand')).toHaveAccessibleName(SITE_NAME);
-});
-
-test('About in the navigation bar opens the About section', async ({ page }) => {
-  await page.goto(BASE + '/');
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'About', exact: true }).click();
-  await expect(page).toHaveURL(/\/docs\/about\/?$/);
 });

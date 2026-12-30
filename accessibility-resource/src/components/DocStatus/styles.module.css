@@ -1,0 +1,17 @@
+/* Text label for unfinished pages. The word carries the meaning; the border is
+   decoration only (WCAG 1.4.1). Colors come from the theme, so the label keeps
+   its contrast in light and dark mode. */
+.badge {
+  display: inline-block;
+  margin-left: 0.15em;
+  padding: 0 0.45em;
+  border: 1px dashed currentColor;
+  border-radius: 999px;
+  color: var(--ifm-color-emphasis-800);
+  background: var(--ifm-color-emphasis-100);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+}

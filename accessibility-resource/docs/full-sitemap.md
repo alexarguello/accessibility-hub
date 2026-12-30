@@ -240,7 +240,7 @@ community_contributions_contributing_md[["Contributing to the Accessibility Hub"
 community_contributions --> community_contributions_contributing_md
 community_contributions_interview_template_md[["Testimony Interview Template"]]
 community_contributions --> community_contributions_interview_template_md
-community_contributions_share_your_knowledge_md[["Share Your Knowledge, No Technical Skills Needed"]]
+community_contributions_share_your_knowledge_md["Share Your Knowledge, No Technical Skills Needed"]
 community_contributions --> community_contributions_share_your_knowledge_md
 community_contributions_whats_missing_md[["What’s Missing?"]]
 community_contributions --> community_contributions_whats_missing_md
@@ -529,7 +529,7 @@ classDef custom65 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharra
 class community_contributions_contributing_md custom65;
 classDef custom66 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
 class community_contributions_interview_template_md custom66;
-classDef custom67 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom67 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class community_contributions_share_your_knowledge_md custom67;
 classDef custom68 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
 class community_contributions_whats_missing_md custom68;

@@ -11,6 +11,18 @@
     "message": "Acerca de",
     "description": "Navbar item with label About"
   },
+  "item.label.People & Caregivers": {
+    "message": "Personas y cuidadores",
+    "description": "Navbar item with label People & Caregivers"
+  },
+  "item.label.Developers & Designers": {
+    "message": "Desarrollo y diseño",
+    "description": "Navbar item with label Developers & Designers"
+  },
+  "item.label.Contribute": {
+    "message": "Contribuir",
+    "description": "Navbar item with label Contribute"
+  },
   "item.label.For Users": {
     "message": "Para usuarios",
     "description": "Navbar item with label For Users"
