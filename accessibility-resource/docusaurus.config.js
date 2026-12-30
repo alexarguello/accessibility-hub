@@ -81,6 +81,10 @@ const mergedPages = [
   { from: '/docs/use-cases/future', to: '/docs/use-cases/home#future-possibilities' },
   { from: '/docs/community/events', to: '/docs/resources/conferences-events' },
   { from: ['/docs/community/forums', '/docs/community'], to: '/docs/resources/communities-groups' },
+  {
+    from: ['/docs/community-contributions/to-do-list', '/docs/community-contributions/whats-missing'],
+    to: '/docs/community-contributions/contributing#find-something-to-work-on',
+  },
 ];
 
 /** @type {import('@docusaurus/types').Config} */
