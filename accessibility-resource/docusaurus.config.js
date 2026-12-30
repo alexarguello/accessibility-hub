@@ -24,6 +24,11 @@ const darkCodeTheme = {
 // To build or preview it locally, set A11YHUB_ENABLE_ES=true.
 const spanishEnabled = process.env.A11YHUB_ENABLE_ES === 'true';
 
+// Broken links fail the build only when A11YHUB_STRICT_LINKS=true, which the
+// pull request checks set. The live deploy leaves it unset, so a broken link
+// never stops the site from publishing: the deploy reports it instead.
+const brokenLinks = process.env.A11YHUB_STRICT_LINKS === 'true' ? 'throw' : 'warn';
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Home',
@@ -42,7 +47,7 @@ const config = {
   organizationName: 'alexarguello',
   projectName: 'accessibility-hub',
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: brokenLinks,
 
   i18n: {
     defaultLocale: 'en',
@@ -57,7 +62,7 @@ const config = {
   markdown: {
     mermaid: true,
     hooks: {
-      onBrokenMarkdownLinks: 'throw',
+      onBrokenMarkdownLinks: brokenLinks,
     },
   },
 

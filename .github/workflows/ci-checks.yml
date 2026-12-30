@@ -38,9 +38,12 @@ jobs:
           python3 flatmap-tools/generate_contribute_dashboard.py
           python3 flatmap-tools/generate_site_index.py
 
-      # Broken internal links fail this step (onBrokenLinks: 'throw').
+      # Broken internal links fail this step. The live deploy does not set
+      # this variable, so there they are reported without stopping the site.
       - name: Build Docusaurus
         working-directory: accessibility-resource
+        env:
+          A11YHUB_STRICT_LINKS: 'true'
         run: npm run build
 
       - name: Upload build artifact

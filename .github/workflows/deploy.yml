@@ -8,6 +8,12 @@ on:
   schedule:
     - cron: '0 20 * * *'
 
+# contents: publish the site to the gh-pages branch.
+# issues: report broken links found during the deploy.
+permissions:
+  contents: write
+  issues: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -36,7 +42,40 @@ jobs:
           python3 flatmap-tools/generate_site_index.py
 
       - name: Build Docusaurus site
-        run: npm run build
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee build.log
+
+      # A broken link never stops the deploy. It opens an issue instead (or
+      # adds a comment to the one already open), so someone is notified.
+      - name: Report broken links
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if ! grep -q 'Docusaurus found broken links' build.log; then
+            echo "No broken links."
+            exit 0
+          fi
+          echo "::warning title=Broken links on the live site::The site was deployed with broken links. See the 'Report broken links' step."
+          {
+            echo "The site was deployed, but the build found broken links. Please fix them."
+            echo
+            echo '```'
+            sed -n '/Exhaustive list of all broken links found/,/^$/p' build.log
+            echo '```'
+            echo
+            echo "Deploy run: $RUN_URL"
+          } > broken-links.md
+          cat broken-links.md
+          title="Broken links on the live site"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file broken-links.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file broken-links.md
+          fi
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
