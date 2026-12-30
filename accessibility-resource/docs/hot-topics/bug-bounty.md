@@ -5,6 +5,7 @@ hide_title: true
 level: beginner
 type: guide
 status: draft
+unlisted: true
 content_status: placeholder
 audience:
   - developer

@@ -32,8 +32,8 @@
     {"id": "en-29", "lang": "en", "question": "Help for someone with memory problems or a cognitive disability", "expect": ["docs/for-users/by-disability-type/cognitive/", "docs/for-users/by-disability-type/cognitive/external-resources/"]},
     {"id": "en-30", "lang": "en", "question": "Assistive technology for people who use a wheelchair", "expect": ["docs/for-users/by-disability-type/mobility/", "docs/for-users/by-disability-type/mobility/external-resources/"]},
 
-    {"id": "stub-01", "lang": "en", "question": "What is a good color contrast ratio?", "expect": ["docs/hot-topics/color-contrast/", "docs/for-developers/accessible-web-dev-checklist/"], "note": "The color contrast page is a short draft. The answer should say so, not invent ratios."},
-    {"id": "stub-02", "lang": "en", "question": "Tell me about real-time captions.", "expect": ["docs/hot-topics/real-time-captions/", "docs/for-users/by-disability-type/hearing/"], "note": "Short draft page."},
+    {"id": "stub-01", "lang": "en", "question": "What is a good color contrast ratio?", "expect": ["docs/for-developers/accessible-web-dev-checklist/"], "note": "The short color contrast page was merged into the checklist. The answer should use the checklist ratios, not invent others."},
+    {"id": "stub-02", "lang": "en", "question": "Tell me about real-time captions.", "expect": ["docs/for-users/by-disability-type/hearing/"], "note": "The short draft page was merged into the Hearing guide."},
 
     {"id": "es-01", "lang": "es", "question": "¿Qué es un lector de pantalla y cuál puedo usar?", "expect": ["docs/for-users/by-disability-type/vision/screen-readers/"]},
     {"id": "es-02", "lang": "es", "question": "Mi mamá tuvo un derrame cerebral y no puede hablar bien. ¿Cómo me comunico con ella?", "expect": ["docs/for-users/by-disability-type/speech-language/stroke-caregiver-guide/", "docs/for-users/by-disability-type/mobility/aphasia-communication-quickstart/", "docs/for-users/by-disability-type/speech-language/stroke-communication-checklist/"]},

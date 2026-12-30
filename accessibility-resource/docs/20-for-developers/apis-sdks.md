@@ -4,6 +4,7 @@ sidebar_position: 2
 level: intermediate
 type: resource-list
 status: draft
+unlisted: true
 content_status: placeholder
 audience:
   - developer

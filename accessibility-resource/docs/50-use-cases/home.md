@@ -44,3 +44,16 @@ eta: 2025-12-31
   - “Where is the restaurant from here?”  
   - “Which way to the elevator?”
 - **Tool**: Be My Eyes + Hilton integration
+
+## Future possibilities
+
+Hypothetical scenarios for what AI assistance could do next.
+
+### Cooking Guidance
+- “What ingredients are on the table?”  
+- “I want to make pasta—what’s next?”  
+- Conversational, real-time guidance as a personal tutor.
+
+### Outfit Matching
+- “Can I wear this T-shirt with these pants and these shoes?”  
+- AI gives fashion feedback or suggestions.
