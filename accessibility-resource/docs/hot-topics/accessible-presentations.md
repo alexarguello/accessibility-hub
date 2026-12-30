@@ -263,15 +263,39 @@ useful for developers who want to check decks from a script or in a build pipeli
 | [office-accessibility-checker](https://github.com/rlorenzo/office-accessibility-checker) | Command line (PowerShell) on Windows, macOS and Linux. Exits with an error code, so it can fail a build. | Missing alt text, missing or duplicate slide titles, table headers, merged cells, low contrast, vague link text, protected files. Also checks Word and Excel. | MIT |
 | [Slide X-ray](https://github.com/NL-Hackerton/slide-xray) | In the browser, with no upload: the file stays on your computer. Also has a command line. | Contrast against the real slide background, hidden text, missing titles, reading order, missing alt text, table headers, duplicate titles. Can write a fixed copy. | MIT |
 
+#### What happened when we tried them
+
+On 30 December 2026 we ran both tools on a small four-slide test deck we made ourselves, with
+eight planted problems. This is one small test, not a full evaluation.
+
+| Planted problem | office-accessibility-checker | Slide X-ray |
+|---|---|---|
+| Slide with no title (two slides) | Found | Found |
+| Picture with no alt text | Found | Found |
+| Picture whose alt text is only a file name | Missed | Found |
+| Low contrast text (1.67:1) | Found | Found |
+| Table with no header row | Found | Found |
+| Two slides with the same title | Found | Found |
+| Link text that says "click here" | Found | Missed |
+| Heading that is read after the body text | Missed | Reported as a missing title, not as a reading order problem |
+
+What else we saw:
+
+- **office-accessibility-checker** also reported four ordinary text boxes as "missing alt text".
+  Text boxes do not need alt text, so expect some false alarms. It returned an error code when it
+  found errors, which is what a build pipeline needs.
+- **Slide X-ray** raised no false alarms on this deck. Its fix mode repaired four of the six
+  problems it found and left the two that need a person: writing alt text and renaming a
+  duplicate title.
+
 Read this before you rely on them:
 
-- We reviewed their code repositories and documentation on 30 December 2026. **We have not yet
-  run them ourselves.**
 - Both are new projects from 2026 with a single author each. Slide X-ray was written at a
   hackathon. Neither has a long track record.
 - office-accessibility-checker states that its contrast check is best-effort and skips theme
   colors. Slide X-ray states that it does not check text on pictures, SmartArt or charts.
-- Treat their results as a first pass, and run PowerPoint's own checker before an important talk.
+- Neither replaces the other. Treat their results as a first pass, and run PowerPoint's own
+  checker before an important talk.
 - Questions and bug reports go to each project's Issues page on GitHub.
 
 ## A five-minute check before you present
