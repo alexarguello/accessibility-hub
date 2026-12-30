@@ -6,7 +6,7 @@ sidebar_position: 2
 hide_title: true
 level: beginner
 type: guide
-status: draft
+status: published
 content_status: current
 audience:
   - end-user
