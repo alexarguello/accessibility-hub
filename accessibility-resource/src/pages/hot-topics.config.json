@@ -1,17 +1,17 @@
 {
   "_comment": "Hot Topics card data. To add, remove, or update a topic, edit this file only — no code change needed.",
-  "_maintenance": "Quarterly review (~90 min): remove broken/outdated entries, add 2-3 topics you've genuinely encountered, verify each audience type (tool/concept/protocol/use) is still represented. Set lastReviewed to today's date after each pass.",
-  "lastReviewed": "2026-06-24",
+  "_maintenance": "Every card has its own lastReviewed date (YYYY-MM-DD). Set it to today only after you have rechecked that card: see hot-topics-upkeep/README.md. Cards older than reviewAfterDays are listed in a GitHub issue by the weekly 'Hot Topics review' workflow.",
+  "reviewAfterDays": 90,
   "topics": [
-    { "label": "Voice Navigation",     "type": "tool",     "link": "/docs/for-users/by-disability-type/mobility#using-a-phone-or-computer" },
-    { "label": "Real-time Captions",   "type": "tool",     "link": "/docs/for-users/by-disability-type/hearing#captions-and-alerts-on-your-phone-or-computer" },
-    { "label": "Screen Readers",       "type": "tool",     "link": "/docs/for-users/by-disability-type/vision/screen-readers" },
-    { "label": "Color Contrast",       "type": "concept",  "link": "/docs/for-developers/accessible-web-dev-checklist#visual-design--contrast" },
-    { "label": "ARIA Roles",           "type": "concept",  "link": "/docs/hot-topics/aria-roles" },
-    { "label": "Seeing AI",            "type": "tool",     "link": "/docs/for-users/by-disability-type/vision#apps-that-describe-the-world" },
-    { "label": "Accessibility Testing","type": "protocol", "link": "/docs/hot-topics/accessibility-testing" },
-    { "label": "Smart Homes",          "type": "use",      "link": "/docs/for-users/by-disability-type/aging-dexterity#around-the-home" },
-    { "label": "Dyslexia Support",     "type": "concept",  "link": "/docs/for-users/by-disability-type/neurodiversity" },
+    { "label": "Voice Navigation",     "type": "tool",     "link": "/docs/for-users/by-disability-type/mobility#using-a-phone-or-computer", "lastReviewed": "2026-12-30" },
+    { "label": "Real-time Captions",   "type": "tool",     "link": "/docs/for-users/by-disability-type/hearing#captions-and-alerts-on-your-phone-or-computer", "lastReviewed": "2026-12-30" },
+    { "label": "Screen Readers",       "type": "tool",     "link": "/docs/for-users/by-disability-type/vision/screen-readers", "lastReviewed": "2026-12-30" },
+    { "label": "Color Contrast",       "type": "concept",  "link": "/docs/for-developers/accessible-web-dev-checklist#visual-design--contrast", "lastReviewed": "2026-12-30" },
+    { "label": "ARIA Roles",           "type": "concept",  "link": "/docs/hot-topics/aria-roles", "lastReviewed": "2026-12-30" },
+    { "label": "Seeing AI",            "type": "tool",     "link": "/docs/for-users/by-disability-type/vision#apps-that-describe-the-world", "lastReviewed": "2026-12-30" },
+    { "label": "Accessibility Testing","type": "protocol", "link": "/docs/hot-topics/accessibility-testing", "lastReviewed": "2026-12-30" },
+    { "label": "Smart Homes",          "type": "use",      "link": "/docs/for-users/by-disability-type/aging-dexterity#around-the-home", "lastReviewed": "2026-12-30" },
+    { "label": "Dyslexia Support",     "type": "concept",  "link": "/docs/for-users/by-disability-type/neurodiversity", "lastReviewed": "2026-12-30" },
     { "label": "Accessible Presentations", "type": "protocol", "link": "/docs/hot-topics/accessible-presentations", "lastReviewed": "2026-12-30" }
   ]
 }

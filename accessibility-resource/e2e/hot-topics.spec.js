@@ -53,6 +53,17 @@ test.describe('Hot Topics page', () => {
     expect(count).toBeGreaterThan(0);
   });
 
+  test('every card shows the date it was last reviewed', async ({ page }) => {
+    const cards = page.locator('[aria-describedby="filter-context"] li a');
+    const count = await cards.count();
+    expect(count).toBeGreaterThan(0);
+    for (const card of await cards.all()) {
+      // Visible text such as "Reviewed 30 Dec 2026", with a machine-readable date.
+      await expect(card).toContainText(/Reviewed \d{1,2} [A-Z][a-z]{2} \d{4}/);
+      await expect(card.locator('time')).toHaveAttribute('datetime', /^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+
   // ── Filter behaviour ────────────────────────────────────────────────────────
 
   test('activating a filter updates aria-pressed and live region', async ({ page }) => {

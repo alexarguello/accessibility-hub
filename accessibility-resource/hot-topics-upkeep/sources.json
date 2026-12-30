@@ -1,0 +1,15 @@
+{
+  "_comment": "Trusted sources for the weekly Hot Topics scan. Each address was opened and confirmed on the 'confirmed' date. Add a source only after opening it yourself. Keep a mix of regions: the site is not US-only.",
+  "sources": [
+    { "name": "W3C Web Accessibility Initiative (WAI) news", "url": "https://www.w3.org/WAI/news/", "region": "International", "watchFor": "WCAG, ARIA and other standards news; new W3C guidance", "confirmed": "2026-12-30" },
+    { "name": "European Commission: European Accessibility Act", "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en", "region": "European Union", "watchFor": "Changes to the Act, deadlines, Commission news on disability rights", "confirmed": "2026-12-30" },
+    { "name": "European Commission: Web accessibility policy", "url": "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility", "region": "European Union", "watchFor": "Web Accessibility Directive reviews, monitoring, standards", "confirmed": "2026-12-30" },
+    { "name": "AccessibleEU news", "url": "https://accessible-eu-centre.ec.europa.eu/content-corner/news_en", "region": "European Union", "watchFor": "EU accessibility guidance, events and good practice", "confirmed": "2026-12-30" },
+    { "name": "European Disability Forum news", "url": "https://www.edf-feph.org/news/", "region": "Europe", "watchFor": "What disabled people's organizations in Europe are raising", "confirmed": "2026-12-30" },
+    { "name": "AbilityNet news and blogs", "url": "https://abilitynet.org.uk/news-and-blogs", "region": "United Kingdom", "watchFor": "Assistive technology for everyday use, practical guides", "confirmed": "2026-12-30" },
+    { "name": "Accessibility in government blog (GOV.UK)", "url": "https://accessibility.blog.gov.uk/", "region": "United Kingdom", "watchFor": "Public sector practice, testing methods", "confirmed": "2026-12-30" },
+    { "name": "WebAIM blog", "url": "https://webaim.org/blog/", "region": "United States, read worldwide", "watchFor": "Developer practice, the yearly WebAIM Million and screen reader survey", "confirmed": "2026-12-30" },
+    { "name": "ADA.gov guidance and resources", "url": "https://www.ada.gov/resources/", "region": "United States", "watchFor": "US rules and guidance on web and app accessibility", "confirmed": "2026-12-30" },
+    { "name": "Global Accessibility Awareness Day", "url": "https://accessibility.day", "region": "International", "watchFor": "The date of the next GAAD (third Thursday of May) and its events", "confirmed": "2026-12-30" }
+  ]
+}

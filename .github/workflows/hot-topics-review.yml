@@ -1,0 +1,59 @@
+name: Hot Topics review
+
+# Every card on the Hot Topics page has a "lastReviewed" date. Once a week this
+# lists the cards that were last reviewed more than 90 days ago in a GitHub
+# issue, so someone rechecks them. It never changes the site.
+#
+# Run it by hand: Actions tab -> Hot Topics review -> Run workflow
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 7 * * 1' # Mondays, 07:00 UTC
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    name: List cards due for review
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Find cards due for review
+        working-directory: accessibility-resource
+        run: node hot-topics-upkeep/review.mjs --report due.md
+
+      # One issue stays open while cards are due. Its text is replaced each
+      # week. A comment (which sends a notification) is added only when the
+      # list of cards has changed.
+      - name: Open or update the issue
+        working-directory: accessibility-resource
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          title="Hot Topics cards due for review"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ ! -f due.md ]; then
+            echo "No card is due."
+            if [ -n "$number" ]; then
+              gh issue close "$number" --repo "$GITHUB_REPOSITORY" --comment "Every card has been reviewed in the last 90 days. Closing."
+            fi
+            exit 0
+          fi
+          if [ -z "$number" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file due.md
+            exit 0
+          fi
+          before=$(gh issue view "$number" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' | grep -o '<!-- due-cards: .* -->' || true)
+          after=$(grep -o '<!-- due-cards: .* -->' due.md)
+          gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file due.md
+          if [ "$before" != "$after" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body "The list of cards due for review changed. See the updated list above."
+          fi

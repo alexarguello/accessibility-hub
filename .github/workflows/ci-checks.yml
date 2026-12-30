@@ -28,6 +28,15 @@ jobs:
         working-directory: accessibility-resource
         run: npm ci
 
+      # Every Hot Topics card needs a valid "lastReviewed" date. An old date
+      # does not fail this step: the weekly "Hot Topics review" workflow
+      # reports those in an issue instead.
+      - name: Check Hot Topics cards
+        working-directory: accessibility-resource
+        run: |
+          npm run test:hot-topics
+          npm run check:hot-topics
+
       # Section index pages, the contributor dashboard and the site index are
       # generated, not committed. Run the same generators as deploy.yml, in the
       # same order, so this build matches the site that goes live.
