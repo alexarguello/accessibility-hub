@@ -2,7 +2,6 @@
 title: Accessible E-Readers
 description: "Common problems people with vision loss report with accessible e-readers, such as limited book formats, Braille support and cost."
 sidebar_position: 2
-hide_title: true
 level: beginner
 type: reference
 status: draft
@@ -29,7 +28,6 @@ author:
 eta: 2025-12-31
 ---
 
-#### Accessible e-readers
 Users want better format support, richer navigation, improved image accessibility, reliable Braille integration, and more affordable devices. Here are common user complaints about accessible e-readers:
   - Limited Book Formats: Not all e-books are available in accessible formats (e.g., some DRM-protected or image-based PDFs are not readable).
   - Inconsistent Accessibility: Some e-reader apps or devices have incomplete screen reader or Braille support, especially for navigation, bookmarks, or highlighting.

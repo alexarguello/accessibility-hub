@@ -1,7 +1,6 @@
 ---
 title: Accessibility APIs & SDKs
 sidebar_position: 2
-hide_title: true
 level: intermediate
 type: resource-list
 status: draft

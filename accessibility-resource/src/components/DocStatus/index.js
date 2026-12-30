@@ -25,10 +25,15 @@ export function useDocStatus(to) {
   return data?.docs?.[route]?.status?.toLowerCase();
 }
 
+/** The badge's text for a status, or '' for a finished page. */
+export function statusLabel(status) {
+  return isUnfinished(status) ? badgeText[status] ?? 'Draft' : '';
+}
+
 /** Visible text label for an unfinished page. Renders nothing for finished pages. */
 export function StatusBadge({ status }) {
   if (!isUnfinished(status)) return null;
-  return <span className={styles.badge}>{badgeText[status] ?? 'Draft'}</span>;
+  return <span className={styles.badge}>{statusLabel(status)}</span>;
 }
 
 /**

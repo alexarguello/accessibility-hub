@@ -3,76 +3,76 @@
     "message": "Próxima",
     "description": "The label for version current"
   },
-  "sidebar.tutorialSidebar.category.About": {
+  "sidebar.docsSidebar.category.About": {
     "message": "Acerca de",
-    "description": "The label for category 'About' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'About' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.For Users": {
+  "sidebar.docsSidebar.category.For Users": {
     "message": "Para usuarios",
-    "description": "The label for category 'For Users' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'For Users' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.By Disability Type": {
+  "sidebar.docsSidebar.category.By Disability Type": {
     "message": "Por tipo de discapacidad",
-    "description": "The label for category 'By Disability Type' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'By Disability Type' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Aging & Dexterity": {
+  "sidebar.docsSidebar.category.Aging & Dexterity": {
     "message": "Envejecimiento y destreza",
-    "description": "The label for category 'Aging & Dexterity' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Aging & Dexterity' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Cognitive": {
+  "sidebar.docsSidebar.category.Cognitive": {
     "message": "Cognitiva",
-    "description": "The label for category 'Cognitive' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Cognitive' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Hearing": {
+  "sidebar.docsSidebar.category.Hearing": {
     "message": "Auditiva",
-    "description": "The label for category 'Hearing' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Hearing' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Mobility": {
+  "sidebar.docsSidebar.category.Mobility": {
     "message": "Movilidad",
-    "description": "The label for category 'Mobility' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Mobility' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Neurodiversity": {
+  "sidebar.docsSidebar.category.Neurodiversity": {
     "message": "Neurodiversidad",
-    "description": "The label for category 'Neurodiversity' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Neurodiversity' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Speech & Language": {
+  "sidebar.docsSidebar.category.Speech & Language": {
     "message": "Habla y lenguaje",
-    "description": "The label for category 'Speech & Language' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Speech & Language' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Understanding Visual Impairments": {
+  "sidebar.docsSidebar.category.Understanding Visual Impairments": {
     "message": "Discapacidad visual",
-    "description": "The label for category 'Understanding Visual Impairments' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Understanding Visual Impairments' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.For Developers": {
+  "sidebar.docsSidebar.category.For Developers": {
     "message": "Para desarrolladores",
-    "description": "The label for category 'For Developers' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'For Developers' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Community": {
+  "sidebar.docsSidebar.category.Community": {
     "message": "Comunidad",
-    "description": "The label for category 'Community' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Community' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Resources": {
+  "sidebar.docsSidebar.category.Resources": {
     "message": "Recursos",
-    "description": "The label for category 'Resources' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Resources' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Accessibility Learning Paths": {
+  "sidebar.docsSidebar.category.Accessibility Learning Paths": {
     "message": "Rutas de aprendizaje de accesibilidad",
-    "description": "The label for category 'Accessibility Learning Paths' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Accessibility Learning Paths' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Use Cases": {
+  "sidebar.docsSidebar.category.Use Cases": {
     "message": "Casos de uso",
-    "description": "The label for category 'Use Cases' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Use Cases' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Community Contributions": {
+  "sidebar.docsSidebar.category.Community Contributions": {
     "message": "Contribuciones de la comunidad",
-    "description": "The label for category 'Community Contributions' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Community Contributions' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Unmet Needs": {
+  "sidebar.docsSidebar.category.Unmet Needs": {
     "message": "Necesidades sin resolver",
-    "description": "The label for category 'Unmet Needs' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Unmet Needs' in sidebar 'docsSidebar'"
   },
-  "sidebar.tutorialSidebar.category.Hot Topics": {
+  "sidebar.docsSidebar.category.Hot Topics": {
     "message": "Temas de actualidad",
-    "description": "The label for category 'Hot Topics' in sidebar 'tutorialSidebar'"
+    "description": "The label for category 'Hot Topics' in sidebar 'docsSidebar'"
   }
 }

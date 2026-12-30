@@ -36,8 +36,8 @@ const THEMES = ['light', 'dark'];
  * pull request through: fix the page instead.
  */
 const KNOWN_FAILURES = {
-  'dark /': ['h1'],
-  'dark /hot-topics/': ['[class*="hotWord"]', '[class*="breadcrumb"] a', '#filter-context'],
+  // Empty: the dark theme failures on the homepage and Hot Topics are fixed.
+  // Entry format: 'dark /some-page/': ['css selector of the failing element'].
 };
 
 const WCAG_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];

@@ -17,7 +17,7 @@ const audiences = [
 test.describe('Audience entry points', () => {
   test('homepage offers one entry point per audience', async ({ page }) => {
     await page.goto(HOME_URL);
-    await expect(page.getByRole('heading', { level: 1, name: 'Accessibility Hub' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'A11YHub' })).toBeVisible();
     for (const audience of audiences) {
       await expect(page.getByRole('heading', { level: 3, name: audience.heading })).toBeVisible();
     }

@@ -1,7 +1,6 @@
 ---
 title: Mobility - External Resources
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -27,7 +26,7 @@ author:
 eta: 2025-12-31
 ---
 
-#### External Resources
+## External Resources
 - United Spinal Association - https://unitedspinal.org/
 - Christopher & Dana Reeve Foundation - https://www.christopherreeve.org/
 - AbilityNet - https://abilitynet.org.uk/

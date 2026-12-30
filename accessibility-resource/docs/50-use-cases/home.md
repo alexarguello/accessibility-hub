@@ -2,7 +2,6 @@
 title: Home and Daily Life Scenarios
 description: "Examples of using AI apps such as Be My Eyes and Seeing AI at home: describing a room, and reading prescriptions, receipts and documents."
 sidebar_position: 2
-hide_title: true
 level: beginner
 type: tutorial
 status: draft
@@ -25,23 +24,21 @@ author:
 eta: 2025-12-31
 ---
 
-### Home and Daily Life Scenarios
-
-#### Image Recognition with AI
+## Image Recognition with AI
 - **Example**: Take a picture of the kitchen, ask “What’s in this image?” or “What brand is the oven?” (AI: “It’s a SAMSUNG oven.”)
 - **Tool**: Be My Eyes AI
 
-#### Reading Labels and Receipts
+## Reading Labels and Receipts
 - **Prompts**:  
   - “Can you read this prescription for me?”  
   - “Can you tell me the value on this receipt?”
 - **Tool**: Be My Eyes
 
-#### Reading Printed Text
+## Reading Printed Text
 - **Tool**: Seeing AI
 - **Action**: Point phone at document, AI guides framing and reads aloud.
 
-#### Indoor Navigation
+## Indoor Navigation
 - **Use case**: Navigate hotels, restaurants, elevators using phone camera and AI.
 - **Prompts**:  
   - “Where is the restaurant from here?”  

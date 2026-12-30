@@ -1,7 +1,6 @@
 ---
 title: Roadmap
 sidebar_position: 6
-hide_title: true
 level: beginner
 type: overview
 status: draft

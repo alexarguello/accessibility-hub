@@ -1,7 +1,6 @@
 ---
 title: Getting Started
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: tutorial
 status: draft

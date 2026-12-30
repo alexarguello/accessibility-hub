@@ -2,15 +2,12 @@
 title: Map Legend
 sidebar_label: Map Legend
 sidebar_position: 5
-hide_title: true
 level: beginner
 type: reference
 status: published
 visibility: public
 ---
 <!-- AUTO-GENERATED FILE — DO NOT EDIT. Regenerated on merge -->
-
-## Map Legend
 
 Every section page shows a clickable map of its content. Each node
 encodes three pieces of information:
@@ -84,7 +81,7 @@ reader and no-JavaScript users.
 <text x="345" y="448" dominant-baseline="middle" font-size="12" font-family="sans-serif" fill="#64748b">solid</text>
 </svg>
 
-### Status — read the shape
+## Status — read the shape
 
 | Status | Shape | Border | Meaning |
 |---|---|---|---|
@@ -93,7 +90,7 @@ reader and no-JavaScript users.
 | Work in progress | Flag | Dashed | Actively being written |
 | Planned | Rounded | Long-dash | Stub — content to come |
 
-### Level — read the border pattern
+## Level — read the border pattern
 
 | Level | Border pattern | Border color | Meaning |
 |---|---|---|---|
@@ -102,7 +99,7 @@ reader and no-JavaScript users.
 | Advanced | Long-dash (8 4) | Purple `#dabef3` | Deep technical content |
 | Expert | Solid | Orange `#f6c8a5` | Specialist topics |
 
-### Folder colors — depth in the hierarchy
+## Folder colors — depth in the hierarchy
 
 Folder (section) nodes are always rectangles and use a separate
 background palette that shows how deep the section sits in the site
@@ -130,7 +127,7 @@ structure. Folder color does not encode status or level.
 | 3 | Teal | `#e6fffa` |
 | 4+ | Slate | `#f1f5f9` |
 
-### When a page has both
+## When a page has both
 
 The level border pattern takes priority over the status border.
 The shape still tells you the status, so both signals stay readable.

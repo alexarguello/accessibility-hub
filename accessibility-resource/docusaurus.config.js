@@ -65,7 +65,7 @@ const brokenLinks = process.env.A11YHUB_STRICT_LINKS === 'true' ? 'throw' : 'war
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Home',
+  title: 'A11YHub',
   tagline: 'A11YHub: Accessibility resources and tools',
   favicon: 'img/favicon.ico',
 
@@ -164,10 +164,11 @@ const config = {
       },
       image: 'img/a11yhub-social-card.png',
       navbar: {
-        title: 'Home',
+        title: 'A11YHub',
         logo: {
-          // ✅ Fixed: was duplicating "A11YHub Logo" as both alt text and link text
-          alt: 'A11YHub',
+          // Empty alt: the site name is the visible text right next to the logo,
+          // so a text alternative here would make the link read "A11YHub A11YHub".
+          alt: '',
           src: 'img/logo.svg',
           href: '/',
         },

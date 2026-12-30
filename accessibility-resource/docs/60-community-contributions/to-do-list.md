@@ -1,7 +1,6 @@
 ---
 title: To-Do List
 sidebar_position: 7
-hide_title: true
 level: beginner
 type: reference
 status: draft

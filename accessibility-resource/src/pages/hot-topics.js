@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import Link from '@docusaurus/Link';
+import Layout from '@theme/Layout';
 import styles from './HotTopics.module.css';
 import config from './hot-topics.config.json';
-import { StatusBadge, useDocStatus, isUnfinished } from '../components/DocStatus';
+import { StatusBadge, statusLabel, useDocStatus, isUnfinished } from '../components/DocStatus';
 
 const { topics } = config;
 
@@ -32,7 +33,8 @@ function TopicCard({ topic }) {
     <Link
       to={topic.link}
       className={`${styles.topicTag} ${styles[`topic-${topic.type}`]}`}
-      aria-label={`${categoryText[topic.type]}: ${topic.label}${unfinished ? ' (not finished yet)' : ''}`}
+      // The name must contain the visible text, badge included (WCAG 2.5.3 Label in Name).
+      aria-label={`${categoryText[topic.type]}: ${topic.label}${unfinished ? ` ${statusLabel(status)} (not finished yet)` : ''}`}
     >
       <span className={styles.topicLabel}>{topic.label}</span>
       {unfinished && (
@@ -67,13 +69,13 @@ export default function HotTopicsPage() {
   const hasActiveFilter = activeFilters.length > 0;
 
   return (
-    <main className={styles.hotTopics} role="main" aria-label="Hot Topics in Accessibility and AI">
+    // Layout supplies the navigation bar, skip link, search, footer and page title.
+    <Layout
+      title="Hot Topics in Accessibility and AI"
+      description="The most requested accessibility and AI topics on A11YHub. Filter by tools, concepts, protocols and use cases."
+    >
+    <main className={styles.hotTopics}>
       <div className={styles.container}>
-        {/* Breadcrumb — prevents this page from being a navigation dead-end */}
-        <nav aria-label="Breadcrumb" className={styles.breadcrumb}>
-          <Link to="/">← Home</Link>
-        </nav>
-
         <h1 className={styles.header}>
           <span className={styles.hotWord}>Hot</span> Topics in Accessibility &amp; AI
         </h1>
@@ -130,5 +132,6 @@ export default function HotTopicsPage() {
         </ul>
       </div>
     </main>
+    </Layout>
   );
 }

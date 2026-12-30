@@ -1,7 +1,6 @@
 ---
 title: Testimony Interview Template
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: checklist
 status: draft

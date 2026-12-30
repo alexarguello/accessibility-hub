@@ -1,7 +1,6 @@
 ---
 title: For Users
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: overview
 status: draft

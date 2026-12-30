@@ -1,7 +1,6 @@
 ---
 title: Neurodiversity - External Resources
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -29,7 +28,7 @@ author:
 eta: 2025-12-31
 ---
 
-#### External Resources
+## External Resources
 - [Autistic Self Advocacy Network](https://autisticadvocacy.org/)
 - [ADHD Foundation](https://www.adhdfoundation.org.uk/)
 - [British Dyslexia Association](https://www.bdadyslexia.org.uk/)

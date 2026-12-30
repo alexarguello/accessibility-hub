@@ -8,12 +8,12 @@ import styles from './index.module.css';
 export default function Home() {
   return (
     <Layout
-      title="Accessibility Hub"
+      title="Accessibility resources and tools"
       description="Accessibility resources and tools for people with disabilities, caregivers, developers, designers and contributors.">
       <main className={styles.home}>
         <div className={styles.container}>
           <header className={styles.hero}>
-            <h1 className={styles.title}>Accessibility Hub</h1>
+            <h1 className={styles.title}>A11YHub</h1>
             <p className={styles.subtitle}>
               Accessibility tools, guides and resources, gathered in one place. Choose
               the path that fits you.
