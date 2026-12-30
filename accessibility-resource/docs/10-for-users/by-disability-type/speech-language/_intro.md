@@ -93,15 +93,27 @@ For tools used after a stroke, see [AAC tools for stroke recovery](/docs/for-use
 
 ## Where to find support
 
-- [American Speech-Language-Hearing Association (ASHA)](https://www.asha.org/public/) explains conditions and helps you find a speech-language pathologist.
-- [National Aphasia Association](https://aphasia.org/) lists support groups and guides.
-- [More speech and language resources](/docs/for-users/by-disability-type/speech-language/external-resources) on this site.
+Contact details were checked in December 2026. If something here does not match what you find, contact the organization directly.
+
+### In the United States
+
+- [American Speech-Language-Hearing Association (ASHA)](https://www.asha.org/public/) explains speech, language and hearing conditions for the public.
+- [National Aphasia Association](https://aphasia.org/) offers information, an Aphasia ID card, an online community and resources for care partners. Phone 252-254-4449, email answers@aphasia.org.
+- [American Stroke Association](https://www.stroke.org/en/help-and-support) runs the Stroke Family Warmline for survivors and families: 1-888-478-7653.
+
+### In Europe
+
+- [Stroke Alliance for Europe (SAFE)](https://www.safestroke.eu/) represents stroke support organizations from more than 30 European countries. Email info@safestroke.eu.
+
+### Take part in research
+
+- The [Speech Accessibility Project](https://speechaccessibilityproject.beckman.illinois.edu/) at the University of Illinois collects voice recordings to make voice recognition work better for people with different speech. Check its website to see who can take part. Email speechaccessibility@beckman.illinois.edu.
 
 ## Sources
 
 - [Aphasia](https://www.nidcd.nih.gov/health/aphasia), National Institute on Deafness and Other Communication Disorders, updated April 2025
 - [Augmentative and Alternative Communication (AAC)](https://www.asha.org/public/speech/disorders/aac/), American Speech-Language-Hearing Association
 - [Aphasia: Communicating Through Barriers](https://www.stroke.org/en/about-stroke/effects-of-stroke/communication-and-aphasia/stroke-and-aphasia/aphasia-communicating-through-barriers), American Stroke Association
-- [Accessibility](https://www.apple.com/accessibility/), Apple
+- [Accessibility features](https://www.apple.com/accessibility/features/), Apple
 
 *Last reviewed: December 2026.*

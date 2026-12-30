@@ -72,7 +72,7 @@ This checklist is not a medical test and does not give a diagnosis. Abilities ca
 
 - **Mostly yes:** look at apps that speak and at language practice apps in [AAC tools for stroke recovery](/docs/for-users/by-disability-type/speech-language/stroke-aac-tools).
 - **Many "sometimes" or "no" answers:** start with simple tools such as yes and no cards and a picture board. The [Caregiver guide](/docs/for-users/by-disability-type/speech-language/stroke-caregiver-guide) explains how.
-- **Signs of sadness or anxiety:** tell the doctor. Depression after a stroke is common and can be treated.
+- **Signs of sadness or anxiety:** tell the doctor. Depression after a stroke is common, and the care team can make a plan to treat it.
 - **For more detail:** fill in the [Stroke communication profile questionnaire](/docs/for-users/by-disability-type/speech-language/stroke-profile-questionnaire).
 
 ## Sources

@@ -95,10 +95,21 @@ Neurodivergent people often describe strengths such as deep focus on things they
 
 ## Where to find support
 
-- [Autistic Self Advocacy Network (ASAN)](https://autisticadvocacy.org/) is run by and for autistic people.
-- [CHADD](https://chadd.org/) supports children and adults with ADHD.
-- [International Dyslexia Association](https://dyslexiaida.org/) has fact sheets for families.
-- [More neurodiversity resources](/docs/for-users/by-disability-type/neurodiversity/external-resources) on this site.
+Contact details were checked in December 2026. If something here does not match what you find, contact the organization directly.
+
+### In the United States
+
+- [Autistic Self Advocacy Network (ASAN)](https://autisticadvocacy.org/) is run by and for autistic people. Use the contact form on its website.
+- [CHADD](https://chadd.org/) supports children and adults with ADHD. Phone 1-866-200-8098, Monday to Friday, 1 to 5 pm Eastern time.
+- [International Dyslexia Association](https://dyslexiaida.org/) has information for families. Use the contact page on its website.
+- [Understood](https://www.understood.org/) is a nonprofit with free guidance and tools on ADHD, dyslexia and other learning and thinking differences.
+
+### In Europe and the United Kingdom
+
+- [Autism-Europe](https://www.autismeurope.org/) brings together almost 90 autism associations from 40 countries. Phone +32 2 675 75 05, email secretariat@autismeurope.org.
+- [ADHD Europe](https://www.adhdeurope.eu/) is the umbrella organization for ADHD groups in Europe. Email info@adhdeurope.eu.
+- [European Dyslexia Association](https://eda-info.eu/) is the umbrella organization for dyslexia and dyscalculia groups in Europe. Email eda-info@eda-info.eu.
+- [British Dyslexia Association](https://www.bdadyslexia.org.uk/) supports people with dyslexia in the UK. Phone 0333 405 4555.
 
 ## Sources
 
@@ -107,5 +118,6 @@ Neurodivergent people often describe strengths such as deep focus on things they
 - [Autistic Self Advocacy Network](https://autisticadvocacy.org/)
 - [Android Accessibility Help](https://support.google.com/accessibility/android), Google
 - [Windows accessibility features](https://www.microsoft.com/en-us/windows/accessibility-features), Microsoft
+- [Accessibility features](https://www.apple.com/accessibility/features/), Apple
 
 *Last reviewed: December 2026.*

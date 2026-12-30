@@ -65,13 +65,12 @@ Autism, ADHD and dyslexia are also covered on our [Neurodiversity](/docs/for-use
 ### Reading and understanding
 
 - **Have text read aloud.** Look for Speak Screen on iPhone, Select to Speak on Android, and Read aloud in the Microsoft Edge browser.
-- **Reading modes** remove ads and clutter and let you change text size and spacing. Look for Reader in Safari, Reading mode on Android, and Immersive Reader in Microsoft Edge.
+- **Reading modes** remove ads and clutter and let you change text size and spacing. Look for Accessibility Reader on iPhone, Reading mode on Android, and Immersive Reader in Microsoft Edge.
 - **Easy-read documents** use short sentences and pictures. Ask services if they have an easy-read version.
 
 ### A simpler phone
 
-- **Assistive Access** on iPhone and iPad shows only a few large buttons for the apps a person needs, such as calls, messages and photos. A family member or caregiver can set it up.
-- On Android, a simpler home screen app can do the same. Phones made for older adults also have this.
+- **Assistive Access** on iPhone gives a simpler screen with fewer, more focused features, made for people with cognitive disabilities. A family member or caregiver can help set it up.
 
 ### Focus
 
@@ -90,10 +89,20 @@ Autism, ADHD and dyslexia are also covered on our [Neurodiversity](/docs/for-use
 
 ## Where to find support
 
-- [Alzheimer's Association](https://www.alz.org/) has a free 24/7 Helpline in the United States at 1-800-272-3900.
+Contact details were checked in December 2026. If something here does not match what you find, contact the organization directly.
+
+### In the United States
+
+- [Alzheimer's Association](https://www.alz.org/) has a free 24/7 Helpline: 800-272-3900.
 - [The Arc](https://thearc.org/) supports people with intellectual and developmental disabilities and their families.
-- [Brain Injury Association of America](https://biausa.org/) offers information and support after brain injury.
-- [More cognitive resources](/docs/for-users/by-disability-type/cognitive/external-resources) on this site.
+- [Brain Injury Association of America](https://biausa.org/) offers information for survivors and caregivers. National Brain Injury Information Center: 1-800-444-6443.
+- [National Center for Learning Disabilities](https://www.ncld.org/) works for people with learning disabilities. Phone 301-966-2234.
+
+### In Europe and the United Kingdom
+
+- [Alzheimer Europe](https://www.alzheimer-europe.org/) lists Alzheimer's associations in 39 European countries. Phone +352 29 79 70, email info@alzheimer-europe.org.
+- [Inclusion Europe](https://www.inclusion-europe.eu/) is the European movement of people with intellectual disabilities and their families. Phone +32 25 02 28 15.
+- [Mencap](https://www.mencap.org.uk/) is a UK charity for people with a learning disability, their families and carers. Its website has a Learning Disability Helpline page.
 
 ## Sources
 
@@ -102,6 +111,6 @@ Autism, ADHD and dyslexia are also covered on our [Neurodiversity](/docs/for-use
 - [Alzheimer's Disease Facts and Figures](https://www.alz.org/alzheimers-dementia/facts-figures), Alzheimer's Association, 2026
 - [Android Accessibility Help](https://support.google.com/accessibility/android), Google
 - [Windows accessibility features](https://www.microsoft.com/en-us/windows/accessibility-features), Microsoft
-- [Accessibility](https://www.apple.com/accessibility/), Apple
+- [Accessibility features](https://www.apple.com/accessibility/features/) and [Assistive Access User Guide](https://support.apple.com/guide/assistive-access-iphone/welcome/ios), Apple
 
 *Last reviewed: December 2026.*

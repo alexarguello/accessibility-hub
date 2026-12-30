@@ -31,7 +31,7 @@ This guide is general information, not medical advice. The person's care team, e
 :::
 
 :::warning Know the signs of a new stroke
-A face that droops, an arm that is weak, or speech that is suddenly slurred or strange: call your emergency number right away (911 in the United States). Fast treatment saves brain.
+Sudden loss of balance, a change in vision, a face that droops, an arm that is weak, or speech that is slurred or strange: call your emergency number right away, even if the signs go away. The number is 911 in the United States and 112 in the European Union. Note the time the signs started.
 :::
 
 ## Understand what has changed
@@ -43,7 +43,7 @@ A face that droops, an arm that is weak, or speech that is suddenly slurred or s
 
 Aphasia changes language. The person is still an adult with their own thoughts, opinions and sense of humor.
 
-Many people improve a lot in the first few months, and progress can continue for years with practice and therapy.
+The fastest recovery usually happens in the first three to four months. Some people keep improving into the first and second year.
 
 ## Communication tips
 
@@ -62,7 +62,7 @@ Many people improve a lot in the first few months, and progress can continue for
 
 - **Simple tools:** a picture board, an alphabet board, yes and no cards, a notebook and pen, a photo album of family and places.
 - **Apps and devices** that speak for the person. See [AAC tools for stroke recovery](/docs/for-users/by-disability-type/speech-language/stroke-aac-tools).
-- **A card that explains aphasia,** to show in shops or on the bus. The National Aphasia Association and stroke organizations offer them.
+- **A card that explains aphasia,** to show in shops or on the bus. The National Aphasia Association offers an Aphasia ID card.
 - **Routines:** the same words, signals and order each day make things easier to follow.
 
 To work out which tools fit, fill in the [Stroke communication needs checklist](/docs/for-users/by-disability-type/speech-language/stroke-communication-checklist) or the longer [profile questionnaire](/docs/for-users/by-disability-type/speech-language/stroke-profile-questionnaire) and take it to the speech-language pathologist.
@@ -76,21 +76,26 @@ To work out which tools fit, fill in the [Stroke communication needs checklist](
 
 ## Feelings: theirs and yours
 
-- Frustration, sadness and anger are normal after a stroke. Depression is also common, and it can be treated. Tell the doctor if the person seems low, withdrawn or hopeless for more than two weeks.
+- Frustration, sadness and anger are normal after a stroke. Depression is also common: as many as 30 to 50 percent of stroke survivors have it at some point, and it can slow recovery. Tell the doctor if the person seems low, withdrawn or hopeless, so they can make a plan.
 - Celebrate small steps.
-- Caring for someone is hard work. Accept help, rest, and keep your own medical appointments.
+- Caring for someone is hard work. Take regular breaks by asking family, friends or neighbors to help. Eat well, move and rest.
 - Join a support group for caregivers, in person or online. Hearing from people in the same situation helps.
 
 ## Where to find support
 
-- [American Stroke Association](https://www.stroke.org/en/help-and-support) has information and support for survivors and caregivers.
-- [National Aphasia Association](https://aphasia.org/) lists aphasia groups and programs.
+Contact details were checked in December 2026. If something here does not match what you find, contact the organization directly.
+
+- [American Stroke Association](https://www.stroke.org/en/help-and-support) (United States) offers support groups, caregiver resources and the Stroke Family Warmline: 1-888-478-7653.
+- [National Aphasia Association](https://aphasia.org/) (United States) offers an Aphasia ID card, an online community and resources for care partners. Phone 252-254-4449, email answers@aphasia.org.
+- [Stroke Alliance for Europe (SAFE)](https://www.safestroke.eu/) represents stroke support organizations from more than 30 European countries. Email info@safestroke.eu to find one near you.
 - [Aphasia communication quick start for caregivers](/docs/for-users/by-disability-type/mobility/aphasia-communication-quickstart) on this site, for the first days.
 
 ## Sources
 
 - [Aphasia](https://www.nidcd.nih.gov/health/aphasia), National Institute on Deafness and Other Communication Disorders, updated April 2025
 - [Aphasia: Communicating Through Barriers](https://www.stroke.org/en/about-stroke/effects-of-stroke/communication-and-aphasia/stroke-and-aphasia/aphasia-communicating-through-barriers), American Stroke Association
+- [Stroke Symptoms and Warning Signs](https://www.stroke.org/en/about-stroke/stroke-symptoms) and [15 Things Caregivers Should Know After a Loved One Has Had a Stroke](https://www.stroke.org/en/help-and-support/for-family-caregivers/15-things-caregivers-Should-know-after-a-loved-one-has-had-a-stroke), American Stroke Association
+- [Emergency number 112](https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm), Your Europe
 - [Augmentative and Alternative Communication (AAC)](https://www.asha.org/public/speech/disorders/aac/), American Speech-Language-Hearing Association
 
 *Last reviewed: December 2026.*

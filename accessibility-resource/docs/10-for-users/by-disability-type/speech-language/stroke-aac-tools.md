@@ -33,7 +33,7 @@ After a stroke, aphasia, slurred speech or weakness in a hand can make talking a
 This page is general information, not medical advice. A speech-language pathologist (SLP) can test what the person can do and recommend the right tool. Using AAC does not stop speech from coming back.
 :::
 
-Prices and features change. Check the app store page before you install or pay. We have not tested every tool listed here.
+Prices and features change, and we have not tested these tools ourselves. Details below come from each maker's website in December 2026. Check with the maker before you pay.
 
 ## Start simple: tools without technology
 
@@ -49,25 +49,25 @@ These cost little, never run out of battery and are often the best place to begi
 
 | Tool | What it does | Works on | Cost |
 |------|--------------|----------|------|
-| [Cboard](https://www.cboard.io/) | Picture board that speaks what you select | Web, Android | Free |
+| [Cboard](https://www.cboard.io/) | Picture board that speaks what you select, in 46 languages | Web browser, iPhone, Android | Free |
 | Live Speech | Speaks out loud what you type | iPhone, iPad, Mac | Built in |
-| Look to Speak | Choose phrases with your eyes | Android | Free |
+| [Look to Speak](https://play.google.com/store/apps/details?id=com.androidexperiments.looktospeak) | Choose phrases with your eyes. From Google. | Android | No price listed on Google Play |
 | [Spoken](https://spokenaac.com/) | Tap words to build sentences, with word prediction. Made for teens and adults. | iPhone, iPad, Mac, Android | Free to try, then paid |
-| [Proloquo2Go](https://www.assistiveware.com/products/proloquo2go) | Full symbol-based communication app | iPhone, iPad | Paid |
+| [Proloquo2Go](https://www.assistiveware.com/products/proloquo2go) | Full symbol-based communication app | iPhone, iPad, Mac | Paid, about 300 US dollars |
 
 ## Dedicated communication devices
 
-Companies such as [Lingraphica](https://lingraphica.com/) and [Tobii Dynavox](https://www.tobiidynavox.com/) make devices built only for communication. Some can be controlled with the eyes for people who cannot use their hands. They are expensive, but in the United States, Medicare and some insurance plans may cover a speech-generating device when a speech-language pathologist recommends it and a doctor prescribes it. Ask the SLP how to arrange a trial.
+Companies such as [Lingraphica](https://lingraphica.com/) and [Tobii Dynavox](https://www.tobiidynavox.com/) make devices built only for communication. Some can be controlled with the eyes for people who cannot use their hands. They are expensive. In the United States, Medicare can cover a speech-generating device for a person with a severe speech impairment, after a written evaluation by a speech-language pathologist and an order from the treating doctor. Medicare does not cover ordinary tablets or phones. To check your own case, call Medicare at 1-800-633-4227 (TTY 1-877-486-2048). In other countries, ask the speech therapist or your health service what is funded.
 
 ## Apps for practicing language
 
 These are therapy exercises, not communication tools. They work best alongside therapy with a speech-language pathologist.
 
-- [Constant Therapy](https://constanttherapy.com/): speech, language and thinking exercises that adjust to the person's level. Subscription.
-- [Tactus Therapy](https://tactustherapy.com/): apps for understanding, naming, reading and writing, such as Language Therapy 4-in-1. Paid, with free trial versions.
+- [Constant Therapy](https://constanttherapyhealth.com/constant-therapy/): speech, language and thinking exercises that adjust to the person's progress. Paid, with a free trial.
+- [Tactus Therapy](https://tactustherapy.com/): apps for understanding, naming, reading and writing, such as Language Therapy 4-in-1. One-time purchase, with a free version to try.
 - [Lingraphica TalkPath Therapy](https://lingraphica.com/): speaking, listening, reading and writing exercises. Free.
 
-General "brain training" games are sold for memory and attention. There is little proof that they help recovery from a stroke, so ask the care team before you pay for one.
+General "brain training" games are sold for memory and attention. Ask the care team before you pay for one.
 
 ## How to choose
 
@@ -84,7 +84,8 @@ More help: the [Caregiver guide for post-stroke communication](/docs/for-users/b
 
 - [Augmentative and Alternative Communication (AAC)](https://www.asha.org/public/speech/disorders/aac/), American Speech-Language-Hearing Association
 - [Aphasia](https://www.nidcd.nih.gov/health/aphasia), National Institute on Deafness and Other Communication Disorders, updated April 2025
-- [Android Accessibility Help](https://support.google.com/accessibility/android), Google
-- [Accessibility](https://www.apple.com/accessibility/), Apple
+- [Speech Generating Devices](https://cms.gov/training-education/medicare-learning-networkr-mln/compliance/medicare-provider-compliance-tips/speech-generating-devices), Centers for Medicare & Medicaid Services
+- [Talk to Someone](https://www.medicare.gov/talk-to-someone), Medicare.gov
+- [Accessibility features](https://www.apple.com/accessibility/features/), Apple
 
 *Last reviewed: December 2026.*

@@ -50,7 +50,7 @@ All of these are in the Accessibility settings. They are free.
 
 - **Use your voice.** Ask the voice assistant to call, send a message or set a reminder. Use dictation (the microphone key on the keyboard) to write without typing.
 - **Make things bigger.** Increase the text size and the display size so buttons are larger and easier to tap.
-- **Change how touch works.** If you tap by accident or your hand shakes, the phone can ignore short or repeated touches. Look for Touch Accommodations on iPhone and "Touch and hold delay" on Android.
+- **Change how touch works.** If you tap by accident or your hand shakes, the phone can ignore short or repeated touches. Look for Touch Accommodations on iPhone and "Touch & hold delay" on Android.
 - **Replace hard gestures.** AssistiveTouch on iPhone and the Accessibility Menu on Android put actions such as screenshot, volume and lock on a large on-screen menu, so you do not need to pinch or press small side buttons.
 - **Control everything by voice.** Voice Control on iPhone and Voice Access on Android let you use the whole phone without touching it.
 
@@ -59,7 +59,7 @@ A case with a grip or a strap, a stand and a stylus with a thick barrel can also
 ## Make your computer easier to use
 
 - **Sticky Keys** lets you press shortcut keys one at a time instead of together.
-- **Slower pointer and double-click speed** make the mouse easier to control.
+- **Filter Keys** ignores brief or repeated key presses, and a larger mouse pointer is easier to follow.
 - **A trackball, a vertical mouse or a large-key keyboard** can reduce pain and need less precise movement.
 - **Dictation and voice control** are built into Windows and Mac.
 
@@ -69,13 +69,13 @@ A case with a grip or a strap, a stand and a stylus with a thick barrel can also
 - Jar and bottle openers, button hooks and zipper pulls.
 - Lever door handles and taps in place of round knobs.
 - Smart speakers and smart plugs, to control lights and appliances by voice.
-- Pill organizers that are easy to open. Pharmacies can provide non-childproof caps if you ask.
+- Pill organizers that are easy to open. Ask your pharmacist about caps that are easier to open.
 
 An occupational therapist can suggest tools and exercises for your hands and show you ways to protect your joints.
 
 ## Staying safe
 
-More than one in four people aged 65 or older fall each year. Many smartwatches and medical alert devices can detect a hard fall and call for help. Good lighting, grab bars in the bathroom and removing loose rugs also reduce the risk.
+More than one in four people aged 65 or older fall each year. Some smartwatches and medical alert devices can detect a hard fall and call for help. Good lighting, grab bars in the bathroom and removing loose rugs also reduce the risk.
 
 ## Tips for family and caregivers
 
@@ -86,17 +86,27 @@ More than one in four people aged 65 or older fall each year. Many smartwatches 
 
 ## Where to find support
 
-- [National Institute on Aging](https://www.nia.nih.gov/health) has plain-language health information for older adults and caregivers.
-- [Arthritis Foundation](https://www.arthritis.org/) offers tips for daily living with arthritis.
-- [Parkinson's Foundation](https://www.parkinson.org/) has a free Helpline in the United States at 1-800-473-4636.
-- [More aging and dexterity resources](/docs/for-users/by-disability-type/aging-dexterity/external-resources) on this site.
+Contact details were checked in December 2026. If something here does not match what you find, contact the organization directly.
+
+### In the United States
+
+- [National Institute on Aging](https://www.nia.nih.gov/health) has plain-language health information for older adults and caregivers. Phone 800-222-2225, email niaic@nia.nih.gov.
+- [Eldercare Locator](https://eldercare.acl.gov/) is a public service that connects older adults and their families with local services. Phone 1-800-677-1116.
+- [Arthritis Foundation](https://www.arthritis.org/) offers information and support for living with arthritis. Helpline 1-800-283-7800.
+- [Parkinson's Foundation](https://www.parkinson.org/) Helpline: 1-800-473-4636, email Helpline@Parkinson.org.
+
+### In Europe and the United Kingdom
+
+- [Parkinson's Europe](https://www.parkinsonseurope.org/) provides information on Parkinson's across Europe. Use the contact page on its website.
+- [AbilityNet](https://abilitynet.org.uk/) is a UK charity that helps older and disabled people use technology. Helpline 0300 180 0028, email enquiries@abilitynet.org.uk.
 
 ## Sources
 
 - [Prevalence of Diagnosed Arthritis, United States, 2019 to 2021](https://www.cdc.gov/mmwr/volumes/72/wr/mm7241a1.htm), U.S. Centers for Disease Control and Prevention
 - [Android Accessibility Help](https://support.google.com/accessibility/android), Google
 - [Windows accessibility features](https://www.microsoft.com/en-us/windows/accessibility-features), Microsoft
-- [Accessibility](https://www.apple.com/accessibility/), Apple
+- [Accessibility features](https://www.apple.com/accessibility/features/), Apple
+- [Make your mouse, keyboard, and other input devices easier to use](https://support.microsoft.com/en-us/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use-10733da7-fa82-88be-0672-f123d4b3dcfe), Microsoft
 - [Falls and Fractures in Older Adults: Causes and Prevention](https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention), National Institute on Aging
 
 *Last reviewed: December 2026.*
