@@ -89,6 +89,25 @@ def _mermaid_block(lines, clicks, class_lines):
     )
 
 
+def is_unlisted(frontmatter):
+    """True for pages hidden with `unlisted: true` (kept at their address, but out of
+    the sidebar, the search and these maps)."""
+    return str(frontmatter.get('unlisted', '')).strip().lower() == 'true'
+
+
+def has_listed_content(folder_path):
+    """True when the folder, or any folder below it, holds a page that is not unlisted."""
+    for root, dirs, files in os.walk(folder_path):
+        if '99-contribute' in dirs:
+            dirs.remove('99-contribute')
+        for name in files:
+            if not name.endswith('.md') or name.startswith('.') or name == 'index.md':
+                continue
+            if not is_unlisted(parse_frontmatter(os.path.join(root, name))):
+                return True
+    return False
+
+
 def build_mermaid(folder_path, rel_path, depth, parent_id=None,
                   max_depth_override=None, style_config=None):
     if style_config is None:
@@ -145,6 +164,8 @@ def build_mermaid(folder_path, rel_path, depth, parent_id=None,
     for e in entries:
         full = os.path.join(folder_path, e)
         if os.path.isdir(full):
+            if not has_listed_content(full):
+                continue
             combined.append((e, True, get_folder_sidebar_position(full)))
         elif e.endswith('.md') and e not in ("index.md", "_intro.md") and not e.startswith('.'):
             fm = parse_frontmatter(full)
@@ -173,7 +194,7 @@ def build_mermaid(folder_path, rel_path, depth, parent_id=None,
             node_styles = apply_styling_to_node(
                 extract_tags_from_frontmatter(fm), style_config, fm
             )
-            if node_styles['exclude']:
+            if node_styles['exclude'] or is_unlisted(fm):
                 continue
 
             # Leaf nodes: shape + fill + text + border-dash from status
@@ -409,6 +430,13 @@ def walk_folders():
     for root, dirs, files in os.walk(ROOT_DIR):
         if '99-contribute' in dirs:
             dirs.remove('99-contribute')
+        if not has_listed_content(root):
+            # Every page here is unlisted: a section page would be an empty map.
+            dirs[:] = []
+            stale = os.path.join(root, "index.md")
+            if os.path.isfile(stale):
+                os.remove(stale)
+            continue
         if [f for f in files if f.endswith('.md')] or dirs:
             rel = os.path.relpath(root, ROOT_DIR)
             generate_index_md(root, "" if rel == "." else rel)

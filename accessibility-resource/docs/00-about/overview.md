@@ -46,7 +46,6 @@ Bridge the gap between accessibility needs and inclusive technology by:
   - Applications: curated app categories and open-source options
   - Example: Screen Readers (/accessibility-hub/docs/for-users/by-disability-type/vision/screen-readers)
 - For Developers (/accessibility-hub/docs/for-developers)
-  - Accessibility APIs & SDKs (/accessibility-hub/docs/for-developers/apis-sdks)
   - Accessible Web Dev Checklist (/accessibility-hub/docs/for-developers/accessible-web-dev-checklist)
   - Engineering Gaps & Design Patterns (/accessibility-hub/docs/for-developers/engineering-gaps)
   - How to Contribute (/accessibility-hub/docs/for-developers/how-to-contribute)
@@ -55,12 +54,10 @@ Bridge the gap between accessibility needs and inclusive technology by:
 - Use Cases (/accessibility-hub/docs/use-cases)
   - Home, Work, and Future scenarios
 - Resources (/accessibility-hub/docs/resources)
-  - Tool Directory, Legal Standards, Tutorials, Research
+  - Tool Directory, Legal Standards, Tutorials
   - Example: Legal Standards (/accessibility-hub/docs/resources/legal-standards)
 - Unmet Needs (/accessibility-hub/docs/unmet-needs)
   - Gaps and future possibilities to inspire new solutions
-- Community (/accessibility-hub/docs/community)
-  - Personas, Events, Forums, Success Stories
 - Community Contributions (/accessibility-hub/docs/community-contributions)
   - Getting Started, What’s Missing?, To-Do List, Interview Template
 - Contributor Dashboard (/accessibility-hub/docs/contribute)
