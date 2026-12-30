@@ -41,7 +41,7 @@ test.describe('Audience entry points', () => {
 
 test.describe('Unfinished pages are labelled', () => {
   test('a draft page shows a notice above its content', async ({ page }) => {
-    await page.goto('/accessibility-hub/docs/hot-topics/color-contrast/');
+    await page.goto('/accessibility-hub/docs/use-cases/work/');
     await expect(page.getByRole('note').filter({ hasText: 'This page is not finished' })).toBeVisible();
   });
 
@@ -52,7 +52,7 @@ test.describe('Unfinished pages are labelled', () => {
 
   test('links to draft pages say so in the link text', async ({ page }) => {
     await page.goto('/accessibility-hub/people-and-caregivers/');
-    await expect(page.getByRole('link', { name: /^Hearing\s+Draft$/ })).toBeVisible();
+    await expect(page.getByRole('link', { name: /^Home and daily life\s+Draft$/ })).toBeVisible();
     await expect(page.getByRole('link', { name: 'Screen readers', exact: true })).toBeVisible();
   });
 });

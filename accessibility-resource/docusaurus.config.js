@@ -63,6 +63,30 @@ const spanishEnabled = process.env.A11YHUB_ENABLE_ES === 'true';
 // never stops the site from publishing: the deploy reports it instead.
 const brokenLinks = process.env.A11YHUB_STRICT_LINKS === 'true' ? 'throw' : 'warn';
 
+const byDisability = '/docs/for-users/by-disability-type';
+const mergedPages = [
+  { from: '/docs/hot-topics/seeing-ai', to: `${byDisability}/vision#apps-that-describe-the-world` },
+  {
+    from: '/docs/hot-topics/real-time-captions',
+    to: `${byDisability}/hearing#captions-and-alerts-on-your-phone-or-computer`,
+  },
+  { from: '/docs/hot-topics/voice-navigation', to: `${byDisability}/mobility#using-a-phone-or-computer` },
+  { from: '/docs/hot-topics/dyslexia-support', to: `${byDisability}/neurodiversity` },
+  { from: '/docs/hot-topics/smart-homes', to: `${byDisability}/aging-dexterity#around-the-home` },
+  {
+    from: '/docs/hot-topics/color-contrast',
+    to: '/docs/for-developers/accessible-web-dev-checklist#visual-design--contrast',
+  },
+  { from: '/docs/hot-topics/accessibility-audit', to: '/docs/hot-topics/accessibility-testing' },
+  { from: '/docs/use-cases/future', to: '/docs/use-cases/home#future-possibilities' },
+  { from: '/docs/community/events', to: '/docs/resources/conferences-events' },
+  { from: ['/docs/community/forums', '/docs/community'], to: '/docs/resources/communities-groups' },
+  {
+    from: ['/docs/community-contributions/to-do-list', '/docs/community-contributions/whats-missing'],
+    to: '/docs/community-contributions/contributing#find-something-to-work-on',
+  },
+];
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'A11YHub',
@@ -105,7 +129,17 @@ const config = {
   clientModules: ['./src/clientModules/scrollableTables.js'],
 
   // Exposes each doc's frontmatter status to the homepage, audience pages and Hot Topics.
-  plugins: [docStatusPlugin],
+  plugins: [
+    docStatusPlugin,
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Very short pages that were merged into a fuller page. Their old
+        // addresses keep working and lead to the part that covers the topic.
+        redirects: mergedPages,
+      },
+    ],
+  ],
 
   themes: [
     '@docusaurus/theme-mermaid',

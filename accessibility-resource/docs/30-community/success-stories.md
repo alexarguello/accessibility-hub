@@ -4,6 +4,7 @@ sidebar_position: 3
 level: beginner
 type: reference
 status: draft
+unlisted: true
 content_status: placeholder
 audience:
   - end-user

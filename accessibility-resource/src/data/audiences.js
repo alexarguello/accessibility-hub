@@ -180,8 +180,10 @@ export const audiences = [
             to: '/docs/for-developers/ai-agents-read-your-accessibility-tree',
           },
           { label: 'Developer case studies', to: '/docs/for-developers/case-studies' },
-          { label: 'Inclusive design', to: '/docs/hot-topics/inclusive-design' },
-          { label: 'Color contrast', to: '/docs/hot-topics/color-contrast' },
+          {
+            label: 'Color contrast',
+            to: '/docs/for-developers/accessible-web-dev-checklist#visual-design--contrast',
+          },
         ],
       },
       {
