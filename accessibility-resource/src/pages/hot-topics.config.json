@@ -11,6 +11,7 @@
     { "label": "Seeing AI",            "type": "tool",     "link": "/docs/for-users/by-disability-type/vision#apps-that-describe-the-world" },
     { "label": "Accessibility Testing","type": "protocol", "link": "/docs/hot-topics/accessibility-testing" },
     { "label": "Smart Homes",          "type": "use",      "link": "/docs/for-users/by-disability-type/aging-dexterity#around-the-home" },
-    { "label": "Dyslexia Support",     "type": "concept",  "link": "/docs/for-users/by-disability-type/neurodiversity" }
+    { "label": "Dyslexia Support",     "type": "concept",  "link": "/docs/for-users/by-disability-type/neurodiversity" },
+    { "label": "Accessible Presentations", "type": "protocol", "link": "/docs/hot-topics/accessible-presentations", "lastReviewed": "2026-12-30" }
   ]
 }
