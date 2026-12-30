@@ -1,12 +1,13 @@
 ---
-title: Contributing to the Accessibility Hub
-description: "How to contribute to the Accessibility Hub: find current needs, add or improve a page, write the frontmatter, and submit a pull request."
+title: Contributing to A11YHub
+sidebar_label: "Contributing guide"
+description: "The full guide to contributing to A11YHub: where help is needed, content rules, frontmatter, local checks, pull requests and what the automated checks do."
 sidebar_position: 1
 hide_title: true
 level: intermediate
 type: guide
-status: draft
-content_status: needs-update
+status: published
+content_status: current
 audience:
   - developer
   - educator
@@ -27,169 +28,165 @@ topics:
   - aria
 author:
   - Alexandra Arguello Saenz (https://github.com/alexarguello)
-eta: 2025-12-31
 ---
 
-# Contributing to the Accessibility Hub
+# Contributing to A11YHub
 
-## Choose How You Want to Help
+Thank you for your interest in contributing. A11YHub aims to be a reliable, well-organized and easy-to-use resource for people with disabilities, caregivers, developers, designers, educators and advocates. It grows through people who share what they know.
 
-There are two ways to contribute. Pick the one that fits you.
+## Choose how you want to help
 
 - **I want to share in my own words.** No technical skills needed. You fill in one form, and a reviewer turns it into a page and credits you. Go to [Share Your Knowledge, No Technical Skills Needed](./share-your-knowledge.md).
-- **I want to add or edit pages myself.** You are comfortable with Git and Markdown, or want to learn. Keep reading this page, or jump to [How to Contribute](#how-to-contribute).
+- **I want to make my first change to a page.** Follow [Getting Started: Your First Contribution](./getting-started.md), a step-by-step tutorial.
+- **I want to interview someone and share their experience.** Use the [Testimony Interview Template](./interview-template.md).
+- **I know Git and Markdown and want the rules.** Keep reading. This page is the reference.
 
-## About This Guide
-Thank you for your interest in contributing to our **Accessibility Hub**!
-Our mission is to create the **most reliable, well-organized, and user-friendly resource** for anyone involved in making the world more accessible. This includes tools, guidelines, and resources for improving digital accessibility in areas such as screen readers, assistive technologies, visual impairments, and more.
-By contributing, you help developers, individuals with disabilities, accessibility testers, educators, and advocates find the resources they need to support accessible technology.
-## Goals of the Accessibility Hub
-1. **Promote Awareness**: Provide actionable and relatable accessibility information.
-2. **Serve All Skill Levels**: Create resources for **beginners, experienced professionals, educators**, and **end users**.
-3. **Cover Diverse Topics**: Include tools, best practices, regulations, user experience insights, and accessibility technologies.
-4. **Improve Accessibility Culture**: Reduce barriers and make digital spaces inclusive.
+## Find something to work on
 
-## Accessible Emoji Policy (Docs and Readme)
-- Headings (H1–H6), nav labels, and primary link labels must be plain text; do not include emoji characters.
-- Decorative emojis may be used in body text sparingly and must not be the sole carrier of meaning. Always provide clear text.
-- Generated artifacts (e.g., Mermaid maps, legends): emojis are stripped from node labels; legends provide textual explanations.
-- Authoring rules:
-  - Replace heading emojis with text-only headings.
-  - If you keep emojis in body text, prefer `<span aria-hidden="true">🙂</span>` with adjacent visible text. In MDX, wrap directly; in MD, rely on our build tooling.
-- UI components:
-  - Homepage cards render as: title + `<span aria-hidden="true">{emoji}</span>`; the span is only rendered when an emoji is present.
-- Tooling and CI:
-  - Our Docusaurus build uses a remark plugin that strips emojis from headings.
-  - Remark lint runs in CI and will fail PRs that include emojis in headings.
+### What the hub needs most
 
-## How to Contribute
-Not sure where to start? Here’s how you can pitch in:
-### 1. Browse Current Needs
-Check the last section in the sidebar called `Contribute`. Here you'll find examples of **resources we need**, as well as requests for improvements to existing materials.
-### 2. Add or Improve Resources
-Have your own idea? Follow these steps:
-- Browse `/docs/` to find the right folder for your topic.
-- Copy the [`/docs/.template.md`](https://github.com/alexarguello/accessibility-hub/blob/main/accessibility-resource/docs/.template.md) file as a starting point for your new resource.
-- Rename your file (e.g., `screen-readers.md`, `dos-and-donts.md`).
+- **Pages still in draft.** Unfinished pages carry a label in the menus and on the page. Each one is an invitation to finish it.
+- **Reviews and comparisons** of assistive tools, written by people who use them.
+- **Tutorials** that take a reader from start to finish on one task.
+- **Case studies** of accessibility work in a real product, including what went wrong.
+- **Testimonies and user interviews.** See the [Testimony Interview Template](./interview-template.md).
+- **Research on AI tools for accessibility**: what they do well, and where they fail.
+- **Training material** that teaches people with disabilities to use the accessibility features of everyday software.
+- **Tests and fixes for the site itself.** The site should meet the standards it describes.
 
-⚠️ Do not name files `_intro.md` or `index.md` — these are reserved for folder landing pages.
+### Where to look
 
-### 3. Write and Format the Frontmatter
-At the top of every Markdown file, include your **frontmatter** to classify, tag, and describe the resource. 
-Frontmatter is essential YAML metadata included in every resource file to ensure classification, seamless system integration, and proper organization. Here are the key highlights:
+- [Open issues on GitHub](https://github.com/alexarguello/accessibility-hub/issues) list the pages and fixes that are wanted, each with its tasks. This is the project's to-do list. Comment on an issue to claim it before you start.
+- The [contributor dashboard](/docs/contribute) lists pages whose authors have asked for help or for a review, and pages published recently.
+- [Unmet Needs and Future Possibilities](../70-unmet-needs/unmet-needs.md) describes problems that no tool solves well yet, for people who want to build or research something new.
+- Have an idea that is not on any list? [Open an issue](https://github.com/alexarguello/accessibility-hub/issues/new/choose) or start a thread in [GitHub Discussions](https://github.com/alexarguello/accessibility-hub/discussions).
 
-1. **Purpose**: Frontmatter provides structure by categorizing and describing resources, making them easier to manage and access.
-2. **Required Fields**:
-  - `title`: A concise, descriptive name for the resource (e.g., "Introduction to ARIA").
-  - `type`: The content type (e.g., `overview`, `guide`, `tutorial`, `reference`).
-  - `level`: The intended audience expertise level (`beginner`, `intermediate`, or `advanced`).
-  - `status`: The development stage of the resource (`draft`, `wip`, `published`).
-  - `topics`: Tags summarizing the content, with a focus on:
-    - Broad categories like `accessibility`.
-    - Specific prefixes such as `assistive-technology`.
-    - More about topics [here the Topics guide](/docs/community-contributions/TOPICS_GUIDE)
+## Content rules
 
-For the full guide, refer to [FRONTMATTER_GUIDE](/docs/community-contributions/FRONTMATTER_GUIDE).
+These rules apply to every page.
 
-The required fields are `title`, `description`, `level`, `type`, `status`, `content_status`, `audience` and `disability_type`. The guide lists the allowed values for each.
+1. **Confirm every fact before it is published.** Check each link, phone number, price and claim against the organization's own page. List what you used in a "Sources" section at the end of the page.
+2. **If a fact cannot be confirmed, leave it out,** or give the organization's phone number or email so readers can contact it directly.
+3. **Write for readers in more than one country.** Say which country a service or a law belongs to, and add resources for other regions when you can.
+4. **Use plain language.** Avoid jargon, explain technical terms, and write for all skill levels.
+5. **No medical, legal or financial advice.** Describe what exists, and point to the people who can advise.
+6. **Write accessible pages.** Use headings in order, lists, descriptive link text, and a text alternative for every image.
+7. **Test what you recommend.** If you describe a tool or a technique, try it first.
 
-### 4. Check Your Page Locally
-Run these from the `accessibility-resource` folder before you open a pull request:
+### Emojis
+
+- Headings, menu labels and main link labels must be plain text, with no emojis. The site build removes emojis from headings, and the heading check in [Check your page locally](#4-check-your-page-locally) reports them.
+- You may use an emoji in body text now and then, but never as the only carrier of meaning. Always write the meaning in words too.
+- In MDX files, hide a decorative emoji from screen readers with `<span aria-hidden="true">🙂</span>` next to visible text.
+- Do not use emojis in diagram labels.
+
+## How to add or edit a page
+
+### 1. Choose the place
+
+- Browse `docs/` to find the folder that fits your topic.
+- Copy [`docs/.template.md`](https://github.com/alexarguello/accessibility-hub/blob/main/accessibility-resource/docs/.template.md) as the starting point for a new page.
+- Give the file a short name in lowercase letters and hyphens, such as `screen-readers.md`.
+
+:::warning
+Do not name a file `_intro.md` or `index.md`. These names are reserved for section pages. Do not edit by hand any `index.md`, `docs/full-sitemap.md` or `docs/00-about/legend.md`. They are generated.
+:::
+
+### 2. Write the frontmatter
+
+The frontmatter is the YAML block at the top of every Markdown file. The site uses it to classify the page, to build the section maps, and to label pages that are not finished.
+
+The required fields are `title`, `description`, `level`, `type`, `status`, `content_status`, `audience` and `disability_type`. The most important ones:
+
+- `title`: a short, descriptive name, such as "Introduction to ARIA".
+- `description`: one sentence, about 160 characters, on what the page answers and for whom.
+- `type`: the kind of content, such as `overview`, `guide`, `tutorial`, `reference` or `checklist`.
+- `level`: `beginner`, `intermediate`, `advanced` or `expert`.
+- `status`: `draft`, `wip`, `published` or `planned`.
+
+The [Frontmatter Guide](./FRONTMATTER_GUIDE.md) lists every field and its allowed values. The [Topics Guide](./TOPICS_GUIDE.md) lists the topics in use.
+
+### 3. Write the page
+
+Follow the [content rules](#content-rules). End the page with a "Sources" section.
+
+#### Diagrams
+
+You can add a Mermaid diagram in a fenced `mermaid` code block. A diagram must never be the only place the information lives:
+
+- Write the same content as a numbered list or a table **before** the diagram, and say that the diagram repeats it.
+- Give the diagram an `accTitle:` and an `accDescr:` line so screen readers announce what it is.
+
+### 4. Check your page locally
+
+Run these from the `accessibility-resource` folder before you open a pull request. If your computer does not recognise `python`, use `python3`.
 
 ```bash
 npm ci
 python flatmap-tools/generate_mermaids.py
-npx remark docs/your-folder/your-page.md --frail --quiet --use ./remark/no-heading-emojis.mjs
+npx remark docs/your-folder/your-page.md --frail --quiet --no-stdout --use ./remark/no-heading-emojis.mjs
 npx markdown-link-check --config .mlc-config.json --quiet docs/your-folder/your-page.md
 npm run build
 npm run serve
 ```
 
 - The generator adds your page to the section maps. Run it again after you add or rename a page.
-- The link check reports dead links. Fix them before you submit.
+- The `remark` command checks that no heading contains an emoji.
+- The link check reports dead links, including links to other websites. Fix them before you submit.
 - `npm run serve` shows the built site at `http://localhost:3000/accessibility-hub/`. Open your page and read it once.
 
-### Diagrams
-You can add a Mermaid diagram in a fenced `mermaid` code block. A diagram must never be the only place the information lives:
-
-- Write the same content as a numbered list or a table **before** the diagram, and say that the diagram repeats it.
-- Give the diagram an `accTitle:` and an `accDescr:` line so screen readers announce what it is.
-- Do not use emojis in node labels.
-
-### 5. Submit a Pull Request
-Create a Pull Request (PR) in our GitHub repository. Include a summary of your changes, why they're important, and mention any related GitHub issues.
+### 5. Open a pull request
 
 - Start a new branch from `main` for each change, and open the pull request against `main`.
 - Keep one change per pull request. Small pull requests are reviewed faster and are easier to trace later.
-- The automated checks run on every pull request to `main`. The site is published when the pull request is merged.
+- In the description, summarize what you changed and why, and mention any related issue or discussion.
 
-## About `_intro.md` Pages
-Each directory in `/docs/` can have an `_intro.md` as a **topic landing page**.
-### Guidelines for `_intro.md` Files
-- Keep it **short and clear** (max 2–3 paragraphs).
-- Define the purpose of the section and direct users to subtopics.
-- Mention the expected audience, whether beginners, experienced developers, end-users, or educators.
-- Ensure the section remains partially visible above **visual diagrams** or **flatmaps** on the site.
+## What the automated checks do
 
-## Pull Request Guidelines
-When submitting a PR, ensure:
-- All **required frontmatter fields** are present.
-- **Optional fields** are only added if relevant (e.g., `eta` for planned work).
-- Files are placed in the correct folder within `/docs/`.
-- Your content aligns with our **accessibility-first values**.
+These checks run on every pull request to `main`:
 
-Automated checks run on pull requests to `main`: a site build, the end-to-end tests and an accessibility scan. The build and the end-to-end tests must pass.
+- **Site build.** The build fails if a link to another page of the site is broken.
+- **End-to-end tests and accessibility scan.** The scan runs axe on key pages in the light and dark themes. Any WCAG A or AA violation it finds fails the check.
 
-Links are not checked automatically on pull requests, because checking every page takes about 40 minutes. Check the links of your own page locally (step 4). Maintainers run the full link check by hand from the repository's Actions tab.
+Both must pass before a pull request is merged. When it is merged, the site is published.
 
-Frontmatter is not validated automatically yet. Check it against the [FRONTMATTER_GUIDE](/docs/community-contributions/FRONTMATTER_GUIDE) yourself:
-- Required fields are present and use the allowed values.
-- **For planned or in-progress resources**: an `eta` field (completion date) is included.
+Some things are not checked automatically, so check them yourself:
 
-⚠️ **Tip**: If there’s an issue or discussion related to your PR, reference it in the description!
+- **Links to other websites.** Checking every page takes about 40 minutes, so maintainers run the full link check by hand from the repository's Actions tab. Check your own page with the command in step 4.
+- **Emojis in headings.** Run the `remark` command in step 4.
+- **Frontmatter.** Compare yours with the [Frontmatter Guide](./FRONTMATTER_GUIDE.md): the required fields are present and use the allowed values, and optional fields appear only when they are relevant.
 
-## Available Topics and Prefixes
-To maintain consistency, use the following **topics** when tagging your content:
-### General Categories
-- `accessibility`
-- `assistive-technology`
-- `visual-impairment`
-- `design-principles`
-- `standards` (WCAG, ARIA, etc.)
+## Section pages (`_intro.md`)
 
-### Tools (Prefix: `tool:`)
-- `tool:JAWS`
-- `tool:NVDA`
-- `tool:VoiceOver`
-- `tool:Narrator`
-- `tool:Orca`
+Each folder in `docs/` can have an `_intro.md` as its landing page.
 
-### Providers (Prefix: `provider:`)
-- `provider:freedom-scientific`
-- `provider:microsoft`
-- `provider:apple`
-- `provider:nv-access`
+- Keep it short and clear: two or three paragraphs.
+- Say what the section is for and who it is for, and point to the pages in it.
+- The generated section map appears below your text, so the text should make sense on its own.
 
-Include your tags as **specific and accurate as possible** — these improve searchability and structure for other contributors.
-For more details, check out the [Topics by Category](/docs/community-contributions/TOPICS_GUIDE).
+## Topics and prefixes
 
-## Formatting and Writing Guidelines
-1. **Focus on Accessibility**: Write with an accessibility-first mindset, including inclusive examples (e.g., using headings, lists, and descriptive text).
-2. **Use Clear Language**: Avoid technical jargon whenever possible. Cater to all skill levels.
-3. **Cite Reliable Sources**: Reference official accessibility standards (e.g., WCAG, ARIA specifications).
-4. **Test Recommendations**: Ensure tools or techniques described in your resource are tested and validated.
+Use consistent `topics` so pages can be found and grouped.
 
-## Contributor Responsibilities
-Contributors help ensure this hub is **valuable and up-to-date** by:
-- Responding to resource requests.
-- Keeping planned content on schedule (`eta` informed).
-- Updating `draft` or `wip` resources once complete.
+- General categories, such as `accessibility`, `assistive-technology`, `visual-impairment`, `design-principles` and `standards`.
+- Tools take the prefix `tool:`, such as `tool:JAWS`, `tool:NVDA`, `tool:VoiceOver`, `tool:Narrator` and `tool:Orca`.
+- Providers take the prefix `provider:`, such as `provider:freedom-scientific`, `provider:microsoft`, `provider:apple` and `provider:nv-access`.
 
-## “Planned” or “Work in Progress” Resources
-If your resource is still being developed, set its `status` to `planned` or `wip` and include an **estimated completion date** (`eta`).
-**Why?**:
-- It prevents duplication.
-- Maintainers and other contributors can monitor progress or assist.
+Be as specific and accurate as you can. The [Topics Guide](./TOPICS_GUIDE.md) has the full list.
 
-Thank you for helping make the Accessibility Hub a trusted, inclusive, and insightful resource!
+## Planned and in-progress pages
 
+If your page is not finished, set its `status` to `planned` or `wip` and add an `eta` line with the date you expect to finish.
+
+- It prevents two people from writing the same page.
+- Maintainers and other contributors can follow progress or offer help.
+
+When the page is complete, set the status to `published` and remove the `eta` line. If you can no longer finish a page, say so on its issue or pull request so someone else can take it.
+
+## Licence
+
+Text is published under [CC BY 4.0](https://github.com/alexarguello/accessibility-hub/blob/main/LICENSE-docs). Code is under the [MIT licence](https://github.com/alexarguello/accessibility-hub/blob/main/LICENSE). Contributions are published under these licences.
+
+Thank you for helping make A11YHub a trusted, inclusive and useful resource.
+
+*Last reviewed: December 2026.*
