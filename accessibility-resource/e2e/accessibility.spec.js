@@ -23,6 +23,7 @@ const KEY_PAGES = [
   { name: 'Resources', path: '/docs/resources/' },
   { name: 'Article', path: '/docs/for-developers/accessible-web-dev-checklist/' },
   { name: 'Contribute', path: '/docs/contribute/' },
+  { name: 'Article with a diagram', path: '/docs/for-developers/accessibility-tests-in-ci/' },
 ];
 
 const THEMES = ['light', 'dark'];
@@ -86,3 +87,12 @@ for (const theme of THEMES) {
     }
   });
 }
+
+// A standalone HTML page in static/, outside the Docusaurus shell. It has one
+// fixed light design, so it is checked once and not per theme.
+test('AI-readiness dashboard (/ai-readiness/) has no WCAG A or AA violations', async ({ page }) => {
+  const response = await page.goto(`${BASE}/ai-readiness/`, { waitUntil: 'networkidle' });
+  expect(response?.status(), '/ai-readiness/ should load').toBe(200);
+  const { violations } = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze();
+  expect(violations, `\n${describeViolations(violations)}\n`).toEqual([]);
+});
