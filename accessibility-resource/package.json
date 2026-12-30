@@ -12,7 +12,7 @@
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
-    "lint:md": "remark \"**/*.md\" --frail --quiet --use ./remark/no-heading-emojis.mjs",
+    "lint:md": "remark \"docs/**/*.md\" \"*.md\" --frail --quiet --use ./remark/no-heading-emojis.mjs",
     "lint:links": "find docs -name '*.md' -print0 | xargs -0 markdown-link-check --config .mlc-config.json --quiet",
     "check:hot-topics": "node hot-topics-upkeep/review.mjs",
     "test:hot-topics": "node --test hot-topics-upkeep/review.test.mjs",
@@ -55,7 +55,7 @@
     ]
   },
   "engines": {
-    "node": ">=18.0"
+    "node": ">=20.0"
   },
   "overrides": {
     "@easyops-cn/docusaurus-search-local": {
