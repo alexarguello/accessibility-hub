@@ -28,8 +28,22 @@ jobs:
         working-directory: accessibility-resource
         run: npm ci
 
+      # Section index pages, the contributor dashboard and the site index are
+      # generated, not committed. Run the same generators as deploy.yml, in the
+      # same order, so this build matches the site that goes live.
+      - name: Run content generators
+        working-directory: accessibility-resource
+        run: |
+          python3 flatmap-tools/generate_mermaids.py
+          python3 flatmap-tools/generate_contribute_dashboard.py
+          python3 flatmap-tools/generate_site_index.py
+
+      # Broken internal links fail this step. The live deploy does not set
+      # this variable, so there they are reported without stopping the site.
       - name: Build Docusaurus
         working-directory: accessibility-resource
+        env:
+          A11YHUB_STRICT_LINKS: 'true'
         run: npm run build
 
       - name: Upload build artifact
@@ -39,9 +53,11 @@ jobs:
           path: accessibility-resource/build
           retention-days: 1
 
-  # ── 2. E2E TESTS (on built site) ─────────────────────────────────────────
+  # ── 2. E2E TESTS AND ACCESSIBILITY AUDIT (on built site) ─────────────────
+  # Includes e2e/accessibility.spec.js: axe-core on key pages in the light and
+  # dark themes. Any WCAG A or AA violation it finds fails this job.
   e2e:
-    name: E2E tests (Playwright)
+    name: E2E tests and accessibility audit (Playwright + axe)
     runs-on: ubuntu-latest
     needs: build
     steps:
@@ -79,37 +95,3 @@ jobs:
           name: playwright-report
           path: accessibility-resource/playwright-report/
           retention-days: 7
-
-  # ── 3. ACCESSIBILITY AUDIT (on built site) ────────────────────────────────
-  a11y-audit:
-    name: Accessibility audit (pa11y)
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Set up Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Install pa11y-ci
-        run: npm install -g pa11y-ci serve
-
-      - name: Download build artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: docusaurus-build
-          path: build
-
-      - name: Serve site and run audit
-        run: |
-          serve build -l 3000 &
-          sleep 3
-          pa11y-ci \
-            --config .pa11y-config.json \
-            --sitemap http://localhost:3000/accessibility-hub/sitemap.xml \
-            --sitemap-find 'https://alexarguello.github.io' \
-            --sitemap-replace 'http://localhost:3000'
-        # Non-blocking until all issues are resolved
-        continue-on-error: true
