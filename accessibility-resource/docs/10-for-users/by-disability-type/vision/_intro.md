@@ -1,12 +1,12 @@
 ---
 title: Understanding Visual Impairments
-description: "The types of visual impairment, from low vision to color blindness, and their causes, in a screen reader-friendly guide."
+description: "Vision loss in plain language: common terms and causes, built-in tools, apps that describe the world, reading options, and tips for family."
 sidebar_position: 1
 hide_title: true
 level: beginner
 type: overview
-status: draft
-content_status: shallow
+status: published
+content_status: current
 audience:
   - end-user
   - caregiver
@@ -28,85 +28,89 @@ topics:
   - provider:nv-access
 author:
   - Alexandra Arguello Saenz (https://github.com/alexarguello)
-eta: 2025-12-31
 ---
 
-# Understanding Visual Impairments
+# Vision
 
-Welcome to this accessible and screen reader-friendly guide to understanding the different types of visual impairments. This document is based on reliable medical sources such as the Cleveland Clinic, the American Foundation for the Blind (AFB), and the Center for Parent Information and Resources.
+Vision loss covers a wide range, from needing strong magnification to seeing nothing at all. This page explains the common terms, the tools that help, and where to find support.
 
----
+:::note
+This page is general information, not medical advice. An eye doctor can examine your eyes and tell you what will help.
+:::
 
-## What is Visual Impairment? 🌟
+## How common it is
 
-Visual impairment refers to a significant loss of vision that cannot be corrected fully with glasses, contact lenses, medication, or surgery. It includes both partial and complete blindness.
+At least 2.2 billion people in the world have some vision impairment, according to the World Health Organization. Most people with vision loss are over 50, but it can happen at any age.
 
----
+## Words you may hear
 
-## Types of Visual Impairments 🔍
+- **Low vision:** vision loss that glasses, contact lenses, medicine or surgery cannot fully correct, and that makes daily tasks harder. Most people with vision loss have some usable sight.
+- **Blindness:** very little or no sight. Many people who are blind can still tell light from dark.
+- **Legal blindness:** a definition used in the United States to decide who qualifies for some services and benefits. It means vision of 20/200 or worse in the better eye with glasses, or a field of vision of 20 degrees or less.
+- **Color blindness (color vision deficiency):** difficulty telling some colors apart, most often red and green.
+- **Cortical or cerebral visual impairment (CVI):** vision loss caused by the brain, not the eyes. It is more common in children.
 
-### 1. **Low Vision**
-- **Definition**: Partial sight that interferes with daily activities.
-- **Characteristics**: Difficulty reading, recognizing faces, or seeing in low light.
-- **Support**: Magnifiers, large print materials, and screen readers.
+## Common causes
 
-### 2. **Complete Blindness**
-- **Definition**: Total lack of vision, including the inability to perceive light.
-- **Note**: This is rare; most people retain some light perception.
+Around the world, the leading causes of vision loss are:
 
-### 3. **Legal Blindness**
-- **Definition**: Visual acuity of 20/200 or worse in the better eye with correction, or a visual field of 20 degrees or less.
-- **Implication**: Qualifies for disability benefits and support services.
+- Needing glasses and not having them (refractive errors).
+- Cataracts, which cloud the lens of the eye.
+- Diabetic retinopathy, damage caused by diabetes.
+- Glaucoma, damage to the nerve of the eye.
+- Age-related macular degeneration, which affects the center of your vision.
 
-### 4. **Congenital Blindness**
-- **Definition**: Blindness present at birth.
-- **Causes**: Genetic conditions, birth defects, or prenatal infections.
+Many of these can be treated or slowed down if they are found early. Regular eye exams matter.
 
-### 5. **Cortical Visual Impairment (CVI)**
-- **Definition**: Vision loss due to brain damage, not eye damage.
-- **Common in**: Children with neurological conditions.
-- **Features**: Light-gazing, visual latency, and difficulty with visual complexity.
+:::warning See a doctor quickly
+Sudden vision loss, flashes of light, a dark curtain over part of your vision or sudden eye pain are emergencies. Get medical help right away.
+:::
 
-### 6. **Color Vision Deficiency (Color Blindness)**
-- **Definition**: Difficulty distinguishing certain colors.
-- **Types**: Red-green, blue-yellow, and total color blindness (achromatopsia).
-- **Note**: Not a form of blindness but a visual processing difference.
+## Tools that help
 
-### 7. **Nutritional Blindness**
-- **Cause**: Vitamin A deficiency.
-- **Symptoms**: Night blindness, dry eyes, and corneal damage.
+### Built into your phone and computer
 
-### 8. **Acquired Blindness**
-- **Definition**: Vision loss due to injury, disease, or aging.
-- **Examples**: Diabetic retinopathy, glaucoma, macular degeneration.
+- **Screen readers** read aloud what is on the screen: VoiceOver on Apple devices, TalkBack on Android and Narrator on Windows. See our [guide to screen readers](/docs/for-users/by-disability-type/vision/screen-readers).
+- **Magnification** enlarges part of the screen. Look for Zoom on Apple devices, Magnification on Android and Magnifier on Windows.
+- **Larger text, bold text, high contrast and color filters** are in the accessibility settings of every phone and computer.
 
----
+### Apps that describe the world
 
-## Causes of Visual Impairments 🧠
+- **Seeing AI** (free, iPhone and Android) reads text, describes scenes and recognizes products and money.
+- **Be My Eyes** (free, iPhone and Android) connects you by video with a sighted volunteer, or describes a photo using AI.
+- **Lookout** (free, Android) reads text and describes what the camera sees.
 
-- **Genetic disorders**
-- **Infections and trauma**
-- **Neurological conditions**
-- **Chronic diseases (e.g., diabetes, hypertension)**
+See more in [Applications](/docs/for-users/applications).
 
----
+### Reading
 
-## Assistive Technologies 🛠️
+- **Talking books and braille:** in the United States, the National Library Service (NLS) lends audio and braille books for free to people who cannot read standard print.
+- **Accessible e-books:** see [Accessible e-readers](/docs/for-users/by-disability-type/vision/e-readers).
 
-- Screen readers (e.g., JAWS, NVDA)
-- Braille displays
-- Audio books and tactile graphics
-- AI-powered navigation tools
+### Everyday tools
 
----
+Handheld and video magnifiers, large-print items, talking clocks and scales, white canes and guide dogs. A low vision specialist or vision rehabilitation service can help you choose and learn to use them.
 
-## Final Thoughts 💡
+## Tips for family and friends
 
-Visual impairments vary widely in cause and severity. With the right support and technology, individuals with visual impairments can lead independent and fulfilling lives.
+- Say who you are when you come in, and say when you leave.
+- Ask before you help. Do not grab an arm or move a cane.
+- Give clear directions such as "the chair is on your left," not "over there."
+- Keep things in the same place and keep walkways clear.
 
----
+## Where to find support
 
-*Sources:*
-- [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/24446-blindness)
-- [American Foundation for the Blind](https://www.afb.org/blindness-and-low-vision)
-- [Center for Parent Information and Resources](https://www.parentcenterhub.org/visualimpairment/)
+- [American Foundation for the Blind](https://www.afb.org/blindness-and-low-vision) has guides for living with vision loss.
+- [More vision resources](/docs/for-users/by-disability-type/vision/external-resources) on this site.
+
+## Sources
+
+- [Blindness and vision impairment](https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment), World Health Organization, February 2026
+- [Blindness and Low Vision](https://www.afb.org/blindness-and-low-vision), American Foundation for the Blind
+- [Blindness](https://my.clevelandclinic.org/health/diseases/24446-blindness), Cleveland Clinic
+- [Apply for NLS Services](https://www.loc.gov/nls/how-to-enroll/apply-for-nls-services/), National Library Service for the Blind and Print Disabled
+- [Seeing AI app launches on Android](https://blogs.microsoft.com/accessibility/seeing-ai-app-launches-on-android-including-new-and-updated-features-and-new-languages/), Microsoft
+- [Getting started with Be My Eyes](https://support.bemyeyes.com/hc/en-us/articles/360005528557-Getting-started-with-Be-My-Eyes), Be My Eyes
+- [Android Accessibility Help](https://support.google.com/accessibility/android), Google
+
+*Last reviewed: December 2026.*

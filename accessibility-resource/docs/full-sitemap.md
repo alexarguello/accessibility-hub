@@ -142,19 +142,19 @@ for_users_by_disability_type_speech_language["Speech Language"]
 for_users_by_disability_type --> for_users_by_disability_type_speech_language
 for_users_by_disability_type_speech_language_external_resources_md[["Speech & Language - External Resources"]]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_external_resources_md
-for_users_by_disability_type_speech_language_stroke_communication_checklist_md[["Stroke Communication Needs Checklist"]]
+for_users_by_disability_type_speech_language_stroke_communication_checklist_md["Stroke Communication Needs Checklist"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_communication_checklist_md
-for_users_by_disability_type_speech_language_stroke_aac_tools_md[["AAC Tools for Stroke Recovery"]]
+for_users_by_disability_type_speech_language_stroke_aac_tools_md["AAC Tools for Stroke Recovery"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_aac_tools_md
-for_users_by_disability_type_speech_language_stroke_caregiver_guide_md[["Caregiver Guide for Post-Stroke Communication"]]
+for_users_by_disability_type_speech_language_stroke_caregiver_guide_md["Caregiver Guide for Post-Stroke Communication"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_caregiver_guide_md
-for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md[["Stroke Communication Profile Questionnaire"]]
+for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md["Stroke Communication Profile Questionnaire"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md
 for_users_by_disability_type_vision["Vision"]
 for_users_by_disability_type --> for_users_by_disability_type_vision
 for_users_by_disability_type_vision_screen_readers_md["Screen Readers"]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_screen_readers_md
-for_users_by_disability_type_vision_e_readers_md[["Accessible E-Readers"]]
+for_users_by_disability_type_vision_e_readers_md["Accessible E-Readers"]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_e_readers_md
 for_users_by_disability_type_vision_external_resources_md[["Vision - External Resources"]]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_external_resources_md
@@ -431,19 +431,19 @@ classDef custom16 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharra
 class for_users_by_disability_type_speech_language custom16;
 classDef custom17 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
 class for_users_by_disability_type_speech_language_external_resources_md custom17;
-classDef custom18 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom18 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_speech_language_stroke_communication_checklist_md custom18;
-classDef custom19 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom19 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_speech_language_stroke_aac_tools_md custom19;
-classDef custom20 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom20 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_speech_language_stroke_caregiver_guide_md custom20;
-classDef custom21 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom21 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md custom21;
 classDef custom22 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
 class for_users_by_disability_type_vision custom22;
 classDef custom23 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_vision_screen_readers_md custom23;
-classDef custom24 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+classDef custom24 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
 class for_users_by_disability_type_vision_e_readers_md custom24;
 classDef custom25 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
 class for_users_by_disability_type_vision_external_resources_md custom25;
