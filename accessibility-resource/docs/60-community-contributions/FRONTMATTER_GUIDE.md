@@ -212,7 +212,7 @@ Use 2–4 tags per doc. Choose words a site visitor would search or browse by �
 
 > **`tags` vs `topics`** — these serve different systems:
 >
-> | | `tags` | `topics` |
+> | Aspect | `tags` | `topics` |
 > |---|---|---|
 > | **Rendered by** | Docusaurus — chip list on each page, `/docs/tags/` browsing | Internal — `/guide-me` chatbot + search index |
 > | **Audience** | Site visitors | Code and tools |

@@ -34,7 +34,7 @@ topics:
 
 A mix of free and paid courses from trusted organizations.
 
-### Foundational (Often Free)
+## Foundational (Often Free)
 
 - **[W3Cx on edX: Introduction to Web Accessibility](https://www.edx.org/course/web-accessibility-introduction)**  
   A four-week, self-paced course (4–5 hours/week) with no prerequisites. Created by the W3C WAI and UNESCO, it covers:  
@@ -69,7 +69,7 @@ A mix of free and paid courses from trusted organizations.
 - **[Microsoft Learn: Accessibility Fundamentals](https://docs.microsoft.com/en-us/learn/paths/accessibility-fundamentals/)**  
   A learning path (~2 h 40 m) broken into several modules, each module includes interactive labs and knowledge checks. Beginner level, no prerequisites.
 
-### Comprehensive (Often Paid)
+## Comprehensive (Often Paid)
 
 - **[Deque University](https://dequeuniversity.com/)**  
   A subscription-based platform with role-specific tracks for developers, designers, testers, and content strategists. Courses range from introductory to advanced testing, policy, and governance. Free access is offered to people with disabilities. Certifications validate skill levels.
@@ -93,7 +93,7 @@ A mix of free and paid courses from trusted organizations.
   - K–12 Access Toolkit and the K12 Access Summit  
   Registration includes both asynchronous modules and live-event sessions through AccessU.
 
-### Regional & Government
+## Regional & Government
 
 - **[DHS Trusted Tester (TT) Program (US)](https://www.dhs.gov/trusted-tester)**  
   A free, structured training and certification program for federal employees and contractors. E-learning modules cover web, desktop app, and document testing against Section 508. Certification requires passing a hands-on exam.

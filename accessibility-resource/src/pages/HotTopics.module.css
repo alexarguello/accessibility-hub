@@ -11,23 +11,25 @@
 
 /* ─── Colors ─────────────────────────────────────────────────────── */
 /* Every color on this page is a variable, so light and dark mode each get a
-   set that passes WCAG 1.4.3 (text 4.5:1) against its own background. */
+   set that passes WCAG 1.4.3 (text 4.5:1) against its own background. Borders
+   carry the topic type, so they pass WCAG 1.4.11 (3:1) against both the page
+   and the chip fill. */
 .hotTopics {
   --ht-accent: #7c2d12;
   --ht-muted: #444;
   --ht-focus: #005fcc;
 
-  --ht-tool-bg: #e6f4ea;      --ht-tool-border: #b4dfc5;      --ht-tool-text: #205d3b;
-  --ht-tool-bg-hover: #d0edda; --ht-tool-border-hover: #6dbf8c;
+  --ht-tool-bg: #e6f4ea;      --ht-tool-border: #3d8a5c;      --ht-tool-text: #205d3b;
+  --ht-tool-bg-hover: #d0edda; --ht-tool-border-hover: #2f7a4d;
 
-  --ht-concept-bg: #f1f5f9;   --ht-concept-border: #cbd5e1;   --ht-concept-text: #1e293b;
-  --ht-concept-bg-hover: #e2e8f0; --ht-concept-border-hover: #94a3b8;
+  --ht-concept-bg: #f1f5f9;   --ht-concept-border: #64748b;   --ht-concept-text: #1e293b;
+  --ht-concept-bg-hover: #e2e8f0; --ht-concept-border-hover: #475569;
 
-  --ht-protocol-bg: #e7f0fd;  --ht-protocol-border: #b6c8f3;  --ht-protocol-text: #1e40af;
-  --ht-protocol-bg-hover: #cfe0fb; --ht-protocol-border-hover: #7aaae8;
+  --ht-protocol-bg: #e7f0fd;  --ht-protocol-border: #4a72c8;  --ht-protocol-text: #1e40af;
+  --ht-protocol-bg-hover: #cfe0fb; --ht-protocol-border-hover: #3558b0;
 
-  --ht-use-bg: #fff0e6;       --ht-use-border: #f6c8a5;       --ht-use-text: #7c2d12;
-  --ht-use-bg-hover: #ffe4cc; --ht-use-border-hover: #e8a470;
+  --ht-use-bg: #fff0e6;       --ht-use-border: #b8652f;       --ht-use-text: #7c2d12;
+  --ht-use-bg-hover: #ffe4cc; --ht-use-border-hover: #9a4f1f;
 }
 
 :global([data-theme='dark']) .hotTopics {
@@ -157,19 +159,13 @@
   pointer-events: none;
 }
 
-/* Use Case filter button: inward-notch pentagon matches the card shape */
+/* Use Case filter button: inward-notch pentagon matches the card shape.
+   Its border is drawn in layers (see "use" under Topic Card below). */
 .useFilter {
-  background-color: var(--ht-use-bg);
-  color: var(--ht-use-text);
+  --ht-notch: 10px;
   border: none;
   border-radius: 4px 0 0 4px;
   padding-right: 1.2rem;
-  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%);
-  filter:
-    drop-shadow(1px 0 0 var(--ht-use-border))
-    drop-shadow(-1px 0 0 var(--ht-use-border))
-    drop-shadow(0 1px 0 var(--ht-use-border))
-    drop-shadow(0 -1px 0 var(--ht-use-border));
 }
 
 /* Checkmark shown on active filter buttons */
@@ -184,14 +180,11 @@
   box-shadow: 0 0 0 2px currentColor;
 }
 
-/* useFilter active: box-shadow doesn't follow clip-path; use stronger drop-shadow */
+/* useFilter active: box-shadow is cut off by clip-path, so thicken the edge */
 .useFilter.active {
   box-shadow: none;
-  filter:
-    drop-shadow(2px 0 0 var(--ht-use-text))
-    drop-shadow(-2px 0 0 var(--ht-use-text))
-    drop-shadow(0 2px 0 var(--ht-use-text))
-    drop-shadow(0 -2px 0 var(--ht-use-text));
+  --ht-use-edge: var(--ht-use-text);
+  --ht-use-edge-width: 4px;
   font-weight: bold;
 }
 
@@ -284,43 +277,62 @@
   border-color: var(--ht-protocol-border-hover);
 }
 
-/* ─── use: inward-notch pentagon + drop-shadow border ───────────── */
+/* ─── use: inward-notch pentagon + layered border ──────────────── */
 /* STATUS_STYLES 'wip' palette (orange).                              */
 /* clip-path creates a flag/label shape with V notch on the right —  */
 /* contained within layout bounds (no overflow, no adjacent overlap). */
-/* drop-shadow provides the visible border around the clipped shape.  */
+/* clip-path cuts off everything outside the shape, including borders, */
+/* outlines, box-shadow and drop-shadow. So the border is a layer:     */
+/* the element itself is filled with the border color and ::before,    */
+/* a slightly smaller copy of the shape, paints the fill on top of it. */
+/* Focus and the pressed filter state change that edge's color and     */
+/* width, which keeps both visible (WCAG 2.4.7, 1.4.11).               */
 .topic-use {
-  background-color: var(--ht-use-bg);
-  color: var(--ht-use-text);
+  --ht-notch: 12px;
   border: none;
   border-radius: 4px 0 0 4px;
   padding-right: 1.4rem;
-  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%);
-  filter:
-    drop-shadow(1px 0 0 var(--ht-use-border))
-    drop-shadow(-1px 0 0 var(--ht-use-border))
-    drop-shadow(0 1px 0 var(--ht-use-border))
-    drop-shadow(0 -1px 0 var(--ht-use-border));
 }
 
-/* focus: box-shadow doesn't follow clip-path — use filter instead */
-.topic-use:focus {
-  box-shadow: none;
-  filter:
-    drop-shadow(0 0 3px var(--ht-focus))
-    drop-shadow(1px 0 0 var(--ht-use-border))
-    drop-shadow(-1px 0 0 var(--ht-use-border))
-    drop-shadow(0 1px 0 var(--ht-use-border))
-    drop-shadow(0 -1px 0 var(--ht-use-border));
+.topic-use,
+.useFilter {
+  position: relative;
+  isolation: isolate;
+  color: var(--ht-use-text);
+  background-color: var(--ht-use-edge, var(--ht-use-border));
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--ht-notch)) 50%, 100% 100%, 0 100%);
+}
+
+.topic-use::before,
+.useFilter::before {
+  content: '';
+  position: absolute;
+  inset: var(--ht-use-edge-width, 2px);
+  z-index: -1;
+  background-color: var(--ht-use-bg);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 1.5px) 0,
+    calc(100% - var(--ht-notch) - 0.5px) 50%,
+    calc(100% - 1.5px) 100%,
+    0 100%
+  );
 }
 
 .topic-use:hover {
+  --ht-use-edge: var(--ht-use-border-hover);
+}
+
+.topic-use:hover::before {
   background-color: var(--ht-use-bg-hover);
-  filter:
-    drop-shadow(1px 0 0 var(--ht-use-border-hover))
-    drop-shadow(-1px 0 0 var(--ht-use-border-hover))
-    drop-shadow(0 1px 0 var(--ht-use-border-hover))
-    drop-shadow(0 -1px 0 var(--ht-use-border-hover));
+}
+
+.topic-use:focus,
+.useFilter:focus-visible {
+  outline: none;
+  box-shadow: none;
+  --ht-use-edge: var(--ht-focus);
+  --ht-use-edge-width: 4px;
 }
 
 /* ─── Reduce motion ──────────────────────────────────────────────── */

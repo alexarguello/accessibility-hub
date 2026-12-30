@@ -58,7 +58,7 @@ same.
 
 ### What happened
 
-| | Accessible version | Inaccessible version |
+| Tested with | Accessible version | Inaccessible version |
 |---|---|---|
 | Screen reader (NVDA) | Completed | **Failed.** The task couldn't even start. |
 | AI agent 1 | Completed in all runs | **Failed in all runs.** It used about 3× the tool calls and cost. |

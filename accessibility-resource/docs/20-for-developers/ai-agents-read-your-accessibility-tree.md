@@ -76,7 +76,7 @@ NVDA on Firefox, captured with the Speech Viewer. Verbatim transcripts and the c
 them are in the
 [run sheet](https://github.com/alexarguello/a11y-ai-readiness/blob/main/docs/nvda-run-sheet.md).
 
-| | `/accessible` | `/inaccessible`, keyboard | `/inaccessible`, mouse + NVDA |
+| Result | `/accessible` | `/inaccessible`, keyboard | `/inaccessible`, mouse + NVDA |
 |---|---|---|---|
 | Task completed | Yes — code `JCON-C7ED97` | **No** | **No**, even with a mouse |
 | Where it stopped | — | After the filter field; Tab leaves the page | Silent resubmission loop on meal preference |

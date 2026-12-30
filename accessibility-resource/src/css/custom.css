@@ -243,3 +243,12 @@ main header a[href$='/docs/tags/'] {
     display: none;
   }
 }
+
+/* ─── Mermaid diagrams, dark theme ───────────────────────────────── */
+/* The Mermaid dark theme draws arrow labels as #ccc on #585858, which is 4.43:1
+   and just under the 4.5:1 that WCAG 1.4.3 asks for. White text gives 7:1. */
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel,
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel p,
+[data-theme='dark'] .docusaurus-mermaid-container .edgeLabel span {
+  color: #fff;
+}
