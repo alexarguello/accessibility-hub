@@ -14,18 +14,12 @@ sidebar_position: 2
   <li><a href="../for-users/applications/">Applications</a></li>
   <li><a href="../for-users/by-disability-type/">By Disability Type</a></li>
   <li><a href="../for-users/by-disability-type/aging-dexterity/">Aging Dexterity</a></li>
-  <li><a href="../for-users/by-disability-type/aging-dexterity/external-resources/">Aging & Dexterity - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/cognitive/">Cognitive</a></li>
-  <li><a href="../for-users/by-disability-type/cognitive/external-resources/">Cognitive - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/hearing/">Hearing</a></li>
-  <li><a href="../for-users/by-disability-type/hearing/external-resources/">Hearing - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/mobility/">Mobility</a></li>
-  <li><a href="../for-users/by-disability-type/mobility/external-resources/">Mobility - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/mobility/aphasia-communication-quickstart/">Aphasia Communication Quick Start for Caregivers</a></li>
   <li><a href="../for-users/by-disability-type/neurodiversity/">Neurodiversity</a></li>
-  <li><a href="../for-users/by-disability-type/neurodiversity/external-resources/">Neurodiversity - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/speech-language/">Speech Language</a></li>
-  <li><a href="../for-users/by-disability-type/speech-language/external-resources/">Speech & Language - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/speech-language/stroke-communication-checklist/">Stroke Communication Needs Checklist</a></li>
   <li><a href="../for-users/by-disability-type/speech-language/stroke-aac-tools/">AAC Tools for Stroke Recovery</a></li>
   <li><a href="../for-users/by-disability-type/speech-language/stroke-caregiver-guide/">Caregiver Guide for Post-Stroke Communication</a></li>
@@ -33,7 +27,6 @@ sidebar_position: 2
   <li><a href="../for-users/by-disability-type/vision/">Vision</a></li>
   <li><a href="../for-users/by-disability-type/vision/screen-readers/">Screen Readers</a></li>
   <li><a href="../for-users/by-disability-type/vision/e-readers/">Accessible E-Readers</a></li>
-  <li><a href="../for-users/by-disability-type/vision/external-resources/">Vision - External Resources</a></li>
   <li><a href="../for-users/by-disability-type/vision/companies/">Companies Committed to Accessibility (Vision)</a></li>
   <li><a href="../about/">About</a></li>
   <li><a href="../about/overview/">Accessibility Hub Overview</a></li>
@@ -118,46 +111,32 @@ for_users_by_disability_type["By Disability Type"]
 for_users --> for_users_by_disability_type
 for_users_by_disability_type_aging_dexterity["Aging Dexterity"]
 for_users_by_disability_type --> for_users_by_disability_type_aging_dexterity
-for_users_by_disability_type_aging_dexterity_external_resources_md[["Aging & Dexterity - External Resources"]]
-for_users_by_disability_type_aging_dexterity --> for_users_by_disability_type_aging_dexterity_external_resources_md
 for_users_by_disability_type_cognitive["Cognitive"]
 for_users_by_disability_type --> for_users_by_disability_type_cognitive
-for_users_by_disability_type_cognitive_external_resources_md[["Cognitive - External Resources"]]
-for_users_by_disability_type_cognitive --> for_users_by_disability_type_cognitive_external_resources_md
 for_users_by_disability_type_hearing["Hearing"]
 for_users_by_disability_type --> for_users_by_disability_type_hearing
-for_users_by_disability_type_hearing_external_resources_md[["Hearing - External Resources"]]
-for_users_by_disability_type_hearing --> for_users_by_disability_type_hearing_external_resources_md
 for_users_by_disability_type_mobility["Mobility"]
 for_users_by_disability_type --> for_users_by_disability_type_mobility
-for_users_by_disability_type_mobility_external_resources_md[["Mobility - External Resources"]]
-for_users_by_disability_type_mobility --> for_users_by_disability_type_mobility_external_resources_md
 for_users_by_disability_type_mobility_aphasia_communication_quickstart_md["Aphasia Communication Quick Start for Caregivers"]
 for_users_by_disability_type_mobility --> for_users_by_disability_type_mobility_aphasia_communication_quickstart_md
 for_users_by_disability_type_neurodiversity["Neurodiversity"]
 for_users_by_disability_type --> for_users_by_disability_type_neurodiversity
-for_users_by_disability_type_neurodiversity_external_resources_md[["Neurodiversity - External Resources"]]
-for_users_by_disability_type_neurodiversity --> for_users_by_disability_type_neurodiversity_external_resources_md
 for_users_by_disability_type_speech_language["Speech Language"]
 for_users_by_disability_type --> for_users_by_disability_type_speech_language
-for_users_by_disability_type_speech_language_external_resources_md[["Speech & Language - External Resources"]]
-for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_external_resources_md
-for_users_by_disability_type_speech_language_stroke_communication_checklist_md[["Stroke Communication Needs Checklist"]]
+for_users_by_disability_type_speech_language_stroke_communication_checklist_md["Stroke Communication Needs Checklist"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_communication_checklist_md
-for_users_by_disability_type_speech_language_stroke_aac_tools_md[["AAC Tools for Stroke Recovery"]]
+for_users_by_disability_type_speech_language_stroke_aac_tools_md["AAC Tools for Stroke Recovery"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_aac_tools_md
-for_users_by_disability_type_speech_language_stroke_caregiver_guide_md[["Caregiver Guide for Post-Stroke Communication"]]
+for_users_by_disability_type_speech_language_stroke_caregiver_guide_md["Caregiver Guide for Post-Stroke Communication"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_caregiver_guide_md
-for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md[["Stroke Communication Profile Questionnaire"]]
+for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md["Stroke Communication Profile Questionnaire"]
 for_users_by_disability_type_speech_language --> for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md
 for_users_by_disability_type_vision["Vision"]
 for_users_by_disability_type --> for_users_by_disability_type_vision
 for_users_by_disability_type_vision_screen_readers_md["Screen Readers"]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_screen_readers_md
-for_users_by_disability_type_vision_e_readers_md[["Accessible E-Readers"]]
+for_users_by_disability_type_vision_e_readers_md["Accessible E-Readers"]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_e_readers_md
-for_users_by_disability_type_vision_external_resources_md[["Vision - External Resources"]]
-for_users_by_disability_type_vision --> for_users_by_disability_type_vision_external_resources_md
 for_users_by_disability_type_vision_companies_md[["Companies Committed to Accessibility (Vision)"]]
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_companies_md
 about["About"]
@@ -297,18 +276,12 @@ click for_users "../for-users/"
 click for_users_applications "../for-users/applications/"
 click for_users_by_disability_type "../for-users/by-disability-type/"
 click for_users_by_disability_type_aging_dexterity "../for-users/by-disability-type/aging-dexterity/"
-click for_users_by_disability_type_aging_dexterity_external_resources_md "../for-users/by-disability-type/aging-dexterity/external-resources/"
 click for_users_by_disability_type_cognitive "../for-users/by-disability-type/cognitive/"
-click for_users_by_disability_type_cognitive_external_resources_md "../for-users/by-disability-type/cognitive/external-resources/"
 click for_users_by_disability_type_hearing "../for-users/by-disability-type/hearing/"
-click for_users_by_disability_type_hearing_external_resources_md "../for-users/by-disability-type/hearing/external-resources/"
 click for_users_by_disability_type_mobility "../for-users/by-disability-type/mobility/"
-click for_users_by_disability_type_mobility_external_resources_md "../for-users/by-disability-type/mobility/external-resources/"
 click for_users_by_disability_type_mobility_aphasia_communication_quickstart_md "../for-users/by-disability-type/mobility/aphasia-communication-quickstart/"
 click for_users_by_disability_type_neurodiversity "../for-users/by-disability-type/neurodiversity/"
-click for_users_by_disability_type_neurodiversity_external_resources_md "../for-users/by-disability-type/neurodiversity/external-resources/"
 click for_users_by_disability_type_speech_language "../for-users/by-disability-type/speech-language/"
-click for_users_by_disability_type_speech_language_external_resources_md "../for-users/by-disability-type/speech-language/external-resources/"
 click for_users_by_disability_type_speech_language_stroke_communication_checklist_md "../for-users/by-disability-type/speech-language/stroke-communication-checklist/"
 click for_users_by_disability_type_speech_language_stroke_aac_tools_md "../for-users/by-disability-type/speech-language/stroke-aac-tools/"
 click for_users_by_disability_type_speech_language_stroke_caregiver_guide_md "../for-users/by-disability-type/speech-language/stroke-caregiver-guide/"
@@ -316,7 +289,6 @@ click for_users_by_disability_type_speech_language_stroke_profile_questionnaire_
 click for_users_by_disability_type_vision "../for-users/by-disability-type/vision/"
 click for_users_by_disability_type_vision_screen_readers_md "../for-users/by-disability-type/vision/screen-readers/"
 click for_users_by_disability_type_vision_e_readers_md "../for-users/by-disability-type/vision/e-readers/"
-click for_users_by_disability_type_vision_external_resources_md "../for-users/by-disability-type/vision/external-resources/"
 click for_users_by_disability_type_vision_companies_md "../for-users/by-disability-type/vision/companies/"
 click about "../about/"
 click about_overview_md "../about/overview/"
@@ -407,180 +379,166 @@ classDef custom4 fill:#f3e8fd,stroke:#dabef3,stroke-width:1.5px,stroke-dasharray
 class for_users_by_disability_type custom4;
 classDef custom5 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
 class for_users_by_disability_type_aging_dexterity custom5;
-classDef custom6 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_aging_dexterity_external_resources_md custom6;
+classDef custom6 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
+class for_users_by_disability_type_cognitive custom6;
 classDef custom7 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_cognitive custom7;
-classDef custom8 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_cognitive_external_resources_md custom8;
-classDef custom9 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_hearing custom9;
-classDef custom10 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_hearing_external_resources_md custom10;
+class for_users_by_disability_type_hearing custom7;
+classDef custom8 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
+class for_users_by_disability_type_mobility custom8;
+classDef custom9 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_mobility_aphasia_communication_quickstart_md custom9;
+classDef custom10 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
+class for_users_by_disability_type_neurodiversity custom10;
 classDef custom11 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_mobility custom11;
-classDef custom12 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_mobility_external_resources_md custom12;
+class for_users_by_disability_type_speech_language custom11;
+classDef custom12 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_speech_language_stroke_communication_checklist_md custom12;
 classDef custom13 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_users_by_disability_type_mobility_aphasia_communication_quickstart_md custom13;
-classDef custom14 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_neurodiversity custom14;
-classDef custom15 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_neurodiversity_external_resources_md custom15;
+class for_users_by_disability_type_speech_language_stroke_aac_tools_md custom13;
+classDef custom14 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_speech_language_stroke_caregiver_guide_md custom14;
+classDef custom15 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md custom15;
 classDef custom16 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_speech_language custom16;
-classDef custom17 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_speech_language_external_resources_md custom17;
-classDef custom18 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_speech_language_stroke_communication_checklist_md custom18;
+class for_users_by_disability_type_vision custom16;
+classDef custom17 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_vision_screen_readers_md custom17;
+classDef custom18 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_users_by_disability_type_vision_e_readers_md custom18;
 classDef custom19 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_speech_language_stroke_aac_tools_md custom19;
-classDef custom20 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_speech_language_stroke_caregiver_guide_md custom20;
-classDef custom21 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_speech_language_stroke_profile_questionnaire_md custom21;
-classDef custom22 fill:#e6fffa,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#0f766e;
-class for_users_by_disability_type_vision custom22;
+class for_users_by_disability_type_vision_companies_md custom19;
+classDef custom20 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class about custom20;
+classDef custom21 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class about_overview_md custom21;
+classDef custom22 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
+class about_about_md custom22;
 classDef custom23 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_users_by_disability_type_vision_screen_readers_md custom23;
+class about_legend_md custom23;
 classDef custom24 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_vision_e_readers_md custom24;
-classDef custom25 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_vision_external_resources_md custom25;
-classDef custom26 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class for_users_by_disability_type_vision_companies_md custom26;
-classDef custom27 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class about custom27;
-classDef custom28 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class about_overview_md custom28;
-classDef custom29 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
-class about_about_md custom29;
-classDef custom30 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class about_legend_md custom30;
-classDef custom31 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class about_roadmap_md custom31;
-classDef custom32 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class for_developers custom32;
-classDef custom33 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class for_developers_accessible_api_design_guide_md custom33;
-classDef custom34 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_developers_how_to_contribute_md custom34;
-classDef custom35 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class for_developers_apis_sdks_md custom35;
-classDef custom36 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class for_developers_case_studies_md custom36;
-classDef custom37 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class for_developers_engineering_gaps_md custom37;
-classDef custom38 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_developers_accessible_web_dev_checklist_md custom38;
-classDef custom39 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class for_developers_ai_agents_read_your_accessibility_tree_md custom39;
-classDef custom40 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_developers_what_to_do_next_md custom40;
-classDef custom41 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class for_developers_test_what_scanners_miss_md custom41;
-classDef custom42 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class for_developers_accessibility_tests_in_ci_md custom42;
-classDef custom43 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class for_developers_external_resources_md custom43;
-classDef custom44 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class community custom44;
-classDef custom45 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_forums_md custom45;
-classDef custom46 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_events_md custom46;
+class about_roadmap_md custom24;
+classDef custom25 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class for_developers custom25;
+classDef custom26 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class for_developers_accessible_api_design_guide_md custom26;
+classDef custom27 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_developers_how_to_contribute_md custom27;
+classDef custom28 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class for_developers_apis_sdks_md custom28;
+classDef custom29 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class for_developers_case_studies_md custom29;
+classDef custom30 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class for_developers_engineering_gaps_md custom30;
+classDef custom31 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_developers_accessible_web_dev_checklist_md custom31;
+classDef custom32 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class for_developers_ai_agents_read_your_accessibility_tree_md custom32;
+classDef custom33 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_developers_what_to_do_next_md custom33;
+classDef custom34 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class for_developers_test_what_scanners_miss_md custom34;
+classDef custom35 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class for_developers_accessibility_tests_in_ci_md custom35;
+classDef custom36 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class for_developers_external_resources_md custom36;
+classDef custom37 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class community custom37;
+classDef custom38 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class community_forums_md custom38;
+classDef custom39 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class community_events_md custom39;
+classDef custom40 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class community_success_stories_md custom40;
+classDef custom41 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class community_personas_md custom41;
+classDef custom42 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class resources custom42;
+classDef custom43 fill:#f3e8fd,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#5b21b6;
+class resources_learning_paths custom43;
+classDef custom44 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class resources_learning_paths_courses_programs_md custom44;
+classDef custom45 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class resources_learning_paths_quickstart_guide_md custom45;
+classDef custom46 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class resources_learning_paths_certifications_md custom46;
 classDef custom47 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_success_stories_md custom47;
+class resources_research_md custom47;
 classDef custom48 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_personas_md custom48;
-classDef custom49 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class resources custom49;
-classDef custom50 fill:#f3e8fd,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#5b21b6;
-class resources_learning_paths custom50;
+class resources_legal_standards_md custom48;
+classDef custom49 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class resources_tool_directory_md custom49;
+classDef custom50 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
+class resources_conferences_events_md custom50;
 classDef custom51 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class resources_learning_paths_courses_programs_md custom51;
+class resources_communities_groups_md custom51;
 classDef custom52 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class resources_learning_paths_quickstart_guide_md custom52;
-classDef custom53 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class resources_learning_paths_certifications_md custom53;
+class resources_free_oss_resources_md custom52;
+classDef custom53 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class use_cases custom53;
 classDef custom54 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class resources_research_md custom54;
+class use_cases_work_md custom54;
 classDef custom55 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class resources_legal_standards_md custom55;
+class use_cases_home_md custom55;
 classDef custom56 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class resources_tool_directory_md custom56;
-classDef custom57 fill:#e6f4ea,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#205d3b;
-class resources_conferences_events_md custom57;
-classDef custom58 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class resources_communities_groups_md custom58;
-classDef custom59 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class resources_free_oss_resources_md custom59;
-classDef custom60 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class use_cases custom60;
+class use_cases_future_md custom56;
+classDef custom57 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class community_contributions custom57;
+classDef custom58 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class community_contributions_contributing_md custom58;
+classDef custom59 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class community_contributions_interview_template_md custom59;
+classDef custom60 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_share_your_knowledge_md custom60;
 classDef custom61 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class use_cases_work_md custom61;
+class community_contributions_whats_missing_md custom61;
 classDef custom62 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class use_cases_home_md custom62;
+class community_contributions_getting_started_md custom62;
 classDef custom63 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class use_cases_future_md custom63;
-classDef custom64 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class community_contributions custom64;
-classDef custom65 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class community_contributions_contributing_md custom65;
-classDef custom66 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_interview_template_md custom66;
-classDef custom67 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_share_your_knowledge_md custom67;
-classDef custom68 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_whats_missing_md custom68;
-classDef custom69 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_getting_started_md custom69;
-classDef custom70 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class community_contributions_to_do_list_md custom70;
-classDef custom71 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_FRONTMATTER_GUIDE_md custom71;
+class community_contributions_to_do_list_md custom63;
+classDef custom64 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_FRONTMATTER_GUIDE_md custom64;
+classDef custom65 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class community_contributions_TOPICS_GUIDE_md custom65;
+classDef custom66 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class unmet_needs custom66;
+classDef custom67 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class unmet_needs_unmet_needs_md custom67;
+classDef custom68 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
+class hot_topics custom68;
+classDef custom69 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
+class hot_topics_accessibility_audit_md custom69;
+classDef custom70 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
+class hot_topics_accessibility_testing_md custom70;
+classDef custom71 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
+class hot_topics_alt_text_ai_md custom71;
 classDef custom72 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class community_contributions_TOPICS_GUIDE_md custom72;
-classDef custom73 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class unmet_needs custom73;
-classDef custom74 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class unmet_needs_unmet_needs_md custom74;
-classDef custom75 fill:#e7f0fd,stroke:#b6c8f3,stroke-width:1.5px,stroke-dasharray:0,color:#1e40af;
-class hot_topics custom75;
-classDef custom76 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
-class hot_topics_accessibility_audit_md custom76;
-classDef custom77 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class hot_topics_accessibility_testing_md custom77;
-classDef custom78 fill:#fff0e6,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#7c2d12;
-class hot_topics_alt_text_ai_md custom78;
-classDef custom79 fill:#e6f4ea,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#205d3b;
-class hot_topics_aria_roles_md custom79;
+class hot_topics_aria_roles_md custom72;
+classDef custom73 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_bug_bounty_md custom73;
+classDef custom74 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_color_contrast_md custom74;
+classDef custom75 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_dyslexia_support_md custom75;
+classDef custom76 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_github_access_tools_md custom76;
+classDef custom77 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
+class hot_topics_inclusive_design_md custom77;
+classDef custom78 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class hot_topics_langchain4j_tools_md custom78;
+classDef custom79 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
+class hot_topics_nlp_assist_md custom79;
 classDef custom80 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_bug_bounty_md custom80;
+class hot_topics_otter_ai_md custom80;
 classDef custom81 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_color_contrast_md custom81;
+class hot_topics_real_time_captions_md custom81;
 classDef custom82 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_dyslexia_support_md custom82;
+class hot_topics_seeing_ai_md custom82;
 classDef custom83 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_github_access_tools_md custom83;
-classDef custom84 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_inclusive_design_md custom84;
-classDef custom85 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class hot_topics_langchain4j_tools_md custom85;
-classDef custom86 fill:#FAEEDA,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#78350f;
-class hot_topics_nlp_assist_md custom86;
-classDef custom87 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_otter_ai_md custom87;
-classDef custom88 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_real_time_captions_md custom88;
-classDef custom89 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_seeing_ai_md custom89;
-classDef custom90 fill:#FAEEDA,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#78350f;
-class hot_topics_smart_homes_md custom90;
-classDef custom91 fill:#f1f5f9,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#1e293b;
-class hot_topics_springai_assistive_md custom91;
-classDef custom92 fill:#f1f5f9,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#1e293b;
-class hot_topics_voice_navigation_md custom92;
+class hot_topics_smart_homes_md custom83;
+classDef custom84 fill:#f1f5f9,stroke:#b6c8f3,stroke-width:2.5px,stroke-dasharray:6 3 1 3,color:#1e293b;
+class hot_topics_springai_assistive_md custom84;
+classDef custom85 fill:#f1f5f9,stroke:#b4dfc5,stroke-width:2.5px,stroke-dasharray:1 5,color:#1e293b;
+class hot_topics_voice_navigation_md custom85;
 linkStyle default interpolate basis
 ```
 

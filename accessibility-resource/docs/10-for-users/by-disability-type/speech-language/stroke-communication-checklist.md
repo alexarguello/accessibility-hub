@@ -4,8 +4,8 @@ description: "A checklist for caregivers and professionals to assess a stroke su
 sidebar_position: 2
 level: beginner
 type: checklist
-status: draft
-content_status: shallow
+status: published
+content_status: current
 audience:
   - caregiver
   - end-user
@@ -24,33 +24,60 @@ topics:
   - provider:asha
   - provider:lingraphica
 author: "Alexandra Arguello Saenz (https://github.com/alexarguello)"
-eta: 2025-12-31
 ---
 
-This checklist helps caregivers and professionals assess the communication abilities of individuals recovering from stroke. It supports the selection of appropriate AAC tools and therapy strategies.
+This short checklist helps caregivers and professionals notice what a person can do after a stroke. Use the answers to choose communication tools and to prepare for a visit with the speech-language pathologist (SLP).
 
-## Physical & Sensory Abilities
-- Can the person move their hands or fingers to touch a screen or button?
-- Is vision sufficient to see symbols, text, or images?
-- Can they hear spoken language or audio prompts?
+:::note
+This checklist is not a medical test and does not give a diagnosis. Abilities can change from week to week after a stroke, so repeat it from time to time.
+:::
 
-## Cognitive & Language Abilities
+## How to use it
+
+- Answer each question with yes, sometimes or no.
+- Fill it in over a few days, at different times of day. Tiredness makes a big difference.
+- Where possible, fill it in together with the person.
+- Take it to the next appointment.
+
+## Physical and sensory abilities
+
+- Can the person move their hands or fingers to touch a screen or a button?
+- Is their vision good enough to see symbols, text or pictures? Do they miss things on one side?
+- Can they hear spoken language and audio prompts?
+- Do they wear glasses or hearing aids, and are these in use?
+
+## Understanding and thinking
+
 - Can they understand simple spoken instructions?
-- Do they recognize familiar people or objects?
-- Can they read or identify written words?
-- Is memory affected (short-term or long-term)?
-- Are they able to make choices or express preferences?
+- Do they recognize familiar people and objects?
+- Can they read, or pick out, written words?
+- Is their memory affected (short-term or long-term)?
+- Can they make choices or show what they prefer?
 
-## Speech & Communication
-- Can they speak clearly or at all?
-- Do they struggle with word-finding or sentence formation?
-- Is their speech fluent or interrupted (e.g., stuttering)?
-- Do they show signs of aphasia (expressive or receptive)?
+## Speech and communication
 
-## Emotional & Behavioral Considerations
-- Are they frustrated by communication challenges?
-- Do they show motivation to communicate?
-- Are there signs of depression or anxiety?
+- Can they speak? Is their speech clear?
+- Do they struggle to find words or build sentences?
+- Is their speech smooth, or broken and effortful?
+- Do they say words they did not mean, or words that do not make sense?
+- Do they have a reliable way to say yes and no?
 
-## Resource
-Use the [Stroke Communication Profile Questionnaire](/docs/for-users/by-disability-type/speech-language/stroke-profile-questionnaire) to gather detailed information for personalized AAC planning.
+## Feelings and behavior
+
+- Do communication problems frustrate them?
+- Do they want to communicate and try to?
+- Do they seem sad, anxious or withdrawn?
+
+## What to do next
+
+- **Mostly yes:** look at apps that speak and at language practice apps in [AAC tools for stroke recovery](/docs/for-users/by-disability-type/speech-language/stroke-aac-tools).
+- **Many "sometimes" or "no" answers:** start with simple tools such as yes and no cards and a picture board. The [Caregiver guide](/docs/for-users/by-disability-type/speech-language/stroke-caregiver-guide) explains how.
+- **Signs of sadness or anxiety:** tell the doctor. Depression after a stroke is common, and the care team can make a plan to treat it.
+- **For more detail:** fill in the [Stroke communication profile questionnaire](/docs/for-users/by-disability-type/speech-language/stroke-profile-questionnaire).
+
+## Sources
+
+- [Aphasia](https://www.nidcd.nih.gov/health/aphasia), National Institute on Deafness and Other Communication Disorders, updated April 2025
+- [Augmentative and Alternative Communication (AAC)](https://www.asha.org/public/speech/disorders/aac/), American Speech-Language-Hearing Association
+
+*Last reviewed: December 2026.*
