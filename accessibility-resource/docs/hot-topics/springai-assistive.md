@@ -5,6 +5,7 @@ hide_title: true
 level: intermediate
 type: guide
 status: planned
+unlisted: true
 content_status: placeholder
 audience:
   - developer

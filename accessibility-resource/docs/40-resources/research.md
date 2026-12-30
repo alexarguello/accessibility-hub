@@ -4,6 +4,7 @@ sidebar_position: 2
 level: beginner
 type: resource-list
 status: draft
+unlisted: true
 content_status: placeholder
 audience:
   - researcher
