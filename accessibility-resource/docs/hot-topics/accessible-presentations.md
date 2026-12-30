@@ -190,8 +190,9 @@ deck the way you would test a web page: keyboard only, then with a screen reader
 - Google states that these captions have no punctuation, are not stored, and may not be accurate.
   Google's help page does not list the supported caption languages, so test your language before
   the talk.
-- Google Slides has no built-in checker comparable to PowerPoint's that we could confirm. Review
-  titles, alt text and contrast by hand.
+- Google Slides has no built-in checker comparable to PowerPoint's that we could confirm. Use an
+  add-on such as Grackle Slides, or review titles, alt text and contrast by hand. See
+  [Check your presentation with a tool](#check-your-presentation-with-a-tool).
 
 ### Apple Keynote
 
@@ -233,6 +234,46 @@ a list of unusual terms in advance.
 - Include your speaker notes or a short write-up, so the slides make sense without you.
 - If the session is recorded, make sure the recording is published with accurate captions.
 
+## Check your presentation with a tool
+
+A checker finds the mechanical problems quickly: missing alt text, missing slide titles, low
+contrast. No checker can tell you whether your alt text is any good, whether color is the only
+signal, or whether you described the demo out loud. Use a tool first, then do the
+[five-minute check](#a-five-minute-check-before-you-present) yourself.
+
+### Built in, or from the tool maker
+
+| Your slides are in | Checker | Cost | What to know |
+|---|---|---|---|
+| PowerPoint | Accessibility Checker (**Review > Check Accessibility**) | Included | The most complete option. Checks alt text, slide titles, table headers, contrast, captions on inserted media and reading order. Microsoft states it cannot detect meaning carried by color alone. |
+| Google Slides | Grackle Slides add-on, by GrackleDocs | Free, with paid features | Google Slides has no built-in checker that we could confirm. Grackle checks contrast, reading order and more. Recent reviews on the Google Workspace Marketplace report slowness. |
+| Keynote | None that we could confirm | Not applicable | Export to PowerPoint and check the copy, or review by hand. |
+| HTML slides | axe or WAVE, the same [tools used for web pages](./accessibility-testing.md) | Free | WAVE runs in Chrome, Firefox and Edge and works on local files. Check several slides, not only the first. |
+| PDF you plan to share | PAC, by axes4 | Free | Checks PDF/UA and WCAG requirements. Listed by the PDF Association as a Windows application. |
+| PDF you plan to share | veraPDF | Free, open source | Validates PDF/UA parts 1 and 2 from a command line or a desktop window. Maintained by the Open Preservation Foundation and the PDF Association, first funded by the European Commission. |
+| PDF you plan to share | Adobe Acrobat Pro accessibility check | Paid | See Adobe's guide in the sources. |
+
+### Open source checkers for PowerPoint files
+
+These projects read a `.pptx` file directly, so they need no copy of PowerPoint. That makes them
+useful for developers who want to check decks from a script or in a build pipeline.
+
+| Project | How it runs | What it checks | License |
+|---|---|---|---|
+| [office-accessibility-checker](https://github.com/rlorenzo/office-accessibility-checker) | Command line (PowerShell) on Windows, macOS and Linux. Exits with an error code, so it can fail a build. | Missing alt text, missing or duplicate slide titles, table headers, merged cells, low contrast, vague link text, protected files. Also checks Word and Excel. | MIT |
+| [Slide X-ray](https://github.com/NL-Hackerton/slide-xray) | In the browser, with no upload: the file stays on your computer. Also has a command line. | Contrast against the real slide background, hidden text, missing titles, reading order, missing alt text, table headers, duplicate titles. Can write a fixed copy. | MIT |
+
+Read this before you rely on them:
+
+- We reviewed their code repositories and documentation on 30 December 2026. **We have not yet
+  run them ourselves.**
+- Both are new projects from 2026 with a single author each. Slide X-ray was written at a
+  hackathon. Neither has a long track record.
+- office-accessibility-checker states that its contrast check is best-effort and skips theme
+  colors. Slide X-ray states that it does not check text on pictures, SmartArt or charts.
+- Treat their results as a first pass, and run PowerPoint's own checker before an important talk.
+- Questions and bug reports go to each project's Issues page on GitHub.
+
 ## A five-minute check before you present
 
 1. Run the accessibility checker, if your tool has one.
@@ -268,6 +309,18 @@ Tool makers
 - [Google: Make your document, presentation, sheets and videos more accessible](https://support.google.com/docs/answer/6199477?hl=en)
 - [Google: Present slides with captions](https://support.google.com/docs/answer/9109474?hl=en-GB)
 - [Apple: Create accessible documents, spreadsheets, or presentations with Pages, Numbers, or Keynote](https://support.apple.com/en-us/102031)
+
+Checkers
+
+- [Microsoft: Rules for the Accessibility Checker](https://support.microsoft.com/en-gb/accessibility/office-accessibility/rules-for-the-accessibility-checker)
+- [WebAIM: Evaluating and fixing Word and PowerPoint accessibility](https://webaim.org/resources/evaloffice/)
+- [Grackle Slides on the Google Workspace Marketplace](https://workspace.google.com/marketplace/app/grackleslides/273764076887)
+- [WAVE browser extensions](https://wave.webaim.org/extension/)
+- [PAC, the PDF Accessibility Checker](https://pac.pdf-accessibility.org/en)
+- [veraPDF](https://verapdf.org/home/)
+- [Adobe: Create and verify PDF accessibility (Acrobat Pro)](https://helpx.adobe.com/acrobat/current/create-verify-pdf-accessibility.html)
+- [office-accessibility-checker on GitHub](https://github.com/rlorenzo/office-accessibility-checker)
+- [Slide X-ray on GitHub](https://github.com/NL-Hackerton/slide-xray)
 
 Practitioner articles
 
