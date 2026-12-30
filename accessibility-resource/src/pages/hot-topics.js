@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Link from '@docusaurus/Link';
 import styles from './HotTopics.module.css';
 import config from './hot-topics.config.json';
+import { StatusBadge, useDocStatus, isUnfinished } from '../components/DocStatus';
 
 const { topics } = config;
 
@@ -22,6 +23,27 @@ const shapeDescription = {
   protocol: 'double border · dotted',
   use:      'flag shape · dashed border',
 };
+
+/** One topic card. Says so, in text, when the page it opens is not finished. */
+function TopicCard({ topic }) {
+  const status = useDocStatus(topic.link);
+  const unfinished = isUnfinished(status);
+  return (
+    <Link
+      to={topic.link}
+      className={`${styles.topicTag} ${styles[`topic-${topic.type}`]}`}
+      aria-label={`${categoryText[topic.type]}: ${topic.label}${unfinished ? ' (not finished yet)' : ''}`}
+    >
+      <span className={styles.topicLabel}>{topic.label}</span>
+      {unfinished && (
+        <>
+          {' '}
+          <StatusBadge status={status} />
+        </>
+      )}
+    </Link>
+  );
+}
 
 export default function HotTopicsPage() {
   const [activeFilters, setActiveFilters] = useState([]);
@@ -55,7 +77,7 @@ export default function HotTopicsPage() {
         <h1 className={styles.header}>
           <span className={styles.hotWord}>Hot</span> Topics in Accessibility &amp; AI
         </h1>
-        <p>Click a topic to learn more. Filter by category — button shape and border match the card style.</p>
+        <p>Click a topic to learn more. Filter by category — button shape and border match the card style. Topics marked Draft, In progress or Planned are not finished yet.</p>
 
         {/* Filter Buttons — also serve as the visual legend for card shapes */}
         <div role="group" aria-label="Filter topics by category" className={styles.filterGroup}>
@@ -102,13 +124,7 @@ export default function HotTopicsPage() {
         >
           {visibleTopics.map((topic, i) => (
             <li key={i} role="listitem">
-              <Link
-                to={topic.link}
-                className={`${styles.topicTag} ${styles[`topic-${topic.type}`]}`}
-                aria-label={`${categoryText[topic.type]}: ${topic.label}`}
-              >
-                <span className={styles.topicLabel}>{topic.label}</span>
-              </Link>
+              <TopicCard topic={topic} />
             </li>
           ))}
         </ul>
