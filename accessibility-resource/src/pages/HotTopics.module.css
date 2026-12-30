@@ -214,6 +214,15 @@
   white-space: nowrap;
 }
 
+/* "Reviewed 30 Dec 2026" on its own line under the label. It inherits the
+   card's text color, which already passes 4.5:1 on the card fill. */
+.topicReviewed {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
 /* Shared focus ring */
 .topicTag:focus {
   outline: none;

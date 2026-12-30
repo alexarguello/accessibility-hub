@@ -25,16 +25,32 @@ const shapeDescription = {
   use:      'flag shape · dashed border',
 };
 
-/** One topic card. Says so, in text, when the page it opens is not finished. */
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/**
+ * "2026-12-30" -> "30 Dec 2026". Day first with the month as a word, so the
+ * date reads the same way in Europe and the US. Built from the text itself:
+ * a Date object would shift the day in some time zones.
+ */
+function formatReviewed(isoDate) {
+  const [year, month, day] = isoDate.split('-').map(Number);
+  return `${day} ${MONTHS[month - 1]} ${year}`;
+}
+
+/**
+ * One topic card. Says so, in text, when the page it opens is not finished,
+ * and shows the date the card was last checked (lastReviewed in the config).
+ */
 function TopicCard({ topic }) {
   const status = useDocStatus(topic.link);
   const unfinished = isUnfinished(status);
+  const reviewed = formatReviewed(topic.lastReviewed);
   return (
     <Link
       to={topic.link}
       className={`${styles.topicTag} ${styles[`topic-${topic.type}`]}`}
       // The name must contain the visible text, badge included (WCAG 2.5.3 Label in Name).
-      aria-label={`${categoryText[topic.type]}: ${topic.label}${unfinished ? ` ${statusLabel(status)} (not finished yet)` : ''}`}
+      aria-label={`${categoryText[topic.type]}: ${topic.label}${unfinished ? ` ${statusLabel(status)} (not finished yet)` : ''} Reviewed ${reviewed}`}
     >
       <span className={styles.topicLabel}>{topic.label}</span>
       {unfinished && (
@@ -43,6 +59,11 @@ function TopicCard({ topic }) {
           <StatusBadge status={status} />
         </>
       )}
+      {/* The space keeps the label and the date apart in the link's text. */}
+      {' '}
+      <span className={styles.topicReviewed}>
+        Reviewed <time dateTime={topic.lastReviewed}>{reviewed}</time>
+      </span>
     </Link>
   );
 }
@@ -79,7 +100,7 @@ export default function HotTopicsPage() {
         <h1 className={styles.header}>
           <span className={styles.hotWord}>Hot</span> Topics in Accessibility &amp; AI
         </h1>
-        <p>Click a topic to learn more. Filter by category — button shape and border match the card style. Topics marked Draft, In progress or Planned are not finished yet.</p>
+        <p>Click a topic to learn more. Filter by category — button shape and border match the card style. Topics marked Draft, In progress or Planned are not finished yet. Each card shows the date we last checked it.</p>
 
         {/* Filter Buttons — also serve as the visual legend for card shapes */}
         <div role="group" aria-label="Filter topics by category" className={styles.filterGroup}>
