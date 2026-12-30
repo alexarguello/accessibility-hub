@@ -1,6 +1,6 @@
 ---
-title: About Accessibility Hub
-description: "The Accessibility Hub's mission, the people it serves, and the problem it sets out to solve."
+title: About A11YHub
+description: "The A11YHub's mission, the people it serves, and the problem it sets out to solve."
 sidebar_position: 2
 level: beginner
 type: overview
@@ -28,7 +28,7 @@ author:
   - Alexandra Arguello Saenz (https://github.com/alexarguello)
 ---
 
-A brief introduction to the Accessibility HUB, its history, and the founder’s motivation.  
+A brief introduction to the A11YHub, its history, and the founder’s motivation.  
 **Mission:** To empower people with disabilities and developers to co-create and shape more accessible and inclusive environments for all.
 
 1. Audience ([PEOPLE])

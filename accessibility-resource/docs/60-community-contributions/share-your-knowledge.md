@@ -1,7 +1,7 @@
 ---
 title: "Share Your Knowledge, No Technical Skills Needed"
 sidebar_label: "Share without Git"
-description: "How anyone can share a tool, a tip or their own experience with the Accessibility Hub by filling in one form, without Git, Markdown or frontmatter."
+description: "How anyone can share a tool, a tip or their own experience with the A11YHub by filling in one form, without Git, Markdown or frontmatter."
 sidebar_position: 2
 hide_title: true
 level: beginner

@@ -1,6 +1,6 @@
 ---
-title: Accessibility Hub Overview
-description: "What the Accessibility Hub is, who it is for, how it is organized, and how to start using or contributing to it."
+title: A11YHub Overview
+description: "What the A11YHub is, who it is for, how it is organized, and how to start using or contributing to it."
 sidebar_position: 1
 level: beginner
 type: overview
