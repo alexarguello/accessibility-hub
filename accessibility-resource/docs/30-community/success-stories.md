@@ -1,7 +1,6 @@
 ---
 title: Success Stories
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: reference
 status: draft

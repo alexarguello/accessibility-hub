@@ -1,7 +1,6 @@
 ---
 title: Companies Committed to Accessibility (Vision)
 sidebar_position: 4
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -28,7 +27,7 @@ author:
 eta: 2025-12-31
 ---
 
-### Companies committed to accessibility
+## Companies committed to accessibility
 - **Freedom Scientific:**
 A leading company that develops assistive technology products for people who are blind or visually impaired, best known for the JAWS screen reader.
 

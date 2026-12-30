@@ -1,7 +1,6 @@
 ---
 title: Aging & Dexterity - External Resources
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -28,7 +27,7 @@ author:
 eta: 2025-12-31
 ---
 
-#### External Resources
+## External Resources
 - [AARP: Technology and Aging](https://www.aarp.org/home-family/personal-technology/)
 - [National Institute on Aging](https://www.nia.nih.gov/)
 - [Eldercare Locator](https://eldercare.acl.gov/)

@@ -1,7 +1,6 @@
 ---
 title: Tool Directory
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: resource-list
 status: draft

@@ -1,7 +1,6 @@
 ---
 title: Vision - External Resources
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -27,7 +26,7 @@ author:
 eta: 2025-12-31
 ---
 
-#### External Resources
+## External Resources
 - [American Foundation for the Blind](https://www.afb.org/)
 - [Bookshare](https://www.bookshare.org/)
 - [NLS BARD](https://nlsbard.loc.gov/)

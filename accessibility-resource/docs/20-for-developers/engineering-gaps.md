@@ -1,7 +1,6 @@
 ---
 title: Engineering Gaps & Design Patterns
 sidebar_position: 4
-hide_title: true
 level: intermediate
 type: reference
 status: draft

@@ -9,6 +9,45 @@
    Green/slate from STATUS_STYLES; blue/orange from DEPTH_PALETTE.
 ═══════════════════════════════════════════════════════════════════ */
 
+/* ─── Colors ─────────────────────────────────────────────────────── */
+/* Every color on this page is a variable, so light and dark mode each get a
+   set that passes WCAG 1.4.3 (text 4.5:1) against its own background. */
+.hotTopics {
+  --ht-accent: #7c2d12;
+  --ht-muted: #444;
+  --ht-focus: #005fcc;
+
+  --ht-tool-bg: #e6f4ea;      --ht-tool-border: #b4dfc5;      --ht-tool-text: #205d3b;
+  --ht-tool-bg-hover: #d0edda; --ht-tool-border-hover: #6dbf8c;
+
+  --ht-concept-bg: #f1f5f9;   --ht-concept-border: #cbd5e1;   --ht-concept-text: #1e293b;
+  --ht-concept-bg-hover: #e2e8f0; --ht-concept-border-hover: #94a3b8;
+
+  --ht-protocol-bg: #e7f0fd;  --ht-protocol-border: #b6c8f3;  --ht-protocol-text: #1e40af;
+  --ht-protocol-bg-hover: #cfe0fb; --ht-protocol-border-hover: #7aaae8;
+
+  --ht-use-bg: #fff0e6;       --ht-use-border: #f6c8a5;       --ht-use-text: #7c2d12;
+  --ht-use-bg-hover: #ffe4cc; --ht-use-border-hover: #e8a470;
+}
+
+:global([data-theme='dark']) .hotTopics {
+  --ht-accent: #fdba8c;
+  --ht-muted: #d0d4da;
+  --ht-focus: #8ab4f8;
+
+  --ht-tool-bg: #12301f;      --ht-tool-border: #3f8a5f;      --ht-tool-text: #a7e3bf;
+  --ht-tool-bg-hover: #17402a; --ht-tool-border-hover: #6dbf8c;
+
+  --ht-concept-bg: #1e293b;   --ht-concept-border: #64748b;   --ht-concept-text: #e2e8f0;
+  --ht-concept-bg-hover: #273449; --ht-concept-border-hover: #94a3b8;
+
+  --ht-protocol-bg: #15233f;  --ht-protocol-border: #4f6fb5;  --ht-protocol-text: #bcd0ff;
+  --ht-protocol-bg-hover: #1b2e55; --ht-protocol-border-hover: #7aaae8;
+
+  --ht-use-bg: #3a2110;       --ht-use-border: #a8683a;       --ht-use-text: #fdd3b3;
+  --ht-use-bg-hover: #4a2a14; --ht-use-border-hover: #d08a55;
+}
+
 /* ─── Page Layout ────────────────────────────────────────────────── */
 .hotTopics {
   padding: 2rem 1rem;
@@ -44,29 +83,14 @@
 }
 
 .hotWord {
-  color: #7c2d12;
+  color: var(--ht-accent);
   font-size: 2.6rem;
-}
-
-/* ─── Breadcrumb ─────────────────────────────────────────────────── */
-.breadcrumb {
-  font-size: 0.9rem;
-  margin-bottom: 1.25rem;
-}
-
-.breadcrumb a {
-  color: #005fcc;
-  text-decoration: none;
-}
-
-.breadcrumb a:hover {
-  text-decoration: underline;
 }
 
 /* ─── Filter Status (live region — intentionally visible) ────────── */
 .filterStatus {
   font-size: 0.9rem;
-  color: #444;
+  color: var(--ht-muted);
   margin: 0.5rem 0 1rem;
   text-align: center;
   min-height: 1.4em;
@@ -86,39 +110,39 @@
   padding: 0.4rem 0.9rem;
   border-radius: 6px;
   border: 2px solid transparent;
-  background-color: #f7f7f7;
+  font-family: inherit;
   cursor: pointer;
   transition: opacity 0.2s ease, filter 0.2s ease;
   text-align: center;
 }
 
 .filterButton:focus-visible {
-  outline: 3px solid #005fcc;
+  outline: 3px solid var(--ht-focus);
   outline-offset: 2px;
 }
 
 /* Filter button type colors + shape — mirrors the card visual language */
 .toolFilter {
-  background-color: #e6f4ea;
-  color: #205d3b;
-  border-color: #b4dfc5;
+  background-color: var(--ht-tool-bg);
+  color: var(--ht-tool-text);
+  border-color: var(--ht-tool-border);
   border-style: solid;
   border-radius: 4px;
 }
 
 .conceptFilter {
-  background-color: #f1f5f9;
-  color: #1e293b;
-  border-color: #cbd5e1;
+  background-color: var(--ht-concept-bg);
+  color: var(--ht-concept-text);
+  border-color: var(--ht-concept-border);
   border-style: dashed;
   border-radius: 20px;
 }
 
 .protocolFilter {
   position: relative;
-  background-color: #e7f0fd;
-  color: #1e40af;
-  border-color: #b6c8f3;
+  background-color: var(--ht-protocol-bg);
+  color: var(--ht-protocol-text);
+  border-color: var(--ht-protocol-border);
   border-style: dotted;
   border-radius: 4px;
 }
@@ -128,24 +152,24 @@
   content: '';
   position: absolute;
   inset: 3px;
-  border: 1px dotted #b6c8f3;
+  border: 1px dotted var(--ht-protocol-border);
   border-radius: 2px;
   pointer-events: none;
 }
 
 /* Use Case filter button: inward-notch pentagon matches the card shape */
 .useFilter {
-  background-color: #fff0e6;
-  color: #7c2d12;
+  background-color: var(--ht-use-bg);
+  color: var(--ht-use-text);
   border: none;
   border-radius: 4px 0 0 4px;
   padding-right: 1.2rem;
   clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%);
   filter:
-    drop-shadow(1px 0 0 #f6c8a5)
-    drop-shadow(-1px 0 0 #f6c8a5)
-    drop-shadow(0 1px 0 #f6c8a5)
-    drop-shadow(0 -1px 0 #f6c8a5);
+    drop-shadow(1px 0 0 var(--ht-use-border))
+    drop-shadow(-1px 0 0 var(--ht-use-border))
+    drop-shadow(0 1px 0 var(--ht-use-border))
+    drop-shadow(0 -1px 0 var(--ht-use-border));
 }
 
 /* Checkmark shown on active filter buttons */
@@ -164,10 +188,10 @@
 .useFilter.active {
   box-shadow: none;
   filter:
-    drop-shadow(2px 0 0 #7c2d12)
-    drop-shadow(-2px 0 0 #7c2d12)
-    drop-shadow(0 2px 0 #7c2d12)
-    drop-shadow(0 -2px 0 #7c2d12);
+    drop-shadow(2px 0 0 var(--ht-use-text))
+    drop-shadow(-2px 0 0 var(--ht-use-text))
+    drop-shadow(0 2px 0 var(--ht-use-text))
+    drop-shadow(0 -2px 0 var(--ht-use-text));
   font-weight: bold;
 }
 
@@ -200,35 +224,35 @@
 /* Shared focus ring */
 .topicTag:focus {
   outline: none;
-  box-shadow: 0 0 0 3px #005fcc88;
+  box-shadow: 0 0 0 3px var(--ht-focus);
 }
 
 /* ─── tool: rectangle + solid border ────────────────────────────── */
 /* STATUS_STYLES 'published' palette */
 .topic-tool {
-  background-color: #e6f4ea;
-  border: 2.5px solid #b4dfc5;
+  background-color: var(--ht-tool-bg);
+  border: 2.5px solid var(--ht-tool-border);
   border-radius: 4px;
-  color: #205d3b;
+  color: var(--ht-tool-text);
 }
 
 .topic-tool:hover {
-  background-color: #d0edda;
-  border-color: #6dbf8c;
+  background-color: var(--ht-tool-bg-hover);
+  border-color: var(--ht-tool-border-hover);
 }
 
 /* ─── concept: pill + dashed border ─────────────────────────────── */
 /* STATUS_STYLES 'planned' palette */
 .topic-concept {
-  background-color: #f1f5f9;
-  border: 2.5px dashed #cbd5e1;
+  background-color: var(--ht-concept-bg);
+  border: 2.5px dashed var(--ht-concept-border);
   border-radius: 20px;
-  color: #1e293b;
+  color: var(--ht-concept-text);
 }
 
 .topic-concept:hover {
-  background-color: #e2e8f0;
-  border-color: #94a3b8;
+  background-color: var(--ht-concept-bg-hover);
+  border-color: var(--ht-concept-border-hover);
 }
 
 /* ─── protocol: double-border + dotted ──────────────────────────── */
@@ -236,28 +260,28 @@
 /* Inner border via ::before (avoids outline/focus conflict).                   */
 .topic-protocol {
   position: relative;
-  background-color: #e7f0fd;
-  border: 2.5px dotted #b6c8f3;
+  background-color: var(--ht-protocol-bg);
+  border: 2.5px dotted var(--ht-protocol-border);
   border-radius: 4px;
-  color: #1e40af;
+  color: var(--ht-protocol-text);
 }
 
 .topic-protocol::before {
   content: '';
   position: absolute;
   inset: 4px;
-  border: 1.5px dotted #b6c8f3;
+  border: 1.5px dotted var(--ht-protocol-border);
   border-radius: 2px;
   pointer-events: none;
 }
 
 .topic-protocol:hover {
-  background-color: #cfe0fb;
-  border-color: #7aaae8;
+  background-color: var(--ht-protocol-bg-hover);
+  border-color: var(--ht-protocol-border-hover);
 }
 
 .topic-protocol:hover::before {
-  border-color: #7aaae8;
+  border-color: var(--ht-protocol-border-hover);
 }
 
 /* ─── use: inward-notch pentagon + drop-shadow border ───────────── */
@@ -266,37 +290,37 @@
 /* contained within layout bounds (no overflow, no adjacent overlap). */
 /* drop-shadow provides the visible border around the clipped shape.  */
 .topic-use {
-  background-color: #fff0e6;
-  color: #7c2d12;
+  background-color: var(--ht-use-bg);
+  color: var(--ht-use-text);
   border: none;
   border-radius: 4px 0 0 4px;
   padding-right: 1.4rem;
   clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%);
   filter:
-    drop-shadow(1px 0 0 #f6c8a5)
-    drop-shadow(-1px 0 0 #f6c8a5)
-    drop-shadow(0 1px 0 #f6c8a5)
-    drop-shadow(0 -1px 0 #f6c8a5);
+    drop-shadow(1px 0 0 var(--ht-use-border))
+    drop-shadow(-1px 0 0 var(--ht-use-border))
+    drop-shadow(0 1px 0 var(--ht-use-border))
+    drop-shadow(0 -1px 0 var(--ht-use-border));
 }
 
 /* focus: box-shadow doesn't follow clip-path — use filter instead */
 .topic-use:focus {
   box-shadow: none;
   filter:
-    drop-shadow(0 0 3px #005fcc)
-    drop-shadow(1px 0 0 #f6c8a5)
-    drop-shadow(-1px 0 0 #f6c8a5)
-    drop-shadow(0 1px 0 #f6c8a5)
-    drop-shadow(0 -1px 0 #f6c8a5);
+    drop-shadow(0 0 3px var(--ht-focus))
+    drop-shadow(1px 0 0 var(--ht-use-border))
+    drop-shadow(-1px 0 0 var(--ht-use-border))
+    drop-shadow(0 1px 0 var(--ht-use-border))
+    drop-shadow(0 -1px 0 var(--ht-use-border));
 }
 
 .topic-use:hover {
-  background-color: #ffe4cc;
+  background-color: var(--ht-use-bg-hover);
   filter:
-    drop-shadow(1px 0 0 #e8a470)
-    drop-shadow(-1px 0 0 #e8a470)
-    drop-shadow(0 1px 0 #e8a470)
-    drop-shadow(0 -1px 0 #e8a470);
+    drop-shadow(1px 0 0 var(--ht-use-border-hover))
+    drop-shadow(-1px 0 0 var(--ht-use-border-hover))
+    drop-shadow(0 1px 0 var(--ht-use-border-hover))
+    drop-shadow(0 -1px 0 var(--ht-use-border-hover));
 }
 
 /* ─── Reduce motion ──────────────────────────────────────────────── */

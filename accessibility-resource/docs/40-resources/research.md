@@ -1,7 +1,6 @@
 ---
 title: Research & Whitepapers
 sidebar_position: 2
-hide_title: true
 level: beginner
 type: resource-list
 status: draft

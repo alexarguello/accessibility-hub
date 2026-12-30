@@ -211,10 +211,32 @@ def split_frontmatter_and_body(md_content):
     return '', md_content
 
 
+def has_h1(body):
+    """True when the markdown body has its own level-one heading (outside code fences)."""
+    in_fence = False
+    for line in body.splitlines():
+        if line.lstrip().startswith(("```", "~~~")):
+            in_fence = not in_fence
+        elif not in_fence and (re.match(r"#\s+\S", line) or re.match(r"<h1[\s>]", line.strip(), re.I)):
+            return True
+    return False
+
+
+def show_title_unless_h1(frontmatter, body):
+    """Every page needs exactly one main heading (WCAG 1.3.1, 2.4.6).
+
+    `hide_title: true` stops Docusaurus rendering the title as the h1. That is only
+    right when the page writes its own h1, so drop the flag when it does not.
+    """
+    if has_h1(body):
+        return frontmatter
+    return re.sub(r"^hide_title:[ \t]*true[ \t]*\n", "", frontmatter, flags=re.M)
+
+
 def generate_index_md(folder_path, rel_path):
     folder_name  = os.path.basename(folder_path)
     human_title  = strip_order_prefix(folder_name).replace("-", " ").title() or "Home"
-    frontmatter  = "---\ntitle: {}\nhide_title: true\n---".format(human_title)
+    frontmatter  = "---\ntitle: {}\n---".format(human_title)
     intro_path   = os.path.join(folder_path, "_intro.md")
     style_config = load_style_config()
 
@@ -232,9 +254,11 @@ def generate_index_md(folder_path, rel_path):
     if os.path.isfile(intro_path):
         with open(intro_path, "r", encoding="utf-8") as f:
             fm, body = split_frontmatter_and_body(f.read().strip())
-        output += [fm, body, "## What's in this chapter?"] + custom_intro
+        output += [show_title_unless_h1(fm, body), body, "## What's in this chapter?"] + custom_intro
     else:
-        output += [frontmatter, DO_NOT_EDIT] + custom_intro
+        # No intro text: the page title is already the h1, so skip the repeated
+        # "### <title>" heading (it would also jump from h1 straight to h3).
+        output += [frontmatter, DO_NOT_EDIT, ""] + custom_intro[1:]
 
     text_nav = build_text_nav(lines, clicks)
     if text_nav:
@@ -251,10 +275,10 @@ def generate_index_md(folder_path, rel_path):
 
 def generate_root_index_md():
     frontmatter = (
-        "---\nsidebar_position: 1\ntitle: Site Overview\nhide_title: true\n---"
+        "---\nsidebar_position: 1\ntitle: Site Overview\n---"
     )
     custom_intro = [
-        "### Welcome",
+        "## Welcome",
         "<small>Here's an overview of the first layers of this resource. "
         "Simply click on the boxes to get directly to your article of choice, "
         "or use the sidebar to navigate.</small>",
@@ -282,10 +306,9 @@ def generate_root_index_md():
 def generate_full_sitemap():
     frontmatter = (
         "---\ntitle: Full Site Map\nsidebar_label: Full Site Map\n"
-        "sidebar_position: 2\nhide_title: true\n---"
+        "sidebar_position: 2\n---"
     )
     custom_intro = [
-        "### Full Site Map",
         "<small>Complete overview of all content in this resource. "
         "This map shows everything at maximum depth - it's quite detailed!</small>",
         "",
@@ -321,14 +344,12 @@ def generate_legend_page():
     """
     frontmatter = (
         "---\ntitle: Map Legend\nsidebar_label: Map Legend\n"
-        "sidebar_position: 5\nhide_title: true\nlevel: beginner\n"
+        "sidebar_position: 5\nlevel: beginner\n"
         "type: reference\nstatus: published\nvisibility: public\n---"
     )
     body = [
         frontmatter,
         DO_NOT_EDIT,
-        "",
-        "## Map Legend",
         "",
         "Every section page shows a clickable map of its content. Each node",
         "encodes three pieces of information:",
@@ -345,7 +366,7 @@ def generate_legend_page():
     body += create_full_legend()
     body += [
         "",
-        "### Status — read the shape",
+        "## Status — read the shape",
         "",
         "| Status | Shape | Border | Meaning |",
         "|---|---|---|---|",
@@ -354,7 +375,7 @@ def generate_legend_page():
         "| Work in progress | Flag | Dashed | Actively being written |",
         "| Planned | Rounded | Long-dash | Stub — content to come |",
         "",
-        "### Level — read the border pattern",
+        "## Level — read the border pattern",
         "",
         "| Level | Border pattern | Border color | Meaning |",
         "|---|---|---|---|",
@@ -363,7 +384,7 @@ def generate_legend_page():
         "| Advanced | Long-dash (8 4) | Purple `#dabef3` | Deep technical content |",
         "| Expert | Solid | Orange `#f6c8a5` | Specialist topics |",
         "",
-        "### Folder colors — depth in the hierarchy",
+        "## Folder colors — depth in the hierarchy",
         "",
         "Folder (section) nodes are always rectangles and use a separate",
         "background palette that shows how deep the section sits in the site",
@@ -372,7 +393,7 @@ def generate_legend_page():
     body += create_depth_legend()
     body += [
         "",
-        "### When a page has both",
+        "## When a page has both",
         "",
         "The level border pattern takes priority over the status border.",
         "The shape still tells you the status, so both signals stay readable.",

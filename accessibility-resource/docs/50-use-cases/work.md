@@ -1,7 +1,6 @@
 ---
 title: Work-Related Use Cases
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: tutorial
 status: draft
@@ -23,9 +22,7 @@ author:
 eta: 2025-12-31
 ---
 
-### Work-Related Use Cases
-
-#### Preparing Presentations Independently
+## Preparing Presentations Independently
 - **Challenge**: Creating/formatting slides required days and visual help.
 - **Solution**: Write script in Word, use Copilot in PowerPoint to generate slides.
 - **Prompts**:  

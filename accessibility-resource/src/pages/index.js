@@ -59,7 +59,10 @@ const cards = [
 
 export default function Home() {
   return (
-    <Layout title="Accessibility Resource Hub">
+    <Layout
+      title="Accessibility resources and tools"
+      description="A11YHub is an open accessibility resource hub: guides for people with disabilities, practical references for developers, and a curated library of tools, communities and research."
+    >
       <div className="homepage">
         <main>
           <div className="homepage__container">

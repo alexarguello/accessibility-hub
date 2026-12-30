@@ -2,7 +2,6 @@
 title: Full Site Map
 sidebar_label: Full Site Map
 sidebar_position: 2
-hide_title: true
 ---
 <!-- AUTO-GENERATED FILE — DO NOT EDIT. Regenerated on merge -->
 
@@ -104,7 +103,6 @@ hide_title: true
   <li><a href="../hot-topics/voice-navigation/">Voice Navigation</a></li>
 </ul>
 </details>
-### Full Site Map
 <small>Complete overview of all content in this resource. This map shows everything at maximum depth - it's quite detailed!</small>
 
 ```mermaid

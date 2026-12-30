@@ -1,7 +1,6 @@
 ---
 title: Forums or Discussions
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: resource-list
 status: draft

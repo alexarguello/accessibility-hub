@@ -1,7 +1,6 @@
 ---
 title: Hearing - External Resources
 sidebar_position: 1
-hide_title: true
 level: beginner
 type: resource-list
 status: draft
@@ -28,7 +27,7 @@ author:
 eta: 2025-12-31
 ---
 
-#### External Resources
+## External Resources
 - [National Association of the Deaf (NAD)](https://www.nad.org/)
 - [Hearing Loss Association of America (HLAA)](https://www.hearingloss.org/)
 - [Described and Captioned Media Program (DCMP)](https://dcmp.org/)

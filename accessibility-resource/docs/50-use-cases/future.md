@@ -1,7 +1,6 @@
 ---
 title: Hypothetical/Future Scenarios
 sidebar_position: 3
-hide_title: true
 level: beginner
 type: overview
 status: draft
@@ -26,13 +25,11 @@ author:
 eta: 2025-12-31
 ---
 
-### Hypothetical/Future Scenarios
-
-#### Cooking Guidance
+## Cooking Guidance
 - “What ingredients are on the table?”  
 - “I want to make pasta—what’s next?”  
 - Conversational, real-time guidance as a personal tutor.
 
-#### Outfit Matching
+## Outfit Matching
 - “Can I wear this T-shirt with these pants and these shoes?”  
 - AI gives fashion feedback or suggestions.
