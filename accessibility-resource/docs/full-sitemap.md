@@ -29,8 +29,8 @@ sidebar_position: 2
   <li><a href="../for-users/by-disability-type/vision/e-readers/">Accessible E-Readers</a></li>
   <li><a href="../for-users/by-disability-type/vision/companies/">Companies Committed to Accessibility (Vision)</a></li>
   <li><a href="../about/">About</a></li>
-  <li><a href="../about/overview/">Accessibility Hub Overview</a></li>
-  <li><a href="../about/about/">About Accessibility Hub</a></li>
+  <li><a href="../about/overview/">A11YHub Overview</a></li>
+  <li><a href="../about/about/">About A11YHub</a></li>
   <li><a href="../about/legend/">Map Legend</a></li>
   <li><a href="../for-developers/">For Developers</a></li>
   <li><a href="../for-developers/accessible-api-design-guide/">Accessible API Design for Developers</a></li>
@@ -115,9 +115,9 @@ for_users_by_disability_type_vision_companies_md[["Companies Committed to Access
 for_users_by_disability_type_vision --> for_users_by_disability_type_vision_companies_md
 about["About"]
 root --> about
-about_overview_md["Accessibility Hub Overview"]
+about_overview_md["A11YHub Overview"]
 about --> about_overview_md
-about_about_md>"About Accessibility Hub"]
+about_about_md>"About A11YHub"]
 about --> about_about_md
 about_legend_md["Map Legend"]
 about --> about_legend_md

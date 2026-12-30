@@ -1,6 +1,6 @@
-# Accessibility Hub
+# A11YHub
 
-Welcome to the **Accessibility Hub**—your central resource for accessible technology, inclusive design, and community-driven support. Our mission is to empower everyone, regardless of ability, to access, contribute to, and benefit from digital resources.
+Welcome to the **A11YHub**—your central resource for accessible technology, inclusive design, and community-driven support. Our mission is to empower everyone, regardless of ability, to access, contribute to, and benefit from digital resources.
 
 This hub is:
 
@@ -79,7 +79,7 @@ Our tag system helps you quickly identify and filter resources by type, audience
 
 ## How to Contribute
 
-Your contributions make the Accessibility Hub better for everyone! We welcome:
+Your contributions make the A11YHub better for everyone! We welcome:
 
 ### Sharing in Your Own Words (No Technical Skills Needed)
 Use a tool that helps you, or have a tip or an experience to share? Fill in the [sharing form](https://github.com/alexarguello/accessibility-hub/issues/new?template=share-content.yml). A reviewer turns it into a page and credits you. How it works: [Share Your Knowledge](https://alexarguello.github.io/accessibility-hub/docs/community-contributions/share-your-knowledge/).
