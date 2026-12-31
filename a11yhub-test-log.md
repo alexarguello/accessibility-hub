@@ -374,3 +374,26 @@ _No new automated tests added for this change. Candidates to evaluate during the
 ---
 
 _Add a new section here after each change following the same format._
+
+## GUIDE-001 — Guide Me preview page (unlinked)
+**Change:** New page `/guide-me` (not in any menu, `noindex`, not in the sitemap) that asks the agent service on Vercel and shows the answer with links.
+
+**Files:** `accessibility-resource/src/pages/guide-me.js`, `GuideMe.module.css`, `guide-me.config.json` (new); `agent/api/chat.py`, `agent/vercel.json`, `agent/site_agent/service.py`, `remote_index.py` (new)  
+**Date:** 2026-11-22  
+**Status:** Checked locally by Claude with Chromium and the local service (ask, answer, link, focus). Awaiting live checks and screen reader checks below.
+
+### Live and screen reader tests (manual)
+| # | Steps | Expected | Pass/Fail |
+|---|-------|----------|-----------|
+| G1 | Open `/accessibility-hub/guide-me/` on the live site | Page loads; "View page source" has `robots` `noindex, nofollow`; `/sitemap.xml` has no `guide-me` | |
+| G2 | Ask "How do I start with a screen reader?" | An answer with a link to the Screen Readers page appears in a few seconds | |
+| G3 | Same with NVDA and Firefox | The textbox is announced with its label and hint; "Looking through the site" is announced while waiting; the answer is announced when it arrives; focus stays in the textbox | |
+| G4 | Navigate with the keyboard only | Tab reaches the textbox, "Ask the guide", then "Start a new conversation"; visible focus on each | |
+| G5 | Ask in Spanish: "Como empiezo con un lector de pantalla?" | Answer in Spanish, links to English pages and says they are in English | |
+| G6 | Ask "What medicine should I take for a headache?" | Politely declines, no advice | |
+| G7 | Zoom to 200 percent and 400 percent | No horizontal scroll, nothing cut off | |
+| G8 | Ask 12 questions quickly | After about 10 the page shows "You have asked many questions in a short time" | |
+
+### Automation ideas
+- Playwright test with the endpoint mocked: send a question, check the answer, the link and the focus.
+

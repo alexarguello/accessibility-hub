@@ -48,6 +48,15 @@ Run these from this folder.
 
 The full eval also accepts `--only en-05,es-01`, `--lang es`, `--limit 5`, `--model <id>` and `--delay <seconds>`. Answers are saved under `evals/results/`. A run stops by itself when the provider's daily free limit is reached; continue later with `--pending`.
 
+## Run it as a web service (Vercel)
+
+`api/chat.py` answers `POST /api/chat` with `{"message": "...", "history": [...]}`. It reads the index from the live site (`siteUrl` + `agent/site-index.json`, cached ten minutes), so it needs no copy of the site.
+
+1. In Vercel, import the repository and set **Root Directory** to `agent`. Framework preset: Other. No build command.
+2. Add the environment variable `OPENROUTER_API_KEY`. Optional: `AGENT_MODEL`, `SITE_INDEX_URL`.
+3. Only the origins in `allowedOrigins` (in `site.config.json`) can call it. Add the site's address there.
+4. Set a monthly spend limit on the key in OpenRouter. The per-visitor rate limit lives in one server instance, so the key limit is the real cap.
+
 ## Reading eval results
 
 - **PASS**: the answer links a page listed in `expect` and contains no made-up site link.

@@ -1,0 +1,4 @@
+{
+  "_comment": "Address of the agent service on Vercel. Empty means the page shows that the guide is not connected.",
+  "endpoint": "https://a11yhub-agent.vercel.app/api/chat"
+}
