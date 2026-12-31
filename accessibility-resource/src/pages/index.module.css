@@ -1,7 +1,19 @@
-/* Homepage. All colors come from theme variables, so light and dark mode both work. */
+/* Homepage. Colors come from theme variables, except the audience cards: the theme
+   makes light mode cards white, the same as the page, so they get their own set. The
+   card border passes WCAG 1.4.11 (3:1) against the page and the card, and links on
+   the card pass WCAG 1.4.3 (4.5:1). */
 
 .home {
+  --home-card-bg: #e8f3ec;
+  --home-card-border: #5f8570;
+  --home-card-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
   padding: 3rem 1rem 4rem;
+}
+
+:global([data-theme='dark']) .home {
+  --home-card-bg: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+  --home-card-border: var(--ifm-color-emphasis-300);
+  --home-card-shadow: none;
 }
 
 .container {
@@ -44,10 +56,11 @@
   display: flex;
   flex-direction: column;
   padding: 1.5rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
+  border: 1px solid var(--home-card-border);
   border-top: 6px solid var(--ifm-color-primary);
   border-radius: 12px;
-  background: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+  background: var(--home-card-bg);
+  box-shadow: var(--home-card-shadow);
 }
 
 .audienceTitle {
