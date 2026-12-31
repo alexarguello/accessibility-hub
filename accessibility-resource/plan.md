@@ -123,11 +123,11 @@ This master plan drives our **community-driven hub** for AI & digital solutions 
 └── 17.01-sitemap.md
 
 ---
-## ♿ Accessibility HUB Overview
+## Accessibility HUB Overview
 
 An open-source, AI-powered platform designed to centralize accessibility tools, identify gaps, and foster collaboration between people with disabilities and developers building inclusive technology.
 
-### 🌟 Purpose
+### Purpose
 
 Accessibility HUB serves two core audiences:
 
@@ -137,11 +137,11 @@ Accessibility HUB serves two core audiences:
 - **Software developers and creators**  
   To explore accessibility gaps, find inspiration, and build inclusive, legally compliant applications.
 
-### 🎯 Mission
+### Mission
 
 To bridge the gap between accessibility needs and inclusive technology by mapping existing tools, identifying unmet needs, and fostering collaboration between users and developers.
 
-### 🧩 Key Features
+### Key Features
 
 - **Interactive Site Map**  
   Auto-generated using Flatmap Docs Kit, providing a visual overview of tools, resources, and opportunities.
@@ -192,7 +192,7 @@ Guides, reviews, and resources for people with disabilities to discover, use, an
 
 ### Vision
 
-#### Screen readers  
+#### Screen readers
 Access text content. JAWS is the most feature-rich but expensive; NVDA is free and highly capable; VoiceOver and Narrator are good built-in options. The future is in AI-driven context, smarter navigation, and making these tools more affordable and intuitive.
 
 ##### JAWS (Job Access With Speech)
@@ -237,7 +237,7 @@ Access text content. JAWS is the most feature-rich but expensive; NVDA is free a
   - Price: Free.
   - Gaps: Varies in quality depending on Linux distribution and app support.
 
-#### Accessible e-readers  
+#### Accessible e-readers
 Users want better format support, richer navigation, improved image accessibility, reliable Braille integration, and more affordable devices. Here are common user complaints about accessible e-readers:
   - Limited Book Formats: Not all e-books are available in accessible formats (e.g., some DRM-protected or image-based PDFs are not readable).
   - Inconsistent Accessibility: Some e-reader apps or devices have incomplete screen reader or Braille support, especially for navigation, bookmarks, or highlighting.
@@ -250,7 +250,7 @@ Users want better format support, richer navigation, improved image accessibilit
   - Regional Restrictions: Some accessible libraries (like Bookshare or NLS BARD) are only available in certain countries.
 
 
-#### External Resources  
+#### External Resources
 
 - [American Foundation for the Blind](https://www.afb.org/)
 - [Bookshare](https://www.bookshare.org/)
@@ -259,7 +259,7 @@ Users want better format support, richer navigation, improved image accessibilit
 *(-> types/vision/external-resources.md)*
 
 ---
-### Companies committed to accessibility  
+### Companies committed to accessibility
 - **Freedom Scientific:**
 A leading company that develops assistive technology products for people who are blind or visually impaired, best known for the JAWS screen reader.
 
@@ -283,7 +283,7 @@ Intro: Hearing assistive tech includes captioning, assistive listening devices, 
 
 *(-> `types/vision/companies.md`)*
 
-#### External Resources  
+#### External Resources
 - [National Association of the Deaf (NAD)](https://www.nad.org/)
 - [Hearing Loss Association of America (HLAA)](https://www.hearingloss.org/)
 - [Described and Captioned Media Program (DCMP)](https://dcmp.org/)
@@ -299,7 +299,7 @@ Intro: Cognitive-accessibility tools include simplified user interfaces, memory 
 **AI applications:** Reading comprehension, reminders, distraction reduction, and adaptive learning environments.
 
 
-#### External Resources  
+#### External Resources
 - [Cognitive Accessibility Task Force (W3C)](https://www.w3.org/WAI/cognitive/)
 - [CAST: Universal Design for Learning](https://www.cast.org/)
 - [National Center for Learning Disabilities](https://www.ncld.org/)
@@ -313,7 +313,7 @@ Intro: Cognitive-accessibility tools include simplified user interfaces, memory 
 Intro to mobility assistive tech: Switch control, voice interfaces, adaptive keyboards, and robotics enable users with limited mobility to interact with computers and environments. AI can enhance voice recognition and environmental control.
 **AI enhancements:** Voice recognition, gesture control, and smart home/environmental automation.
 
-#### External Resources  
+#### External Resources
 - [United Spinal Association](https://unitedspinal.org/)
 - [Christopher & Dana Reeve Foundation](https://www.christopherreeve.org/)
 - [AbilityNet](https://abilitynet.org.uk/)
@@ -327,7 +327,7 @@ Intro to mobility assistive tech: Switch control, voice interfaces, adaptive key
 Intro to speech & language solutions: Speech recognition, Augmentative and Alternative Communication (AAC) devices, and voice generation tools support users with speech impairments. AI-driven voice synthesis and recognition are rapidly improving.
 **AI trends:** Personalized voice synthesis, improved speech-to-text, and multilingual support.
 
-#### External Resources  
+#### External Resources
 - [American Speech-Language-Hearing Association](https://www.asha.org/)
 - [Communication Disabilities Access Canada](https://www.cdacanada.com/)
 - [AAC Institute](https://aacinstitute.org/)
@@ -341,7 +341,7 @@ Intro to speech & language solutions: Speech recognition, Augmentative and Alter
 Intro to autism, ADHD, dyslexia accommodations: Read-aloud tools, distraction reduction apps, and customizable learning environments support neurodiverse users. AI can personalize content and reduce cognitive load.
 **AI role:** Personalized content, adaptive interfaces, and cognitive load reduction.
 
-#### External Resources  
+#### External Resources
 - [Autistic Self Advocacy Network](https://autisticadvocacy.org/)
 - [ADHD Foundation](https://www.adhdfoundation.org.uk/)
 - [British Dyslexia Association](https://www.bdadyslexia.org.uk/)
@@ -355,7 +355,7 @@ Intro to autism, ADHD, dyslexia accommodations: Read-aloud tools, distraction re
 Intro to tools for low-vision senior users and fine-motor support: Large controls, haptic feedback, voice assistants, and simplified interfaces help older adults and those with dexterity challenges. AI can adapt interfaces to user needs.
 **AI potential:** Interface adaptation, fall detection, and health monitoring.
 
-#### External Resources  
+#### External Resources
 - [AARP: Technology and Aging](https://www.aarp.org/home-family/personal-technology/)
 - [National Institute on Aging](https://www.nia.nih.gov/)
 - [Eldercare Locator](https://eldercare.acl.gov/)
@@ -364,7 +364,7 @@ Intro to tools for low-vision senior users and fine-motor support: Large control
 
 ---
 
-## Applications 
+## Applications
 ### For visual
 
 - **Be My Eyes**: AI-powered visual assistance.  
@@ -504,10 +504,10 @@ While not open source, Medium is included here as a widely used platform for sha
 
 ## User Personas
 
-### Blind Developer  
+### Blind Developer
 Needs efficient screen-reader workflows, accessible IDE; uses NVDA, Copilot, Seeing AI.
 
-### Scientist - Educator (Low Vision)  
+### Scientist - Educator (Low Vision)
 Needs large-print, voice-control; uses Word+Copilot, Bookshare.
 
 *(-> `personas.md`)*

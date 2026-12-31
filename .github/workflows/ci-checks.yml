@@ -62,7 +62,31 @@ jobs:
           path: accessibility-resource/build
           retention-days: 1
 
-  # ── 2. E2E TESTS AND ACCESSIBILITY AUDIT (on built site) ─────────────────
+  # ── 2. MARKDOWN STYLE CHECK ──────────────────────────────────────────────
+  # Runs `npm run lint:md` (remark, see accessibility-resource/package.json).
+  # Any warning fails this job, so keep emojis out of headings in docs/.
+  markdown-lint:
+    name: Markdown style check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: accessibility-resource/package-lock.json
+
+      - name: Install dependencies
+        working-directory: accessibility-resource
+        run: npm ci
+
+      - name: Lint Markdown
+        working-directory: accessibility-resource
+        run: npm run lint:md
+
+  # ── 3. E2E TESTS AND ACCESSIBILITY AUDIT (on built site) ─────────────────
   # Includes e2e/accessibility.spec.js: axe-core on key pages in the light and
   # dark themes. Any WCAG A or AA violation it finds fails this job.
   e2e:
