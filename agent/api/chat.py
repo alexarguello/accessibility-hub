@@ -14,7 +14,10 @@ from site_agent.service import MAX_BODY_BYTES, ChatService  # noqa: E402
 CONFIG = load_config()
 INDEX_URL = os.environ.get("SITE_INDEX_URL") or CONFIG["siteUrl"].rstrip("/") + "/agent/site-index.json"
 _index = CachedIndex(INDEX_URL)
-SERVICE = ChatService(CONFIG, _index.get, lambda index: build_agent(CONFIG, index))
+# A visitor is waiting: give up well before the platform's limit (maxDuration in vercel.json), so a
+# stuck model gives a clear message. The agent is built per question, so the budget is per question.
+SERVICE = ChatService(CONFIG, _index.get,
+                      lambda index: build_agent(CONFIG, index, timeout=30, time_budget=60, max_retries=1))
 
 
 class handler(BaseHTTPRequestHandler):

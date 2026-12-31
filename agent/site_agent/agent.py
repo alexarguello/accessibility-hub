@@ -6,6 +6,14 @@ from dataclasses import dataclass, field
 from typing import Callable
 
 
+# Sent with the last turn. Without it, some models only plan another lookup and return no text.
+ANSWER_NOW = (
+    "You cannot look anything up now. Write your final answer to my question, in the language I wrote in, "
+    "using only what you already read on this site. If you did not find the answer, say so plainly "
+    "and point to the closest page you found."
+)
+
+
 @dataclass
 class AgentResult:
     answer: str
@@ -43,9 +51,12 @@ class Agent:
         tool_calls: list[dict] = []
         usage = {"prompt_tokens": 0, "completion_tokens": 0}
 
+        must_answer = False
         for step in range(1, self._max_steps + 1):
-            # On the last allowed turn the model gets no tools, so it has to answer.
-            last_turn = step == self._max_steps
+            # On the last allowed turn the model gets no tools and is told to answer.
+            last_turn = must_answer or step == self._max_steps
+            if last_turn:
+                messages.append({"role": "user", "content": ANSWER_NOW})
             result = self._client.complete(messages, None if last_turn else self._tools.definitions)
             for key in usage:
                 usage[key] += (result.get("usage") or {}).get(key, 0) or 0
@@ -54,6 +65,9 @@ class Agent:
 
             if not calls:
                 answer = (message.get("content") or "").strip()
+                if not answer and not last_turn:
+                    must_answer = True  # neither text nor a tool call: ask once more, for an answer
+                    continue
                 history += [
                     {"role": "user", "content": user_message},
                     {"role": "assistant", "content": answer},

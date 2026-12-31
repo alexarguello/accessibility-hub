@@ -111,6 +111,10 @@ class ChatService:
         except Exception:  # never show internals to the visitor
             return 500, {"error": "Something went wrong on our side. Please try again later."}
 
+        if not result.answer:
+            return 502, {"error": "The assistant could not write an answer. "
+                                  "Please try again, or ask in different words."}
+
         links = check_links(result.answer, index, self._config)
         return 200, {
             "answer": result.answer,

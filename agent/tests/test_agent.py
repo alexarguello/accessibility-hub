@@ -5,7 +5,7 @@
 import json
 import unittest
 
-from site_agent.agent import Agent
+from site_agent.agent import ANSWER_NOW, Agent
 from site_agent.grounding import check_links
 from site_agent.model_client import ChatClient, ModelError
 from site_agent.prompt import build_system_prompt
@@ -165,6 +165,20 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result.answer, "Best answer I have.")
         self.assertIsNotNone(client.requests[1]["tools"])
         self.assertIsNone(client.requests[2]["tools"])
+        self.assertEqual(client.requests[2]["messages"][-1], {"role": "user", "content": ANSWER_NOW})
+        # The instruction is for the model only; it must not show up in the conversation.
+        self.assertEqual([m["content"] for m in result.history], ["x", "Best answer I have."])
+
+    def test_blank_reply_is_asked_again_for_an_answer(self):
+        client = FakeClient(tool_call("search_site", {"query": "a"}), text("  "), text("Here it is."))
+        result = self.make_agent(client).run("x")
+        self.assertEqual((result.answer, result.steps), ("Here it is.", 3))
+        self.assertIsNone(client.requests[2]["tools"])
+        self.assertEqual(client.requests[2]["messages"][-1]["content"], ANSWER_NOW)
+
+    def test_blank_final_reply_ends_the_run(self):
+        result = self.make_agent(FakeClient(text(None), text(None))).run("x")
+        self.assertEqual((result.answer, result.steps), ("", 2))
 
     def test_history_carries_into_the_next_question(self):
         client = FakeClient(text("First."), text("Second."))
@@ -206,7 +220,7 @@ class ChatClientTests(unittest.TestCase):
         queue = list(responses)
 
         def transport(url, headers, body, timeout):
-            self.sent.append({"url": url, "headers": headers, "body": json.loads(body)})
+            self.sent.append({"url": url, "headers": headers, "body": json.loads(body), "timeout": timeout})
             return queue.pop(0)
 
         return ChatClient("test-key", "some/model", transport=transport, sleep=self.slept.append, **options)
@@ -247,6 +261,40 @@ class ChatClientTests(unittest.TestCase):
         with self.assertRaises(ModelError) as caught:
             self.make_client([wrapped], max_retries=0).complete([])
         self.assertEqual(caught.exception.status, 503)
+
+    def test_blank_text_reply_is_retried_with_reasoning_off(self):
+        result = self.make_client([self.ok(None), self.ok("Answer")]).complete([])
+        self.assertEqual(result["message"]["content"], "Answer")
+        self.assertEqual(result["usage"], {"prompt_tokens": 6, "completion_tokens": 2})
+        self.assertNotIn("reasoning", self.sent[0]["body"])
+        self.assertEqual(self.sent[1]["body"]["reasoning"], {"enabled": False})
+
+    def test_blank_reply_stays_blank_when_the_model_rejects_the_retry(self):
+        bad = 400, {}, json.dumps({"error": {"message": "reasoning is mandatory", "code": 400}})
+        result = self.make_client([self.ok(None), bad]).complete([])
+        self.assertIsNone(result["message"]["content"])
+
+    def test_tool_call_without_text_is_not_retried(self):
+        self.make_client([self.ok(None)]).complete([], tools=[{"type": "function"}])
+        self.assertEqual(len(self.sent), 1)
+
+    def test_time_budget_shortens_requests_and_then_stops(self):
+        now = [0.0]
+        client = self.make_client([self.ok(), self.ok()], timeout=30, time_budget=60, clock=lambda: now[0])
+        client.complete([])
+        now[0] = 45
+        client.complete([])
+        self.assertEqual([s["timeout"] for s in self.sent], [30, 15])
+        now[0] = 60
+        with self.assertRaises(ModelError):
+            client.complete([])
+        self.assertEqual(len(self.sent), 2)
+
+    def test_does_not_wait_for_a_retry_past_the_time_budget(self):
+        limited = 429, {"Retry-After": "20"}, json.dumps({"error": {"message": "slow down", "code": 429}})
+        with self.assertRaises(ModelError):
+            self.make_client([limited], time_budget=10, clock=lambda: 0.0).complete([])
+        self.assertEqual(self.slept, [])
 
     def test_missing_key_is_reported(self):
         with self.assertRaises(ModelError):
