@@ -397,3 +397,24 @@ _Add a new section here after each change following the same format._
 ### Automation ideas
 - Playwright test with the endpoint mocked: send a question, check the answer, the link and the focus.
 
+## HOME-001 — Homepage cards in light mode
+**Change:** In light mode the audience cards are light green (`#e8f3ec`) with a darker border (`#5f8570`) and a light shadow. They were white on a white page. Dark mode keeps its colors.
+
+**Files:** `accessibility-resource/src/pages/index.module.css`  
+**Date:** 2026-12-30  
+**Status:** Checked locally by Claude on the production build. Awaiting live check below.
+
+### Checks on the local build (Claude, 2026-12-30)
+| # | Steps | Expected | Pass/Fail |
+|---|-------|----------|-----------|
+| H1 | Measure text on the cards, light mode | At least 4.5:1 (WCAG 1.4.3) | ✅ Pass: links 5.73:1, "Good places to begin" 7.98:1, summary 14.69:1 |
+| H2 | Measure the card border, light mode | At least 3:1 (WCAG 1.4.11) | ✅ Pass: 3.64:1 on the card, 4.14:1 on the page |
+| H3 | Switch to dark mode | Same card and border colors as before, no shadow; links at least 4.5:1 | ✅ Pass: links 6.80:1 |
+| H4 | Open at 320 px wide, light mode | One column, no horizontal scroll | ✅ Pass |
+| H5 | Full Playwright suite | No failures | ✅ Pass: Chromium 67 passed; Firefox 48 passed, 19 skipped (axe runs in Chromium only) |
+
+### Live tests (manual)
+| # | Steps | Expected | Pass/Fail |
+|---|-------|----------|-----------|
+| H6 | Open the live homepage in light mode, then switch to dark mode | Cards stand out from the page in both | |
+| H7 | Tab through the card links in light mode | Focus is clearly visible on the green cards | |
