@@ -33,7 +33,12 @@ class ChatClient:
     def __init__(self, api_key: str, model: str, base_url: str = DEFAULT_BASE_URL,
                  temperature: float = 0.2, max_tokens: int = 1500, max_retries: int = 3,
                  timeout: float = 90, transport: Callable = _http_post,
-                 sleep: Callable[[float], None] = time.sleep):
+                 sleep: Callable[[float], None] = time.sleep, time_budget: float | None = None,
+                 clock: Callable[[], float] = time.monotonic):
+        """
+        timeout:     seconds to wait for one request
+        time_budget: seconds for all requests of this client together, counted from now; None for no limit
+        """
         if not api_key:
             raise ModelError("No API key. Set OPENROUTER_API_KEY in agent/.env.local.")
         if not model:
@@ -47,6 +52,11 @@ class ChatClient:
         self._timeout = timeout
         self._transport = transport
         self._sleep = sleep
+        self._clock = clock
+        self._deadline = None if time_budget is None else clock() + time_budget
+
+    def _time_left(self) -> float:
+        return float("inf") if self._deadline is None else self._deadline - self._clock()
 
     def complete(self, messages: list[dict], tools: list[dict] | None = None) -> dict:
         """One model turn. Returns {"message": ..., "usage": ...}.
@@ -62,8 +72,24 @@ class ChatClient:
         if tools:
             body["tools"] = tools
             body["tool_choice"] = "auto"
-        payload = json.dumps(body).encode("utf-8")
+        result = self._send(body)
+        if tools or (result["message"].get("content") or "").strip():
+            return result
 
+        # Some reasoning models put the whole reply in their hidden reasoning and return no text.
+        # Ask once more with reasoning off. Only then, because some models reject this setting.
+        try:
+            retry = self._send({**body, "reasoning": {"enabled": False}})
+        except ModelError:
+            return result
+        for key, value in result["usage"].items():
+            if isinstance(value, (int, float)) and isinstance(retry["usage"].get(key, 0), (int, float)):
+                retry["usage"][key] = retry["usage"].get(key, 0) + value
+        return retry
+
+    def _send(self, body: dict) -> dict:
+        """Send one request, trying again after errors that may pass."""
+        payload = json.dumps(body).encode("utf-8")
         attempt = 0
         while True:
             try:
@@ -71,13 +97,19 @@ class ChatClient:
             except ModelError as error:
                 if not error.retryable or attempt >= self._max_retries:
                     raise
-                # Free models are rate limited; wait and try again.
-                self._sleep(min(error.retry_after or 2 ** attempt * 2, 30))
+                # Free models are rate limited; wait and try again, unless the time is up.
+                wait = min(error.retry_after or 2 ** attempt * 2, 30)
+                if wait >= self._time_left():
+                    raise
+                self._sleep(wait)
                 attempt += 1
 
     def _request_once(self, payload: bytes) -> dict:
+        timeout = min(self._timeout, self._time_left())
+        if timeout <= 0:
+            raise ModelError("Out of time.")
         try:
-            status, headers, text = self._transport(self._endpoint, self._headers, payload, self._timeout)
+            status, headers, text = self._transport(self._endpoint, self._headers, payload, timeout)
         except (urllib.error.URLError, TimeoutError, OSError) as error:
             raise ModelError(f"Network error: {error}", retryable=True) from error
 

@@ -118,6 +118,12 @@ class ChatServiceTests(unittest.TestCase):
         now[0] = 61
         self.assertEqual(post(service, {"message": "4"})[0], 200)
 
+    def test_blank_answer_becomes_a_clear_error(self):
+        service, _ = make_service(text(""), text(""))
+        status, body = post(service, {"message": "hi"})
+        self.assertEqual(status, 502)
+        self.assertIn("could not write an answer", body["error"])
+
     def test_model_failure_hides_the_detail(self):
         class Broken:
             def complete(self, messages, tools=None):

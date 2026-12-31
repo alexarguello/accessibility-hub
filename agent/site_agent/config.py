@@ -39,11 +39,14 @@ def load_site_index(config: dict) -> SiteIndex:
     return load_from_directory(directory)
 
 
-def build_agent(config: dict, site_index: SiteIndex, model: str | None = None, on_event=None) -> Agent:
+def build_agent(config: dict, site_index: SiteIndex, model: str | None = None, on_event=None,
+                **client_options) -> Agent:
+    """client_options go to ChatClient, for example timeout and time_budget."""
     load_env_file()
     client = ChatClient(
         api_key=os.environ.get("OPENROUTER_API_KEY", ""),
         model=model or os.environ.get("AGENT_MODEL") or config.get("defaultModel", ""),
         base_url=os.environ.get("AGENT_BASE_URL") or DEFAULT_BASE_URL,
+        **client_options,
     )
     return Agent(client, Tools(site_index), build_system_prompt(config, site_index), on_event=on_event)
