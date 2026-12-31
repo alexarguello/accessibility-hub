@@ -7,5 +7,6 @@
   "extraPrefixes": ["docs/contribute"],
   "languages": ["English", "Spanish"],
   "feedbackUrl": "https://github.com/alexarguello/accessibility-hub/issues",
-  "defaultModel": "nvidia/nemotron-3.5-super-vl:free"
+  "defaultModel": "nvidia/nemotron-3.5-super-vl:free",
+  "allowedOrigins": ["https://alexarguello.github.io", "http://localhost:3000"]
 }

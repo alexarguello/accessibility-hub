@@ -1,0 +1,97 @@
+.wrapper {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+.notice {
+  border: 2px solid var(--ifm-color-emphasis-500);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.notice p {
+  margin: 0 0 0.5rem;
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
+
+.conversation {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+
+.turn {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.you {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.who {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.turn p,
+.turn ul,
+.turn ol {
+  margin: 0 0 0.75rem;
+}
+
+.turn > :last-child {
+  margin-bottom: 0;
+}
+
+.field {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.hint {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 6rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: var(--ifm-background-color);
+  border: 2px solid var(--ifm-color-emphasis-600);
+  border-radius: 0.375rem;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.error {
+  border: 2px solid var(--ifm-color-danger);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.status {
+  margin: 0 0 1rem;
+  font-style: italic;
+}
