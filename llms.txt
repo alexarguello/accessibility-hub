@@ -1,0 +1,93 @@
+# A11YHub
+
+> Open-source accessibility knowledge base: tools and practices for people with disabilities, and guidance for the developers who build inclusive technology.
+
+Full machine-readable index: https://alexarguello.github.io/accessibility-hub/agent/site-index.json
+
+## Start here
+
+- [Site Overview](https://alexarguello.github.io/accessibility-hub/agent/pages/index.md): Here's an overview of the first layers of this resource. Simply click on the boxes to get directly to your article of choice, or use the sidebar to navigate.
+- [About](https://alexarguello.github.io/accessibility-hub/agent/pages/about.md): How to read this map — full legend
+- [Community Contributions](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions.md): How to read this map — full legend
+- [For Developers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers.md): How to read this map — full legend
+- [For Users](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users.md): Guides and tools for people with disabilities and the family and friends who support them.
+- [Full Site Map](https://alexarguello.github.io/accessibility-hub/agent/pages/full-sitemap.md): Complete overview of all content in this resource. This map shows everything at maximum depth - it's quite detailed!
+- [Hot Topics](https://alexarguello.github.io/accessibility-hub/agent/pages/hot-topics.md): How to read this map — full legend
+- [Resources](https://alexarguello.github.io/accessibility-hub/agent/pages/resources.md): How to read this map — full legend
+- [Unmet Needs](https://alexarguello.github.io/accessibility-hub/agent/pages/unmet-needs.md): How to read this map — full legend
+- [Use Cases](https://alexarguello.github.io/accessibility-hub/agent/pages/use-cases.md): How to read this map — full legend
+
+## About
+
+- [About A11YHub](https://alexarguello.github.io/accessibility-hub/agent/pages/about/about.md): The A11YHub's mission, the people it serves, and the problem it sets out to solve.
+- [Map Legend](https://alexarguello.github.io/accessibility-hub/agent/pages/about/legend.md): Every section page shows a clickable map of its content. Each node encodes three pieces of information:
+- [A11YHub Overview](https://alexarguello.github.io/accessibility-hub/agent/pages/about/overview.md): What the A11YHub is, who it is for, how it is organized, and how to start using or contributing to it.
+
+## Community Contributions
+
+- [Frontmatter Guide](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/FRONTMATTER_GUIDE.md): Reference for the YAML frontmatter every docs page needs: required and optional fields and their allowed values.
+- [Topics Guide](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/TOPICS_GUIDE.md): The topic keywords and prefixes to use in page frontmatter, grouped by category.
+- [Contributing to A11YHub](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/contributing.md): The full guide to contributing to A11YHub: where help is needed, content rules, frontmatter, local checks, pull requests and what the automated checks do.
+- [Getting Started: Your First Contribution](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/getting-started.md): A step-by-step first contribution to A11YHub: fix a page in your browser, or add a new page on your computer and open a pull request.
+- [Testimony Interview Template](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/interview-template.md): How to interview a person with a disability or a caregiver for A11YHub: consent, preparation, the questions to ask, and how to send the testimony.
+- [Share Your Knowledge, No Technical Skills Needed](https://alexarguello.github.io/accessibility-hub/agent/pages/community-contributions/share-your-knowledge.md): How anyone can share a tool, a tip or their own experience with the A11YHub by filling in one form, without Git, Markdown or frontmatter.
+
+## For Developers
+
+- [Enforce Accessibility with Playwright Tests in CI](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/accessibility-tests-in-ci.md): How to run Playwright end-to-end tests in a CI pipeline so accessibility regressions block a merge: why, when to use it, a working GitHub Actions setup, and how it helps AI agents.
+- [Accessible API Design for Developers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/accessible-api-design-guide.md): How Java developers can design APIs and schemas that work well with assistive technologies: naming, readability and documentation practices.
+- [Accessible Web Development Checklist](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/accessible-web-dev-checklist.md): A practical WCAG 2.2 Level AA checklist for developers. Every item links to the WCAG rule behind it and says how to check it in a few minutes.
+- [AI Agents Read Your Accessibility Tree, Not Your HTML](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/ai-agents-read-your-accessibility-tree.md): Results from a Spring Boot app served in two variants with identical backend and CSS but different markup, and what that one difference did to a screen reader and two AI agents.
+- [Developer Case Studies](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/case-studies.md): Real accessibility experiments and fixes from developers: what was built, how it was tested, what broke, and what fixed it.
+- [Engineering Gaps & Design Patterns](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/engineering-gaps.md)
+- [External Resources for Developers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/external-resources.md): A curated list of the standards, guides, testing tools and learning resources developers actually need for accessibility work, grouped by what you're trying to do.
+- [How to contribute](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/how-to-contribute.md): Six ways developers can make digital products more accessible: standards, inclusive design, testing, semantic HTML, accessible libraries and advocacy.
+- [Test What Scanners Miss](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/test-what-scanners-miss.md): Why a high Lighthouse score is not a tested page, and the layers of testing that do catch the defects that block screen reader users and AI agents — with Java recipes for axe-core, role-based locators, aria snapshots and keyboard tests.
+- [What to Do Next: Six Steps for Your Own App](https://alexarguello.github.io/accessibility-hub/agent/pages/for-developers/what-to-do-next.md): Six short steps to check your own app the way screen readers and AI agents see it — the accessibility tree, the keyboard, a screen reader, role-based tests, a scanner, and the WCAG rules behind the fixes.
+
+## For Users
+
+- [Applications](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/applications.md): Trusted accessibility apps and built-in tools, most of them free, grouped by what they help you do: see, hear, speak, control your device and read.
+- [By Disability Type](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type.md): How to read this map — full legend
+- [Aging & Dexterity](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/aging-dexterity.md): Stiff, shaky or weak hands: how to make a phone, computer and home easier to use, with tips for family and where to find support.
+- [Cognitive](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/cognitive.md): Cognitive disabilities in plain language: common causes, tools for memory, reading and focus, a simpler phone, and tips for caregivers.
+- [Hearing](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/hearing.md): Hearing loss in plain language: types, signs, hearing aids, captions and alerts on your phone, relay calls, and tips for family.
+- [Mobility](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/mobility.md): Mobility disabilities in plain language: common causes, ways to use a phone or computer by voice, switch or eyes, daily life tools, and support.
+- [Aphasia Communication Quick Start for Caregivers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/mobility/aphasia-communication-quickstart.md): A caregiver's quick start for communicating with someone who has aphasia after a stroke: strategies, apps, therapy, support, and a checklist. Not medical advice.
+- [Neurodiversity](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/neurodiversity.md): Neurodiversity in plain language: autism, ADHD, dyslexia and more, with tools and strategies for senses, planning, reading and communication.
+- [Speech & Language](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/speech-language.md): Speech and language disabilities in plain language: aphasia and other terms, speech therapy, AAC, built-in tools, and tips for family.
+- [AAC Tools for Stroke Recovery](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/speech-language/stroke-aac-tools.md): AAC tools for stroke survivors: simple paper tools, apps that speak, dedicated devices, language practice apps, and how to choose.
+- [Caregiver Guide for Post-Stroke Communication](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/speech-language/stroke-caregiver-guide.md): How to support a loved one's communication after a stroke: what changes, practical tips, tools, working with the speech therapist, and your own wellbeing.
+- [Stroke Communication Needs Checklist](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/speech-language/stroke-communication-checklist.md): A checklist for caregivers and professionals to assess a stroke survivor's communication abilities and choose AAC tools and therapy strategies.
+- [Stroke Communication Profile Questionnaire](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/speech-language/stroke-profile-questionnaire.md): A questionnaire that profiles a stroke survivor's motor, sensory, cognitive and speech abilities, to match AAC tools and caregiver supports.
+- [Understanding Visual Impairments](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/vision.md): Vision loss in plain language: common terms and causes, built-in tools, apps that describe the world, reading options, and tips for family.
+- [Companies Committed to Accessibility (Vision)](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/vision/companies.md): A leading company that develops assistive technology products for people who are blind or visually impaired, best known for the JAWS screen reader.
+- [Accessible E-Readers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/vision/e-readers.md): How to choose an accessible e-reader, where to get accessible books such as Bookshare and NLS, and the problems readers still report.
+- [Screen Readers](https://alexarguello.github.io/accessibility-hub/agent/pages/for-users/by-disability-type/vision/screen-readers.md): What screen readers are, which to try on each platform (including the free NVDA), a feature comparison, and where to learn more.
+
+## Hot Topics
+
+- [Accessibility Testing](https://alexarguello.github.io/accessibility-hub/agent/pages/hot-topics/accessibility-testing.md): An overview of accessibility testing: what automated scanners catch, what they miss, and the manual and code-based tests that fill the gap.
+- [Accessible Presentations](https://alexarguello.github.io/accessibility-hub/agent/pages/hot-topics/accessible-presentations.md): How developers can make slides, code samples, live demos and the talk itself work for people who cannot see, hear or follow the screen.
+- [ARIA Roles](https://alexarguello.github.io/accessibility-hub/agent/pages/hot-topics/aria-roles.md): What ARIA roles do in the accessibility tree, why native HTML comes first, which roles you actually need, and the most common ARIA mistakes.
+
+## Resources
+
+- [Communities & Groups](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/communities-groups.md): Online forums, mailing lists and meetups where you can ask accessibility questions and share knowledge.
+- [Conferences & Events](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/conferences-events.md): Accessibility conferences and events to follow, such as axe-con and CSUN; many are free online or publish recordings.
+- [Guides, Open source Tools and Patterns](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/free-oss-resources.md): A curated list of free guides, open source testing tools, patterns and knowledge bases for accessibility work.
+- [Accessibility Learning Paths](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/learning-paths.md): Where to start and how to advance in accessibility: a quick-start plan, courses, certifications, and learning paths by role.
+- [Certifications](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/learning-paths/certifications.md): Industry-recognized accessibility certifications, including the IAAP's CPACC and WAS, plus government and organizational credentials.
+- [Courses & Programs](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/learning-paths/courses-programs.md): Free and paid accessibility courses from trusted organizations, from foundational introductions to comprehensive programs.
+- [Quickstart Guide with FOSS](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/learning-paths/quickstart-guide.md): A 7-day plan to learn core accessibility concepts hands-on with free and open source tools.
+- [Legal standards](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/legal-standards.md): The main accessibility standards and laws, including WCAG and the ADA, with a link to each.
+- [Tool Directory](https://alexarguello.github.io/accessibility-hub/agent/pages/resources/tool-directory.md)
+
+## Unmet Needs
+
+- [Unmet Needs and Future Possibilities](https://alexarguello.github.io/accessibility-hub/agent/pages/unmet-needs/unmet-needs.md): Accessibility needs that today's tools do not meet well, from charts in research papers to indoor navigation, with what exists and how to help.
+
+## Use Cases
+
+- [Home and Daily Life Scenarios](https://alexarguello.github.io/accessibility-hub/agent/pages/use-cases/home.md): Examples of using AI apps such as Be My Eyes and Seeing AI at home: describing a room, and reading prescriptions, receipts and documents.
+- [Work-Related Use Cases](https://alexarguello.github.io/accessibility-hub/agent/pages/use-cases/work.md)
